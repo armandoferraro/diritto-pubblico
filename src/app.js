@@ -220,6 +220,7 @@ function pageHome() {
     <div style="text-align:right"><div class="num" style="font-size:2.2rem">${es.green}/40</div><div class="small">domande d'esame padroneggiate</div>
     <div class="small muted">Oggi: ${lg.n} risposte, ${lg.n ? Math.round((lg.ok / lg.n) * 100) : 0}% giuste</div></div></div></div>
 
+  ${installHint()}
   <div class="grid2" style="margin-bottom:16px">
     <button class="big hl" data-go="#go/daily"><span class="e">🧠</span><b>Ripasso intelligente</b><span class="small muted">${due ? due + " carte da ripassare oggi" : "Mix di nuove carte e domande d'esame"}</span></button>
     <button class="big" data-go="#review"><span class="e">🎯</span><b>Ripassa gli errori</b><span class="small muted">${errs ? errs + " domande da consolidare" : "Nessun errore aperto 👏"}</span></button>
@@ -239,6 +240,12 @@ function pageHome() {
   <div class="card"><div class="row"><h3 class="grow">Avanzamento capitoli</h3><a class="btn sm sec" href="#chapters">Tutti</a></div>
     ${CH.map((c) => { const p = chapterProgress(c.id); return `<a href="#ch/${c.id}/scheda" class="row" style="color:var(--ink);padding:6px 0"><span style="min-width:150px" class="small">${c.id}. ${esc(c.short)}</span><div class="bar grow"><i style="width:${p}%"></i></div><span class="small muted" style="min-width:40px;text-align:right">${p}%</span></a>`; }).join("")}
   </div>`;
+}
+
+const isStandalone = () => window.navigator.standalone === true || (window.matchMedia && window.matchMedia("(display-mode: standalone)").matches);
+function installHint() {
+  if (isStandalone() || S.hideInstall || location.protocol === "file:" || window.top !== window) return "";
+  return `<div class="card tight"><div class="row"><span style="font-size:1.6rem">📲</span><div class="grow small"><b>Installa l'app sull'iPad:</b> in Safari tocca <b>Condividi</b> (il quadrato con la freccia in alto) → <b>Aggiungi alla schermata Home</b>. Si aprirà a tutto schermo e funzionerà anche senza internet.</div><button class="btn sm ghost" data-hideinstall>OK</button></div></div>`;
 }
 
 function pagePlan() {
@@ -367,8 +374,8 @@ function pageReview() {
     ${errs.length ? `<div class="card"><h3>Domande da consolidare</h3><div class="qlist">${errs.slice(0, 80).map((id) => { const c = S.cards[id]; return `<a href="${CARDS[id].type === "exam" ? "#q/" + CARDS[id].n : "#go/one/" + id}"><span class="qn ${status(id)}">${c.w}×</span><span class="grow small">${esc(label(id))}</span><span class="small muted">${c.s}/3 ✓</span></a>`; }).join("")}</div>
       <p class="small muted">Domande d'esame: ${byType("exam").length} · quiz: ${byType("mcq").length} · numeri: ${byType("num").length} · aperte: ${byType("open").length}</p></div>` : `<div class="card center"><div style="font-size:2.5rem">🎉</div><p>Nessun errore da consolidare. Continua con il ripasso intelligente o fai una simulazione.</p></div>`}
     <div class="card"><h3>Statistiche</h3>${statsHtml()}</div>
-    <div class="card"><h3>Backup dei progressi</h3><p class="small muted">${remote.ok ? "☁️ I progressi sono salvati anche nel tuo spazio privato su Claude." : "I progressi sono salvati su questo dispositivo."} Puoi anche esportarli in un file.</p>
-      <div class="row"><button class="btn sm sec" data-export>Esporta (copia)</button><label class="btn sm sec">Importa da file<input type="file" accept="application/json,.json,.txt" data-import hidden></label><button class="btn sm ghost" data-reset>Azzera tutto</button></div>
+    <div class="card"><h3>Backup dei progressi</h3><p class="small muted">${remote.ok ? "☁️ I progressi sono salvati anche nel tuo spazio privato su Claude." : "I progressi sono salvati su questo iPad, dentro l'app."} Fai ogni tanto un backup: “Esporta” ti permette di salvarlo in File o mandartelo via mail/WhatsApp.</p>
+      <div class="row"><button class="btn sm sec" data-export>Esporta backup</button><label class="btn sm sec">Importa da file<input type="file" accept="application/json,.json,.txt" data-import hidden></label><button class="btn sm ghost" data-reset>Azzera tutto</button></div>
       <details><summary class="small">Importa incollando il testo del backup</summary><textarea id="pastebox" placeholder="Incolla qui il backup"></textarea><div class="sp"></div><button class="btn sm" data-paste>Importa</button><div class="sp"></div></details></div>`;
 }
 
@@ -627,7 +634,7 @@ function render() {
 window.addEventListener("hashchange", () => { render(); window.scrollTo(0, 0); });
 
 document.addEventListener("click", (ev) => {
-  const t = ev.target.closest("[data-go],[data-back],[data-opt],[data-next],[data-reveal],[data-grade],[data-key],[data-end],[data-again],[data-read],[data-speak-key],[data-speak-pitch],[data-speak-full],[data-ai],[data-export],[data-reset],[data-paste]");
+  const t = ev.target.closest("[data-go],[data-back],[data-opt],[data-next],[data-reveal],[data-grade],[data-key],[data-end],[data-again],[data-read],[data-speak-key],[data-speak-pitch],[data-speak-full],[data-ai],[data-export],[data-reset],[data-paste],[data-hideinstall]");
   if (!t) return;
   const d = t.dataset;
   if (d.go) location.hash = d.go;
@@ -654,7 +661,12 @@ document.addEventListener("click", (ev) => {
   else if ("ai" in d) aiCorrect();
   else if ("export" in d) {
     const txt = JSON.stringify(S);
-    const dl = () => { try { const b = new Blob([txt], { type: "application/json" }); const a = document.createElement("a"); a.href = URL.createObjectURL(b); a.download = "progressi-diritto-pubblico.json"; a.click(); } catch (e) { /* download non consentito */ } };
+    const name = "progressi-diritto-pubblico-" + todayKey() + ".json";
+    try {
+      const f = new File([txt], name, { type: "application/json" });
+      if (navigator.canShare && navigator.canShare({ files: [f] })) { navigator.share({ files: [f], title: "Backup Diritto Pubblico" }).catch(() => {}); return; }
+    } catch (e) { /* condivisione non disponibile */ }
+    const dl = () => { try { const b = new Blob([txt], { type: "application/json" }); const a = document.createElement("a"); a.href = URL.createObjectURL(b); a.download = name; a.click(); } catch (e) { /* download non consentito */ } };
     if (navigator.clipboard && navigator.clipboard.writeText) navigator.clipboard.writeText(txt).then(() => toast("Backup copiato: incollalo in una nota per conservarlo"), dl);
     else dl();
     if (window.top === window) dl();
@@ -663,6 +675,7 @@ document.addEventListener("click", (ev) => {
     if (t.dataset.armed) { S = blank(); save(); render(); toast("Progressi azzerati"); }
     else { t.dataset.armed = "1"; t.textContent = "Tocca di nuovo per confermare"; t.classList.add("bad"); setTimeout(() => { if (t.isConnected) { delete t.dataset.armed; t.textContent = "Azzera tutto"; t.classList.remove("bad"); } }, 4000); }
   }
+  else if ("hideinstall" in d) { S.hideInstall = 1; save(); render(); }
   else if ("paste" in d) {
     const v = ($("#pastebox") || {}).value || "";
     try { const j = JSON.parse(v); if (!j.cards) throw 0; S = Object.assign(blank(), j); save(); render(); toast("Progressi importati"); } catch (e) { toast("Testo non valido"); }
@@ -687,6 +700,10 @@ document.addEventListener("keydown", (ev) => {
 });
 
 render();
+if ("serviceWorker" in navigator && (location.protocol === "https:" || location.hostname === "localhost") && window.top === window) {
+  window.addEventListener("load", () => { navigator.serviceWorker.register("sw.js").catch(() => {}); });
+}
+if (navigator.storage && navigator.storage.persist && window.top === window) navigator.storage.persist().catch(() => {});
 initRemote();
 setTimeout(() => { if (!remote.ref) initRemote(); }, 2000);
 if (window.speechSynthesis) window.speechSynthesis.getVoices();

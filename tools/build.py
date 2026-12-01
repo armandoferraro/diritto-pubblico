@@ -1,6 +1,7 @@
 """Assembla l'app in un unico file index.html autosufficiente (funziona offline).
 Uso: python3 tools/build.py   (prima eventualmente: python3 tools/build_sources.py)"""
 import base64
+import hashlib
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent.parent
@@ -22,7 +23,11 @@ def main():
         html = html.replace(k, v)
     out = ROOT / "index.html"
     out.write_text(html, encoding="utf-8")
-    print("scritto", out, len(html) // 1024, "KB")
+    version = hashlib.sha1(html.encode()).hexdigest()[:10]
+    sw = (SRC / "sw.template.js").read_text(encoding="utf-8").replace("__VERSION__", version)
+    (ROOT / "sw.js").write_text(sw, encoding="utf-8")
+    (ROOT / ".nojekyll").write_text("", encoding="utf-8")
+    print("scritto", out, len(html) // 1024, "KB, versione", version)
 
 
 if __name__ == "__main__":
