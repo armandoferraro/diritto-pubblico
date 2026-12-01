@@ -368,7 +368,8 @@ function pageReview() {
       <p class="small muted">Domande d'esame: ${byType("exam").length} · quiz: ${byType("mcq").length} · numeri: ${byType("num").length} · aperte: ${byType("open").length}</p></div>` : `<div class="card center"><div style="font-size:2.5rem">🎉</div><p>Nessun errore da consolidare. Continua con il ripasso intelligente o fai una simulazione.</p></div>`}
     <div class="card"><h3>Statistiche</h3>${statsHtml()}</div>
     <div class="card"><h3>Backup dei progressi</h3><p class="small muted">${remote.ok ? "☁️ I progressi sono salvati anche nel tuo spazio privato su Claude." : "I progressi sono salvati su questo dispositivo."} Puoi anche esportarli in un file.</p>
-      <div class="row"><button class="btn sm sec" data-export>Esporta</button><label class="btn sm sec">Importa<input type="file" accept="application/json" data-import hidden></label><button class="btn sm ghost" data-reset>Azzera tutto</button></div></div>`;
+      <div class="row"><button class="btn sm sec" data-export>Esporta (copia)</button><label class="btn sm sec">Importa da file<input type="file" accept="application/json,.json,.txt" data-import hidden></label><button class="btn sm ghost" data-reset>Azzera tutto</button></div>
+      <details><summary class="small">Importa incollando il testo del backup</summary><textarea id="pastebox" placeholder="Incolla qui il backup"></textarea><div class="sp"></div><button class="btn sm" data-paste>Importa</button><div class="sp"></div></details></div>`;
 }
 
 function statsHtml() {
@@ -626,7 +627,7 @@ function render() {
 window.addEventListener("hashchange", () => { render(); window.scrollTo(0, 0); });
 
 document.addEventListener("click", (ev) => {
-  const t = ev.target.closest("[data-go],[data-back],[data-opt],[data-next],[data-reveal],[data-grade],[data-key],[data-end],[data-again],[data-read],[data-speak-key],[data-speak-pitch],[data-speak-full],[data-ai],[data-export],[data-reset]");
+  const t = ev.target.closest("[data-go],[data-back],[data-opt],[data-next],[data-reveal],[data-grade],[data-key],[data-end],[data-again],[data-read],[data-speak-key],[data-speak-pitch],[data-speak-full],[data-ai],[data-export],[data-reset],[data-paste]");
   if (!t) return;
   const d = t.dataset;
   if (d.go) location.hash = d.go;
@@ -652,10 +653,20 @@ document.addEventListener("click", (ev) => {
   else if (d.speakFull) speak(exTitle(d.speakFull) + ". " + stripHtml(GEN.answers[d.speakFull].html));
   else if ("ai" in d) aiCorrect();
   else if ("export" in d) {
-    const b = new Blob([JSON.stringify(S)], { type: "application/json" });
-    const a = document.createElement("a"); a.href = URL.createObjectURL(b); a.download = "progressi-diritto-pubblico.json"; a.click();
+    const txt = JSON.stringify(S);
+    const dl = () => { try { const b = new Blob([txt], { type: "application/json" }); const a = document.createElement("a"); a.href = URL.createObjectURL(b); a.download = "progressi-diritto-pubblico.json"; a.click(); } catch (e) { /* download non consentito */ } };
+    if (navigator.clipboard && navigator.clipboard.writeText) navigator.clipboard.writeText(txt).then(() => toast("Backup copiato: incollalo in una nota per conservarlo"), dl);
+    else dl();
+    if (window.top === window) dl();
   }
-  else if ("reset" in d) { if (confirm("Vuoi davvero cancellare tutti i progressi?")) { S = blank(); save(); render(); } }
+  else if ("reset" in d) {
+    if (t.dataset.armed) { S = blank(); save(); render(); toast("Progressi azzerati"); }
+    else { t.dataset.armed = "1"; t.textContent = "Tocca di nuovo per confermare"; t.classList.add("bad"); setTimeout(() => { if (t.isConnected) { delete t.dataset.armed; t.textContent = "Azzera tutto"; t.classList.remove("bad"); } }, 4000); }
+  }
+  else if ("paste" in d) {
+    const v = ($("#pastebox") || {}).value || "";
+    try { const j = JSON.parse(v); if (!j.cards) throw 0; S = Object.assign(blank(), j); save(); render(); toast("Progressi importati"); } catch (e) { toast("Testo non valido"); }
+  }
 });
 document.addEventListener("change", (ev) => {
   const t = ev.target;
