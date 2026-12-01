@@ -1,0 +1,3738 @@
+RIASSUNTO DIRITTO PUBBLICO
+CAPITOLO 1 - Ordinamento giuridico e diritto
+costituzionale
+1.
+Le regole del diritto e perché servono
+Il capitolo parte da un’idea base: ogni gruppo umano organizzato (una comunità,
+un’associazione, uno Stato) ha bisogno di regole per funzionare. Per questo si dice “ubi
+societas ibi ius”: dove c’è società, c’è diritto. L’insieme delle regole giuridiche che
+disciplinano la vita di quella comunità forma un ordinamento giuridico.
+Le regole giuridiche appartengono al “dover essere”: non descrivono solo come stanno le
+cose, ma dicono come ci si deve comportare. Nel “dover essere” rientrano anche regole
+morali o religiose, però le regole giuridiche si distinguono perché hanno una funzione
+specifica: garantire la sopravvivenza e lo sviluppo dell’organizzazione sociale. Per farlo,
+regolano i rapporti tra i soggetti e, oltre a imporre doveri, proteggono anche diritti. Le
+regole non giuridiche, invece, puntano più alla perfezione individuale e spesso si
+concentrano sulle intenzioni, non sulle azioni “rilevanti” per la convivenza.
+Quando una regola giuridica “entra in gioco”, crea un rapporto giuridico tra due o più
+soggetti: sulla base di una regola comune (diritto oggettivo) possono nascere vincoli
+reciproci. La regola può essere eteronoma (imposta da altri, ad esempio dallo Stato)
+oppure autonoma (decisa dalle parti, ad esempio in un contratto). Da questi vincoli
+derivano situazioni giuridiche:
+•
+favorevoli, cioè diritti in senso soggettivo;
+•
+sfavorevoli, cioè obblighi o doveri.
+2.
+Pluralità degli ordinamenti: il diritto non è solo lo Stato
+Dal fatto che qualunque organizzazione sociale può avere regole e rapporti giuridici,
+deriva la teoria della pluralità degli ordinamenti: non esiste solo l’ordinamento statale.
+Possono esistere altri ordinamenti (anche contrapposti a quello dello Stato) perché ciò
+che conta è che ci sia un’organizzazione sociale che produce e coordina regole.
+3.
+Cos’è un ordinamento giuridico: due modi di vederlo (norme o
+istituzione)
+Il testo mette a confronto due impostazioni:
+•
+Teorie normativiste (legate a Hans Kelsen): l’ordinamento è soprattutto
+l’insieme delle norme vigenti in un certo territorio. In questa visione l’organizzazione “ha”
+un ordinamento: prima guardo le norme e da lì ricostruisco il sistema.
+•
+Teorie istituzionaliste (legate a Santi Romano e Hauriou): l’elemento centrale
+è l’organizzazione sociale; le norme scaturiscono dall’istituzione e servono a consolidarla
+e raﬀorzarla. Qui l’organizzazione “è” un ordinamento.
+In entrambe le prospettive, il diritto non nasce nel vuoto: le norme sono prodotte anche
+da fatti normativi, cioè fatti storici o sociali che generano regole (per esempio una
+rivoluzione o una consuetudine). Questo è evidente nei paesi di common law (dove molte
+regole derivano dalla ripetizione di comportamenti e dalle decisioni delle corti), ma vale
+Pagina 1 di 90
+
+anche nei paesi di civil law (dove le norme scritte contano molto, però per interpretarle
+bisogna considerare il contesto sociale). Anche le costituzioni, come grandi scelte
+politico-sociali, sono legate a fatti normativi del loro tempo (nel testo si richiama il
+contesto storico che porta alla costituzione).
+Il capitolo propone poi una definizione “ampia” di ordinamento giuridico: un insieme di
+prescrizioni, consuetudini e fatti normativi, espressione di una certa organizzazione
+sociale, coordinati tra loro secondo criteri sistematici.
+Accenna inoltre a un tema classico: l’idea di un diritto naturale “sopra” il diritto positivo
+(quello posto dalla comunità politica). Il testo sottolinea che ciò che si considera
+“naturale” varia nel tempo e nei luoghi, e che un punto di contatto tra le teorie è
+l’importanza dei principi: senza principi fondamentali si finisce per parlare di regole
+corrotte, non di vero diritto.
+4.
+L’ordinamento come sistema: unità, coerenza, completezza
+Un ordinamento giuridico viene visto come un sistema, cioè come qualcosa che tende a
+presentarsi come:
+•
+•
+•
+
+unitario: ha un principio fondante che tiene insieme il tutto;
+coerente: non dovrebbe contenere contraddizioni tra norme;
+completo: non dovrebbe lasciare “buchi” (lacune) senza risposta.
+
+Per ragionare correttamente sul diritto non basta leggere una norma “alla lettera”: serve
+anche l’interpretazione logico-sistematica, cioè capire come quella norma si inserisce
+nell’insieme e qual è la sua funzione nel sistema. Qui il testo chiarisce una distinzione
+fondamentale per l’esame:
+•
+disposizione: il testo scritto (la formulazione linguistica);
+•
+norma: il significato che ricavi interpretando quella disposizione.
+Quindi da una sola disposizione possono derivare più norme, a seconda dei criteri
+interpretativi.
+5.
+Costituzione e ordinamento costituzionale
+Perché un ordinamento resti “sistema” nel tempo, non bastano principi generali: serve
+anche una catena di produzione di nuove norme, capace di aggiornare l’ordinamento. Alla
+base c’è un progetto costituente e, negli Stati, questo progetto spesso si trova in una
+costituzione.
+Il testo distingue:
+•
+costituzione scritta e non scritta;
+•
+se scritta:
+•
+flessibile, se può essere modificata con una legge ordinaria;
+•
+rigida, se si modifica solo con un procedimento aggravato di revisione.
+Poi introduce un passaggio molto importante: è utile distinguere tra “Costituzione” come
+documento e “ordinamento costituzionale” come insieme più ampio di principi e norme
+fondamentali (anche non scritte) che danno identità all’ordinamento. Alcuni paesi (come il
+Regno Unito) non hanno un unico documento costituzionale, ma hanno comunque un
+ordinamento costituzionale fatto di regole fondamentali che definiscono l’identità del
+sistema.
+Il concetto di ordinamento costituzionale serve, secondo il testo, per:
+Pagina 2 di 90
+
+•
+interpretare le norme costituzionali tenendo conto delle trasformazioni
+sociali;
+•
+capire i limiti del potere di revisione costituzionale: chi modifica la
+costituzione non è “potere costituente”, ma un potere previsto dalla costituzione stessa,
+quindi non può stravolgere le basi di legittimazione dell’ordinamento;
+•
+valutare se una carta costituzionale è davvero “in vigore” guardando quanto
+è distante dalla realtà dell’ordinamento costituzionale.
+Il testo distingue anche tra:
+•
+organi costituzionali (necessari e identificativi del volto dell’ordinamento);
+•
+organi di rilevanza costituzionale (previsti dalla costituzione, ma non
+indispensabili nello stesso senso).
+Infine spiega cosa fanno i costituzionalisti: non solo studiano le disposizioni (il “testo” e
+ciò che prescrive, dover essere), ma studiano anche la vigenza, cioè quali norme sono
+eﬀettivamente operative nella realtà (essere).
+6.
+Costituzione tra normativismo e istituzionalismo; Mortati e la
+“costituzione materiale”
+Sul concetto di costituzione tornano le due visioni:
+•
+per i normativisti la costituzione coincide soprattutto con il documento al
+vertice delle fonti, una norma “generale” sulla produzione del diritto;
+•
+per gli istituzionalisti la vera costituzione è la decisione fondamentale del
+potere costituente: la scelta dei valori e della forma dell’unità politica.
+Qui entra Mortati: distingue tra
+•
+costituzione materiale: i fini e i valori su cui convergono le forze politiche
+prevalenti (la “base reale” su cui si regge il sistema);
+•
+costituzione formale: il documento in cui quei principi e valori sono raccolti.
+7.
+Diritto pubblico e diritto privato: diﬀerenza e confini mobili
+Il capitolo chiude con una distinzione utile ma non rigida. In generale:
+•
+il diritto privato tutela interessi dei singoli nei loro rapporti;
+•
+il diritto pubblico riguarda più direttamente il nesso tra rapporti e interessi
+“generali” o collettivi.
+Però il confine non è netto: è spesso didattico e mobile. Lo Stato infatti non è indiﬀerente
+ai rapporti tra privati: interviene per garantire parità tra le parti e per evitare che le attività
+private vadano contro l’interesse generale. Nel Novecento, con lo Stato sociale, si è
+ampliata l’area pubblicistica per perseguire interessi collettivi; poi, con la crisi fiscale dello
+Stato, alcuni interventi si sono ridotti.
+Tra i rami del diritto pubblico elencati ci sono: diritto costituzionale, parlamentare,
+regionale e degli enti locali, amministrativo, tributario, ecclesiastico (e vengono richiamati
+anche altri ambiti collegati).
+
+Pagina 3 di 90
+
+CAPITOLO 2 - Lo Stato
+Il capitolo spiega che cos’è lo Stato, come nasce e quali forme può assumere.
+1. Lo Stato come comunità politica
+Lo Stato è una particolare forma di ordinamento giuridico, cioè un sistema di regole che organizza
+una società.
+Lo Stato moderno nasce in Europa tra il XVI e il XVII secolo quando vari territori si uniscono sotto
+il potere di un sovrano più forte degli altri.
+Lo Stato ha due caratteristiche fondamentali:
+Politicità
+Significa che lo Stato si occupa degli interessi generali della collettività che vive su un territorio.
+Sovranità
+Significa che lo Stato è il potere supremo:
+•
+all’interno del territorio (nessuno è sopra di lui)
+•
+verso l’esterno (è indipendente da altri Stati)
+Un’altra caratteristica importante è il monopolio della forza, cioè solo lo Stato può usare la forza in
+modo legittimo (attraverso polizia, esercito, tribunali).
+Perché esista uno Stato devono esserci tre elementi fondamentali:
+•
+Popolo → persone legate dalla cittadinanza
+•
+Territorio → spazio su cui lo Stato esercita il potere
+•
+Governo sovrano → autorità che esercita il potere politico
+Oggi la sovranità degli Stati è limitata da vari fattori, ad esempio:
+•
+globalizzazione
+•
+diritto internazionale
+•
+organizzazioni internazionali.
+
+2. Le teorie sulla giustificazione dello Stato
+Nel tempo vari filosofi hanno cercato di spiegare perché esiste lo Stato.
+Le principali teorie sono:
+Locke (teoria liberale)
+Gli uomini hanno diritti naturali fondamentali:
+•
+vita
+•
+libertà
+•
+proprietà
+Per difenderli creano lo Stato tramite un contratto.
+Hobbes
+Senza Stato gli uomini vivrebbero in conflitto continuo.
+Per evitare il caos cedono il potere a un sovrano molto forte.
+
+Pagina 4 di 90
+
+Hegel
+Lo Stato è superiore agli individui ed è ciò che dà loro identità.
+Stato etico
+Lo Stato impone valori assoluti (esempio: fascismo e nazismo).
+Marx
+Lo Stato è uno strumento della classe dominante per controllare le altre classi.
+Lenin
+Il proletariato deve prendere il potere per eliminare le diﬀerenze di classe.
+La Costituzione italiana prende elementi da più teorie, ma soprattutto da quelle liberali e sociali,
+mettendo al centro:
+•
+i diritti dell’uomo
+•
+il principio di uguaglianza.
+
+3. Le forme di Stato
+Le forme di Stato indicano il rapporto tra governanti e cittadini e gli obiettivi dello Stato.
+Le principali sono:
+Stato assoluto
+•
+tutto il potere è concentrato nel sovrano
+•
+il sovrano governa per diritto divino
+•
+forte divisione tra classi sociali.
+Stato liberale
+Nasce con la borghesia.
+Caratteristiche:
+•
+diritto di voto limitato (solo alcuni cittadini)
+•
+tutela della libertà e della proprietà
+•
+nascita dello Stato di diritto (lo Stato deve rispettare la legge).
+Stato liberaldemocratico
+Si sviluppa nel Novecento.
+Caratteristiche:
+•
+suﬀragio universale
+•
+nascita di partiti e sindacati
+•
+riconoscimento dei diritti sociali (sanità, lavoro, istruzione).
+Quando lo Stato interviene per garantire il benessere dei cittadini si parla di Stato sociale (welfare
+state).
+La Repubblica Italiana appartiene a questo modello.
+Altre forme di Stato
+•
+Stato fascista → autoritario, un solo partito
+•
+Stato socialista → economia controllata dallo Stato
+•
+Stato confessionale → religione alla base del potere politico.
+
+Pagina 5 di 90
+
+Capitolo 3 – L’ordinamento internazionale
+Questo capitolo spiega come funzionano le regole tra gli Stati.
+1. Il diritto internazionale
+Il diritto internazionale è l’insieme delle regole che disciplinano i rapporti tra gli Stati.
+Nasce nel 1648 con la pace di Vestfalia, che riconosce l’indipendenza degli Stati.
+A diﬀerenza del diritto interno degli Stati, il diritto internazionale ha caratteristiche diverse:
+•
+non esiste un’autorità superiore agli Stati
+•
+non esiste un vero parlamento mondiale
+•
+le norme nascono soprattutto da consuetudini o trattati
+•
+spesso gli Stati devono far valere i propri diritti da soli.
+Esistono due tipi principali di norme:
+Norme consuetudinarie
+•
+derivano da comportamenti ripetuti nel tempo
+•
+obbligano tutti gli Stati.
+Norme pattizie
+•
+derivano da trattati e accordi
+•
+obbligano solo gli Stati che li hanno firmati.
+
+2. Rapporto tra diritto internazionale e diritto italiano
+Esistono due teorie su come si rapportano diritto interno e internazionale.
+Teoria monista
+I due ordinamenti sono un unico sistema.
+Teoria dualista
+I due ordinamenti sono separati e indipendenti.
+La Corte Costituzionale italiana segue la teoria dualista.
+I trattati internazionali
+In Italia i trattati vengono:
+1.
+negoziati dal governo
+2.
+firmati dal ministro degli esteri
+3.
+ratificati dal Presidente della Repubblica.
+In alcuni casi serve anche l’autorizzazione del Parlamento (art. 80 Costituzione).
+
+3. Come lo Stato applica le norme internazionali
+Per applicare il diritto internazionale lo Stato deve adattare il proprio ordinamento.
+Ci sono tre modi principali:
+1. Procedimento ordinario
+Il Parlamento crea nuove leggi per applicare il trattato.
+
+Pagina 6 di 90
+
+2. Ordine di esecuzione
+La legge dice semplicemente che il trattato deve essere applicato.
+3. Adattamento automatico
+Per le norme consuetudinarie internazionali (art. 10 Costituzione).
+Queste norme hanno una posizione tra la Costituzione e la legge ordinaria.
+
+4. Il diritto internazionale e i diritti umani
+Dopo la Seconda guerra mondiale il diritto internazionale ha iniziato a proteggere anche i diritti
+delle persone, non solo i rapporti tra Stati.
+Tra i documenti più importanti:
+•
+Dichiarazione Universale dei Diritti dell’Uomo
+•
+Convenzioni di Ginevra
+•
+Convenzione Europea dei Diritti dell’Uomo (CEDU).
+Sono stati creati anche tribunali internazionali, come:
+•
+Corte Penale Internazionale (giudica genocidi, crimini di guerra, crimini contro
+l’umanità)
+•
+Corte Europea dei Diritti dell’Uomo, a cui possono rivolgersi anche i cittadini.
+
+Capitolo 4 – L’ordinamento dell’Unione Europea
+L’UNIONE EUROPEA
+1. Nascita dell’Unione Europea
+L’Unione Europea nasce uﬃcialmente il 1° novembre 1993, con l’entrata in vigore del Trattato di
+Maastricht, firmato nel 1992.
+Il processo di integrazione europea, però, era iniziato già nel 1951, quando venne istituita la CECA
+(Comunità Europea del Carbone e dell’Acciaio).
+La CECA era formata da 6 Stati:
+* Italia
+* Belgio
+* Lussemburgo
+* Francia
+* Paesi Bassi
+* Germania
+Gli stessi 6 Stati crearono successivamente anche:
+* EURATOM, per la cooperazione nel settore dell’energia atomica;
+* CEE (Comunità Economica Europea), per favorire la cooperazione economica tra gli Stati.
+Oggi l’Unione Europea si basa principalmente su due trattati:
+* TUE → Trattato sull’Unione Europea;
+
+Pagina 7 di 90
+
+* TFUE → Trattato sul Funzionamento dell’Unione Europea.
+GLI ORGANI DELL’UNIONE EUROPEA
+Le principali istituzioni dell’Unione Europea sono indicate dall’articolo 13 TUE e nella Parte VI del
+TFUE.
+1. Consiglio europeo
+Il Consiglio europeo è formato dai:
+* capi di Stato o di governo degli Stati membri;
+* Presidente del Consiglio europeo;
+* Presidente della Commissione europea.
+Partecipa inoltre ai suoi lavori l’Alto rappresentante dell’Unione per gli aﬀari esteri e la politica di
+sicurezza.
+Il Consiglio europeo si riunisce a Bruxelles e stabilisce gli orientamenti politici generali dell’Unione.
+Non svolge normalmente una funzione legislativa: stabilisce le principali priorità politiche dell’UE e
+aﬀronta questioni importanti, come crisi economiche e politiche.
+Il Presidente del Consiglio europeo viene eletto per 2 anni e mezzo e può essere rieletto una volta.
+2. Consiglio dell’Unione Europea
+È chiamato anche Consiglio dei ministri.
+È composto da un rappresentante di ogni Stato membro, normalmente il ministro competente in
+base all’argomento trattato.
+Il Consiglio si riunisce in diverse formazioni, tra cui:
+* Consiglio Aﬀari Generali;
+* Consiglio Aﬀari Esteri;
+* ECOFIN, che si occupa di economia e finanza;
+* altre formazioni specializzate.
+Le principali funzioni del Consiglio sono:
+* esercitare, insieme al Parlamento europeo, la funzione legislativa;
+* partecipare alla funzione di bilancio;
+* coordinare le politiche degli Stati membri;
+* partecipare alle decisioni in materia di politica estera e sicurezza.
+3. Parlamento europeo
+Il Parlamento europeo rappresenta i cittadini dell’Unione Europea.
+I suoi membri sono eletti direttamente dai cittadini degli Stati membri per un mandato di 5 anni.
+Le principali funzioni sono:
+* partecipare alla funzione legislativa;
+* partecipare alla funzione di bilancio;
+* esercitare il controllo politico sulle altre istituzioni;
+* eleggere il Presidente della Commissione europea;
+* approvare la Commissione e, in determinate condizioni, costringerla alle dimissioni.
+
+Pagina 8 di 90
+
+4. Commissione europea
+La Commissione europea rappresenta l’interesse generale dell’Unione.
+È composta da un commissario per ogni Stato membro, compreso il Presidente della
+Commissione e l’Alto rappresentante per gli aﬀari esteri.
+I commissari restano in carica per 5 anni.
+Le principali funzioni della Commissione sono:
+* proporre nuove leggi europee;
+* eseguire le decisioni dell’UE;
+* gestire il bilancio dell’Unione;
+* controllare che gli Stati rispettino i trattati e il diritto dell’Unione.
+Per questo motivo la Commissione è chiamata “custode dei trattati”.
+5. Corte di giustizia dell’Unione Europea
+La Corte di giustizia ha sede a Lussemburgo.
+Il suo compito principale è assicurare il rispetto del diritto nell’interpretazione e nell’applicazione
+dei trattati.
+La Corte di giustizia è composta da un giudice per ogni Stato membro, assistito dagli avvocati
+generali.
+I giudici sono nominati dai governi degli Stati membri per un mandato di 6 anni e scelgono al
+proprio interno il Presidente.
+Alla Corte di giustizia si aﬃanca il Tribunale, che si occupa di numerose controversie specifiche.
+6. Banca Centrale Europea
+La Banca Centrale Europea (BCE) ha sede a Francoforte.
+È un’istituzione indipendente e si occupa principalmente della politica monetaria dell’euro.
+Le sue funzioni principali sono:
+* garantire la stabilità dei prezzi;
+* contribuire alla gestione della politica monetaria dell’area euro;
+* autorizzare l’emissione delle banconote in euro.
+Il Presidente della BCE è nominato dal Consiglio europeo per un mandato di 8 anni.
+7. Corte dei conti europea
+La Corte dei conti controlla la gestione finanziaria dell’Unione Europea.
+La sua funzione principale è controllare le entrate e le spese dell’UE, verificando che il denaro
+europeo venga utilizzato correttamente.
+8. Organi consultivi
+Esistono inoltre due importanti organi consultivi:
+* Comitato economico e sociale europeo;
+* Comitato europeo delle Regioni.
+
+Pagina 9 di 90
+
+Essi assistono il Parlamento europeo, la Commissione e il Consiglio fornendo pareri sulle politiche
+dell’Unione.
+LE FONTI DEL DIRITTO DELL’UNIONE EUROPEA
+L’ordinamento dell’Unione Europea si basa sui trattati, che costituiscono le fonti originarie.
+Da queste fonti derivano le fonti derivate, cioè gli atti adottati dalle istituzioni europee.
+FONTI ORIGINARIE
+Le principali fonti originarie sono:
+* TUE → Trattato sull’Unione Europea;
+* TFUE → Trattato sul Funzionamento dell’Unione Europea.
+Nei trattati sono stabiliti i valori, i principi e le regole fondamentali dell’Unione.
+Tra i principali valori e principi troviamo:
+1. Dignità umana, libertà, democrazia, Stato di diritto e diritti umani
+Sono i valori fondamentali dell’Unione, indicati dall’art. 2 TUE.
+2. Pace, sicurezza e giustizia
+L’Unione mira a promuovere la pace e a garantire uno spazio di libertà, sicurezza e giustizia (art. 3
+TUE).
+3. Uguaglianza degli Stati membri
+Gli Stati membri sono uguali davanti ai trattati e devono collaborare tra loro (art. 4 TUE).
+4. Principio di attribuzione, sussidiarietà e proporzionalità
+Sono principi fondamentali che regolano l’esercizio delle competenze dell’UE (art. 5 TUE).
+5. Diritti fondamentali
+L’Unione riconosce i diritti contenuti nella Carta dei diritti fondamentali dell’Unione Europea (art. 6
+TUE).
+6. Cittadinanza europea
+La cittadinanza dell’Unione si aggiunge a quella nazionale e garantisce diversi diritti ai cittadini
+europei.
+VALORI DELL’UNIONE E ARTICOLO 7 TUE
+L’Unione Europea deve garantire il rispetto dei propri valori fondamentali.
+L’articolo 7 TUE prevede una procedura nel caso in cui uno Stato membro violi gravemente i valori
+dell’Unione.
+La procedura può avere:
+* una fase preventiva, con un avvertimento allo Stato;
+* una fase sanzionatoria, che può comportare la sospensione di alcuni diritti dello Stato membro.
+Lo Stato, però, continua a far parte dell’Unione Europea.
+CITTADINANZA EUROPEA
+La cittadinanza europea si aggiunge alla cittadinanza nazionale, non la sostituisce.
+
+Pagina 10 di 90
+
+Tra i principali diritti dei cittadini europei troviamo:
+* libertà di circolazione e soggiorno;
+* diritto di voto alle elezioni europee e comunali nello Stato membro di residenza;
+* diritto di presentare petizioni al Parlamento europeo;
+* diritto alla tutela diplomatica e consolare da parte di altri Stati membri in determinate situazioni.
+L’art. 11 TUE introduce inoltre l’iniziativa dei cittadini europei, attraverso la quale i cittadini
+possono invitare la Commissione a presentare una proposta legislativa.
+CARTA DEI DIRITTI FONDAMENTALI
+La Carta dei diritti fondamentali dell’Unione Europea raccoglie i principali diritti fondamentali
+riconosciuti nell’ordinamento dell’UE.
+I diritti sono organizzati in 6 categorie principali:
+* dignità;
+* libertà;
+* uguaglianza;
+* solidarietà;
+* cittadinanza;
+* giustizia.
+LE COMPETENZE DELL’UNIONE EUROPEA
+Le competenze dell’UE sono regolate dal PRINCIPIO DI ATTRIBUZIONE.
+Questo principio significa che l’Unione può agire solo nei settori in cui gli Stati membri le hanno
+attribuito una competenza attraverso i trattati.
+Le competenze si dividono principalmente in tre categorie.
+1. Competenze esclusive
+In questi settori può legiferare solo l’Unione Europea.
+Gli Stati membri possono intervenire soltanto se autorizzati dall’UE o per dare attuazione agli atti
+dell’Unione.
+2. Competenze concorrenti
+In questi settori possono intervenire sia l’UE sia gli Stati membri.
+Quando l’Unione esercita la propria competenza, gli Stati membri possono intervenire nei limiti
+stabiliti dal diritto dell’UE.
+3. Competenze di sostegno
+In questi settori l’UE può sostenere, coordinare o completare l’azione degli Stati membri, senza
+sostituirsi completamente a essi.
+PRINCIPIO DI SUSSIDIARIETÀ
+Il principio di sussidiarietà stabilisce che l’UE deve intervenire, nelle materie che non rientrano
+nelle sue competenze esclusive, solo quando gli obiettivi non possono essere raggiunti in modo
+suﬃciente dagli Stati membri e possono essere raggiunti meglio a livello europeo.
+Quindi:
+
+Pagina 11 di 90
+
+* l’UE interviene quando l’azione europea è più eﬃcace;
+* l’UE non deve intervenire quando gli Stati possono raggiungere autonomamente l’obiettivo.
+PRINCIPIO DI PROPORZIONALITÀ
+Il principio di proporzionalità stabilisce che l’azione dell’Unione non deve andare oltre ciò che è
+necessario per raggiungere gli obiettivi dei trattati.
+In altre parole, l’UE deve adottare misure adeguate e non eccessive rispetto all’obiettivo da
+raggiungere.
+REVISIONE DEI TRATTATI – ART. 48 TUE
+I trattati dell’Unione Europea possono essere modificati attraverso due procedure:
+* procedura ordinaria;
+* procedura semplificata.
+Procedura ordinaria
+È utilizzata per modifiche importanti dei trattati.
+La proposta di modifica può essere presentata da:
+* uno Stato membro;
+* Parlamento europeo;
+* Commissione europea.
+La proposta viene trasmessa al Consiglio europeo e ai parlamenti nazionali.
+Se necessario, viene convocata una Convenzione, composta da rappresentanti:
+* dei governi degli Stati membri;
+* del Parlamento europeo;
+* della Commissione europea.
+La Convenzione esamina le proposte e formula una raccomandazione.
+Successivamente interviene una Conferenza intergovernativa, composta dai rappresentanti dei
+governi degli Stati membri.
+Le modifiche entrano in vigore solo dopo la ratifica da parte di tutti gli Stati membri.
+Procedura semplificata
+È una procedura più rapida e può essere utilizzata in determinati casi, in particolare per modificare
+alcune disposizioni della Parte III del TFUE, relative alle politiche e azioni interne dell’Unione.
+In questo caso è possibile evitare la Convenzione e la Conferenza intergovernativa.
+È comunque necessaria l’unanimità del Consiglio europeo e, inoltre, devono essere rispettate le
+procedure di approvazione previste dagli ordinamenti nazionali.
+FONTI DERIVATE
+Le fonti derivate sono chiamate così perché derivano dai trattati, cioè dalle fonti originarie.
+Le principali fonti derivate sono:
+1. Regolamenti
+
+Pagina 12 di 90
+
+I regolamenti sono atti di portata generale.
+Sono:
+* obbligatori in tutti i loro elementi;
+* direttamente applicabili negli Stati membri.
+Questo significa che non è necessario che ogni Stato approvi una legge nazionale per recepirli.
+2. Direttive
+Le direttive stabiliscono un risultato che gli Stati membri devono raggiungere entro un determinato
+termine.
+Gli Stati sono quindi liberi di scegliere come raggiungere quel risultato attraverso le proprie norme
+nazionali.
+In alcune circostanze, una direttiva può produrre eﬀetti diretti, ad esempio quando il termine per il
+recepimento è scaduto e lo Stato non ha adottato le misure necessarie, purché siano rispettate le
+condizioni previste dal diritto dell’Unione.
+3. Decisioni
+Le decisioni sono obbligatorie in tutti i loro elementi.
+Possono essere rivolte a destinatari specifici, come uno Stato membro, un’impresa o una
+persona.
+4. Raccomandazioni e pareri
+Le raccomandazioni e i pareri non sono vincolanti.
+Servono principalmente a fornire indicazioni e orientamenti alle istituzioni o agli Stati membri.
+ATTI LEGISLATIVI, DELEGATI ED ESECUTIVI
+Gli atti dell’Unione possono essere distinti anche in base alla procedura con cui vengono adottati.
+Atti legislativi
+Sono gli atti adottati attraverso una procedura legislativa.
+La procedura può essere:
+* ordinaria → Parlamento europeo e Consiglio partecipano con pari poteri;
+* speciale → una delle due istituzioni ha un ruolo predominante.
+Atti delegati
+Sono adottati dalla Commissione europea sulla base di una delega contenuta in un atto
+legislativo.
+La delega permette alla Commissione di integrare o modificare elementi non essenziali dell’atto
+legislativo.
+Atti di esecuzione
+Servono a garantire una applicazione uniforme delle norme dell’Unione Europea.
+
+Pagina 13 di 90
+
+ALTRE FONTI DEL DIRITTO DELL’UE
+Nel sistema del diritto dell’Unione sono importanti anche alcune fonti non scritte, come i principi
+generali del diritto dell’Unione.
+Tra questi rientrano i diritti fondamentali riconosciuti dalla Convenzione europea dei diritti
+dell’uomo (CEDU) e quelli derivanti dalle tradizioni costituzionali comuni degli Stati membri.
+Fanno inoltre parte del sistema delle fonti dell’Unione gli accordi internazionali conclusi dall’UE.
+
+Capitolo 5 – Le fonti del diritto dell’Unione
+Europea
+1. Che cosa sono le fonti del diritto
+Le fonti del diritto sono gli atti o i fatti che l’ordinamento giuridico riconosce come capaci di
+produrre norme giuridiche.
+In altre parole, sono gli strumenti attraverso i quali nascono le regole che compongono il nostro
+ordinamento.
+Le norme giuridiche hanno generalmente due caratteristiche: sono generali, perché si rivolgono a
+una pluralità di persone, e astratte, perché disciplinano situazioni che possono verificarsi più volte
+e non un singolo caso concreto.
+È importante distinguere tra atto e fatto. Il fatto è un evento naturale oppure un comportamento
+umano non volontario. L’atto, invece, è un comportamento umano volontario e consapevole.
+
+2. Fonti di produzione e fonti sulla produzione
+Una distinzione fondamentale è quella tra fonti di produzione e fonti sulla produzione.
+Le fonti di produzione sono gli atti o i fatti che producono concretamente le norme giuridiche.
+Quindi, sono gli strumenti dai quali nasce una regola giuridica.
+Le fonti sulla produzione, invece, sono le norme che stabiliscono come devono essere prodotte le
+altre norme. Esse indicano, per esempio, chi ha il potere di creare una determinata norma, quale
+procedimento deve essere seguito e quale tipo di atto deve essere utilizzato.
+Per esempio, la Costituzione stabilisce come deve essere approvata una legge e quali soggetti
+possono partecipare al procedimento legislativo. In questo senso la Costituzione funziona anche
+come una fonte sulla produzione.
+Quindi possiamo ricordare:
+Fonte di produzione = produce la norma.
+Fonte sulla produzione = stabilisce come, da chi e attraverso quale procedimento deve essere
+prodotta la norma.
+
+Pagina 14 di 90
+
+3. Fonti-atto e fonti-fatto
+Un’altra distinzione fondamentale è quella tra fonti-atto e fonti-fatto.
+Le fonti-atto sono atti giuridici volontari adottati da un soggetto che possiede il potere di produrre
+norme. Per esempio, la legge, il decreto legislativo, il decreto-legge e i regolamenti.
+In questo caso la norma nasce dalla volontà di un soggetto istituzionale, che deve però rispettare
+il procedimento stabilito dall’ordinamento.
+Le fonti-fatto, invece, si hanno quando l’ordinamento riconosce come produttivo di norme un
+determinato comportamento o fatto che si è formato nella società, senza che sia necessario un
+atto formale di un’autorità.
+L’esempio principale è la consuetudine. In questo caso ciò che conta è il comportamento che le
+persone tengono nel tempo e che viene considerato giuridicamente obbligatorio.
+Per ricordare la diﬀerenza:
+Fonte-atto → c’è un atto volontario di un’autorità.
+Fonte-fatto → la norma nasce da un comportamento o da un fatto riconosciuto dall’ordinamento.
+
+4. La consuetudine
+La consuetudine è il principale esempio di fonte-fatto.
+Perché esista una vera consuetudine devono esserci due elementi. Il primo è la ripetizione
+costante nel tempo di un determinato comportamento, chiamata longa repetitio facti. Il secondo è
+la convinzione che quel comportamento sia giuridicamente obbligatorio, chiamata opinio iuris ac
+necessitatis.
+Le consuetudini possono essere secundum legem, quando integrano o specificano una legge,
+oppure praeter legem, quando disciplinano materie non regolate dalla legge.
+Non sono invece ammesse le consuetudini contra legem, cioè contrarie a una legge.
+In generale, le fonti-fatto sono subordinate alle fonti-atto: quindi una consuetudine non può
+normalmente contrastare con una legge.
+
+5. Fonti di cognizione
+Non bisogna confondere le fonti di produzione con le fonti di cognizione.
+Le fonti di cognizione non producono norme giuridiche. Servono semplicemente a permettere ai
+cittadini e agli operatori del diritto di conoscere le norme esistenti.
+Un esempio importante è la pubblicazione uﬃciale della legge, che permette di rendere
+conoscibile il contenuto della norma.
+Quindi:
+Fonti di produzione → fanno nascere le norme.
+Fonti di cognizione → fanno conoscere le norme.
+
+Pagina 15 di 90
+
+6. La Costituzione come fonte sulla produzione
+La Costituzione è la fonte suprema dell’ordinamento italiano ed è anche una fondamentale fonte
+sulla produzione.
+Questo significa che stabilisce quali sono le principali fonti del diritto e come devono essere
+prodotte.
+La Costituzione, infatti, disciplina le leggi costituzionali, le leggi ordinarie, i decreti legislativi e i
+decreti-legge, le leggi regionali e altre fonti dell’ordinamento.
+Il sistema delle fonti primarie è considerato chiuso: significa che non possono essere create
+liberamente nuove fonti primarie non previste dalla Costituzione. Per introdurne di nuove sarebbe
+necessario modificare la Costituzione.
+Le fonti secondarie, invece, hanno un sistema più aperto, ma devono comunque rispettare la
+Costituzione, le leggi e le regole sulla competenza.
+
+7. La forza di legge
+Le fonti primarie possiedono la cosiddetta forza di legge.
+La forza di legge presenta due aspetti.
+Il primo è il profilo attivo: significa che una fonte può modificare o eliminare una norma precedente
+dello stesso livello o di livello inferiore.
+Il secondo è il profilo passivo: significa che una fonte non può essere modificata o eliminata da un
+atto che non possiede la stessa forza.
+
+8. Come si risolvono i conflitti tra le norme
+Può accadere che due norme siano in contrasto tra loro. Si parla di antinomia.
+Per risolvere questi conflitti si utilizzano principalmente tre criteri: cronologico, gerarchico e della
+competenza.
+Il criterio cronologico si applica quando le due norme hanno lo stesso livello gerarchico. In questo
+caso prevale la norma più recente: lex posterior derogat priori, cioè la legge successiva prevale su
+quella precedente.
+La norma precedente viene quindi abrogata. L’abrogazione può essere espressa, quando la nuova
+norma dichiara chiaramente di eliminare quella precedente; tacita, quando le due norme sono
+incompatibili; oppure può derivare da una nuova disciplina completa della materia.
+Il criterio gerarchico stabilisce invece che prevale la norma proveniente dalla fonte superiore. Per
+esempio, una legge ordinaria non può essere contraria alla Costituzione. Se lo è, la legge è
+invalida e può essere dichiarata illegittima dalla Corte costituzionale.
+Il criterio della competenza si utilizza quando la Costituzione assegna a determinate fonti il potere
+di disciplinare specifiche materie o territori. In questo caso prevale la fonte che possiede la
+competenza prevista dalla Costituzione.
+
+Pagina 16 di 90
+
+9. L’interpretazione delle norme
+Per applicare correttamente una norma bisogna prima interpretarla.
+L’interpretazione letterale cerca di capire il significato delle parole utilizzate nella disposizione.
+L’interpretazione teleologica cerca invece di capire quale sia lo scopo che la norma vuole
+raggiungere.
+L’interpretazione logico-sistematica considera la norma all’interno dell’intero ordinamento,
+cercando di collegarla alle altre norme.
+Esiste poi l’analogia, che permette di applicare a un caso non disciplinato una norma prevista per
+un caso simile (analogia legis) oppure i principi generali dell’ordinamento (analogia iuris).
+L’analogia incontra però dei limiti, soprattutto per le norme penali e per le norme speciali.
+
+10. La Costituzione e le leggi costituzionali
+La Costituzione italiana è la fonte suprema dell’ordinamento ed è una Costituzione rigida.
+Essere rigida significa che non può essere modificata attraverso il normale procedimento previsto
+per le leggi ordinarie.
+La modifica della Costituzione e l’approvazione delle leggi costituzionali avvengono attraverso il
+procedimento aggravato previsto dall’articolo 138 della Costituzione.
+Esiste inoltre un limite espresso alla revisione costituzionale: la forma repubblicana non può
+essere modificata.
+Esistono poi anche limiti impliciti, legati ai principi supremi dell’ordinamento costituzionale.
+
+11. Le fonti dell’Unione europea
+Nel sistema italiano hanno un ruolo importante anche le fonti dell’Unione europea.
+In generale, il diritto dell’Unione prevale sul diritto interno nelle materie di competenza
+dell’Unione.
+I regolamenti europei sono direttamente applicabili negli Stati membri.
+Le direttive, invece, normalmente stabiliscono degli obiettivi che gli Stati devono raggiungere e
+richiedono, in linea generale, un’attuazione attraverso norme interne.
+Quando una norma interna è incompatibile con una norma europea che prevale, il giudice deve
+applicare la norma europea e disapplicare quella interna incompatibile.
+
+12. La legge ordinaria
+La legge ordinaria dello Stato è una fonte primaria e ha competenza generale, salvo le materie
+che la Costituzione riserva ad altre fonti.
+La Costituzione prevede diverse forme di riserva di legge, cioè situazioni nelle quali una
+determinata materia deve essere regolata dalla legge.
+
+Pagina 17 di 90
+
+La riserva può essere assoluta, quando la materia deve essere disciplinata interamente dalla
+legge, oppure relativa, quando la legge stabilisce i principi fondamentali e lascia alcuni aspetti ai
+regolamenti.
+Esistono anche riserve rinforzate, nelle quali la Costituzione stabilisce non solo che deve
+intervenire la legge, ma anche determinati contenuti o condizioni che la legge deve rispettare.
+13. Il decreto legislativo
+Il decreto legislativo è una fonte primaria con forza di legge, ma presenta una caratteristica
+particolare: il Governo può adottarlo solo perché il Parlamento gli ha dato il potere di farlo.
+Quindi il Governo non decide autonomamente di emanare un decreto legislativo.
+Il procedimento è composto da due momenti.
+Prima interviene il Parlamento, che approva una legge delega.
+Successivamente interviene il Governo, che, rispettando i limiti stabiliti dalla legge delega,
+approva il decreto legislativo.
+La legge delega deve indicare necessariamente tre elementi fondamentali:
+1. l’oggetto della delega, cioè la materia sulla quale il Governo può intervenire;
+2. i principi e criteri direttivi, cioè le indicazioni che il Governo deve rispettare;
+3. un termine, cioè entro quando il Governo deve esercitare la delega.
+Il Governo prepara quindi il testo del decreto legislativo, lo approva in Consiglio dei ministri e
+successivamente viene promulgato dal Presidente della Repubblica.
+La legge delega può anche prevedere che il Governo debba acquisire il parere delle commissioni
+parlamentari. Può inoltre consentire l’adozione di successivi decreti correttivi.
+È importante ricordare che esistono anche limiti impliciti alla delega: alcune materie, per la loro
+particolare importanza politica e costituzionale, non possono essere semplicemente trasferite al
+Governo.
+La legge delega è inoltre importante perché può essere utilizzata come parametro per controllare
+se il Governo ha rispettato i limiti che il Parlamento gli aveva imposto. Per questo viene
+considerata una norma interposta nel giudizio di costituzionalità.
+In parole semplici
+Parlamento → dà il permesso e stabilisce le regole.
+Governo → scrive e approva il decreto legislativo rispettando quelle regole.
+Quindi:
+Legge delega → Parlamento
+Decreto legislativo → Governo
+
+Pagina 18 di 90
+
+14. Il decreto-legge
+Il decreto-legge è anch’esso un atto del Governo con forza di legge, ma è diverso dal decreto
+legislativo.
+Nel decreto-legge il Governo può intervenire senza una precedente legge delega del Parlamento,
+ma solo in presenza di casi straordinari di necessità e urgenza, come stabilito dall’articolo 77 della
+Costituzione.
+Il decreto-legge viene deliberato dal Consiglio dei ministri e promulgato dal Presidente della
+Repubblica.
+Una volta adottato, deve essere immediatamente presentato alle Camere per la conversione in
+legge. Le Camere devono essere convocate anche se sono sciolte e devono riunirsi entro cinque
+giorni.
+Il decreto-legge è però provvisorio: dura al massimo 60 giorni.
+Se entro 60 giorni il Parlamento non lo converte in legge, il decreto-legge decade fin dall’inizio,
+cioè perde eﬃcacia retroattivamente (ex tunc).
+Questo spiega perché il decreto-legge deve essere utilizzato soltanto in situazioni realmente
+straordinarie e urgenti.
+
+15. I limiti del decreto-legge
+Il Governo non può utilizzare il decreto-legge per qualsiasi materia e in qualsiasi situazione.
+Il decreto-legge deve contenere misure immediatamente applicabili e deve avere un contenuto
+specifico, omogeneo e coerente con il titolo.
+Esistono inoltre alcuni divieti: per esempio, non si può utilizzare il decreto-legge per riprodurre un
+precedente decreto-legge la cui conversione sia stata negata da una Camera, né per regolare
+determinati rapporti sulla base di decreti-legge non convertiti. Non può inoltre ripristinare
+disposizioni dichiarate illegittime dalla Corte costituzionale.
+
+16. La conversione del decreto-legge
+Dopo che il Governo ha adottato il decreto-legge, il Parlamento deve decidere se convertirlo in
+legge.
+La conversione rappresenta il momento in cui il Parlamento riacquista concretamente la funzione
+legislativa che, in via eccezionale e temporanea, era stata esercitata dal Governo.
+Durante l’esame parlamentare, le Camere possono anche apportare modifiche al decreto-legge.
+Se invece il decreto-legge non viene convertito entro 60 giorni, perde eﬃcacia fin dall’inizio.
+Il Parlamento può comunque approvare una legge per disciplinare i rapporti e le situazioni che si
+sono create durante il periodo in cui il decreto-legge era provvisoriamente in vigore.
+
+Pagina 19 di 90
+
+17. La reiterazione dei decreti-legge
+In passato si verificava spesso il fenomeno della reiterazione.
+La reiterazione consisteva nel fatto che, quando un decreto-legge stava per perdere eﬃcacia
+senza essere convertito, il Governo adottava un nuovo decreto-legge con contenuto uguale o
+molto simile, così da prolungarne gli eﬀetti.
+La Corte costituzionale ha considerato illegittima questa pratica quando veniva utilizzata per
+ripetere continuamente lo stesso decreto senza una nuova situazione di necessità e urgenza.
+In sostanza, il Governo non può utilizzare la reiterazione per evitare il limite dei 60 giorni e per
+sostituirsi stabilmente al Parlamento.
+18. Diﬀerenza fondamentale tra decreto legislativo e decreto-legge
+Questa è una distinzione da ricordare molto bene.
+Nel decreto legislativo, il Parlamento interviene prima e autorizza il Governo attraverso una legge
+delega.
+Nel decreto-legge, invece, il Governo interviene prima, perché esiste una situazione straordinaria
+di necessità e urgenza, e il Parlamento deve intervenire dopo, convertendo il decreto in legge.
+Quindi:
+DECRETO LEGISLATIVO
+Parlamento → legge delega → Governo → decreto legislativo
+Il Governo deve rispettare oggetto, principi e criteri direttivi e termine stabiliti dal Parlamento.
+DECRETO-LEGGE
+Governo → decreto-legge urgente → Parlamento → conversione in legge entro 60 giorni
+Se non viene convertito, il decreto-legge decade.
+
+Schema finale da ricordare
+La distinzione più importante dell’intero capitolo può essere ricordata così:
+FONTI DI PRODUZIONE → sono gli atti o fatti che producono le norme.
+FONTI SULLA PRODUZIONE → stabiliscono chi può produrre le norme e come deve farlo.
+FONTI-ATTO → la norma nasce da un atto volontario di un’autorità.
+FONTI-FATTO → la norma nasce da un fatto o comportamento riconosciuto dall’ordinamento,
+come la consuetudine.
+FONTI DI COGNIZIONE → servono a far conoscere le norme, ma non le producono.
+E per i due decreti:
+
+Pagina 20 di 90
+
+DECRETO LEGISLATIVO = delega del Parlamento → Governo.
+DECRETO-LEGGE = necessità e urgenza → Governo → Parlamento entro 60 giorni.
+La frase più utile da memorizzare è quindi:
+Il decreto legislativo nasce da una delega preventiva del Parlamento; il decreto-legge nasce da
+una situazione straordinaria di necessità e urgenza e deve essere convertito dal Parlamento entro
+60 giorni.
+
+CAPITOLO 6 - I DIRITTI FONDAMENTALI
+1. I diritti fondamentali nello Stato moderno
+Lo sviluppo dello Stato moderno è stato accompagnato dalla progressiva aﬀermazione dei diritti
+fondamentali dell’uomo.
+Un momento fondamentale è stata la Dichiarazione dei diritti dell’uomo e del cittadino del 1789,
+nata durante la Rivoluzione francese. Essa aﬀermava che l’uomo possiede alcuni diritti naturali e
+inalienabili, cioè diritti che appartengono alla persona e che non possono essere eliminati
+arbitrariamente dallo Stato.
+Inizialmente si aﬀermarono soprattutto i diritti civili, cioè le libertà che proteggono l’individuo
+dall’intervento dello Stato. Sono chiamati anche libertà negative, perché chiedono allo Stato di
+non interferire. Esempi sono la libertà personale, la libertà di domicilio e il diritto di proprietà.
+Successivamente si aﬀermarono i diritti politici, cioè quei diritti che permettono al cittadino di
+partecipare alla vita dello Stato. Sono chiamati anche libertà positive, perché permettono
+all’individuo di partecipare alla formazione della volontà politica. Esempi sono il diritto di voto e il
+diritto di associarsi in partiti e sindacati.
+Dopo la crisi economica del 1929 si svilupparono maggiormente i diritti sociali, che richiedono
+un intervento dello Stato per ridurre le disuguaglianze. Sono, per esempio, il diritto alla salute,
+all’istruzione e al lavoro.
+Infine, con lo sviluppo tecnologico, scientifico ed economico, sono comparsi i cosiddetti nuovi
+diritti, o diritti di quarta generazione. Riguardano soprattutto ambiente, informazione, nuove
+tecnologie, bioetica e tutela della dignità della persona.
+Con l’espressione diritti fondamentali si comprendono quindi i diritti civili, politici, sociali e i nuovi
+diritti. I diritti umani, invece, sono i diritti riconosciuti a livello internazionale a tutte le persone e a
+tutti i popoli.
+2. Le situazioni giuridiche soggettive
+Per garantire concretamente i diritti fondamentali esistono delle istituzioni di garanzia, cioè
+autorità che hanno il compito di proteggere i diritti dei cittadini.
+Sono soggetti di diritto coloro che possiedono la capacità giuridica, cioè la possibilità di essere
+titolari di diritti e obblighi.
+Sono soggetti di diritto sia le persone fisiche, cioè gli individui, sia le persone giuridiche, come
+associazioni e società.
+
+Pagina 21 di 90
+
+La capacità giuridica si acquista normalmente alla nascita.
+La capacità di agire, invece, è la capacità di esercitare concretamente i propri diritti e di assumere
+obblighi e, normalmente, si acquista con la maggiore età.
+Le situazioni giuridiche soggettive possono essere favorevoli o sfavorevoli.
+Tra quelle favorevoli troviamo il potere giuridico, il diritto soggettivo e l’interesse legittimo.
+Il potere giuridico è la possibilità di ottenere determinati eﬀetti giuridici. È quindi una possibilità
+che può essere esercitata.
+Il diritto soggettivo consiste nella tutela diretta di un interesse concreto di una persona. Il titolare
+può quindi pretendere che gli altri rispettino il suo diritto.
+I diritti soggettivi possono essere assoluti o relativi.
+I diritti assoluti devono essere rispettati da tutti. Un esempio sono i diritti fondamentali della
+persona.
+I diritti relativi, invece, possono essere fatti valere nei confronti di soggetti determinati. Un
+esempio è il diritto che nasce da un contratto.
+L’interesse legittimo è diverso dal diritto soggettivo. In questo caso il cittadino ha una posizione di
+vantaggio collegata all’esercizio corretto di un potere pubblico. Per esempio, chi partecipa a un
+concorso pubblico ha interesse aﬃnché la pubblica amministrazione rispetti correttamente le
+regole del concorso.
+Tra le situazioni sfavorevoli troviamo invece obblighi, doveri e soggezioni.
+L’obbligo consiste nel comportamento che un soggetto deve tenere per rispettare il diritto di
+un’altra persona.
+Il dovere è un comportamento che deve essere tenuto anche senza che esista necessariamente
+un diritto di un altro soggetto.
+La soggezione è la situazione di chi si trova sottoposto all’esercizio di un potere altrui.
+3. Cittadino e straniero
+Il cittadino non è semplicemente una persona che appartiene a uno Stato: è un soggetto che
+possiede determinati diritti politici e civili e determinati doveri nei confronti dello Stato.
+Per ottenere la cittadinanza si utilizzano principalmente due criteri.
+Lo ius sanguinis attribuisce la cittadinanza in base alla discendenza: è cittadino chi nasce da
+genitori cittadini.
+Lo ius soli attribuisce invece importanza al luogo di nascita.
+In Italia la disciplina principale della cittadinanza è contenuta nella legge n. 91 del 1992.
+La cittadinanza italiana può essere acquistata, tra gli altri casi, per nascita da padre o madre
+italiani, per adozione, per matrimonio o per determinate condizioni di residenza e altri requisiti
+previsti dalla legge. È inoltre ammessa la doppia cittadinanza.
+La Costituzione stabilisce inoltre che nessun cittadino può essere privato della cittadinanza per
+motivi politici.
+
+Pagina 22 di 90
+
+Il cittadino italiano è anche cittadino dell’Unione europea.
+Lo straniero è invece colui che non possiede la cittadinanza italiana.
+La Costituzione stabilisce che la condizione giuridica dello straniero deve essere regolata dalla
+legge nel rispetto delle norme e dei trattati internazionali.
+Lo straniero presente in Italia è comunque titolare dei diritti fondamentali della persona umana. Gli
+stranieri regolarmente soggiornanti godono inoltre di numerosi diritti civili e, per i lavoratori
+regolarmente soggiornanti, deve essere garantita la parità di trattamento.
+Un’importante tutela è il diritto di asilo, riconosciuto dalla Costituzione a chi, nel proprio Paese,
+non può esercitare eﬀettivamente le libertà democratiche garantite dall’ordinamento italiano.
+
+4. La tutela internazionale dei diritti
+Nel Novecento la tutela dei diritti umani è diventata sempre più internazionale.
+Questo è avvenuto attraverso due fenomeni principali: la positivizzazione, cioè il riconoscimento
+dei diritti attraverso convenzioni internazionali, e la giurisdizionalizzazione, cioè la possibilità di
+rivolgersi a tribunali internazionali per ottenere tutela.
+Tra gli strumenti più importanti c’è la CEDU, cioè la Convenzione europea per la salvaguardia dei
+diritti dell’uomo e delle libertà fondamentali.
+La CEDU ha creato un sistema di tutela davanti alla Corte europea dei diritti dell’uomo, alla quale
+possono rivolgersi anche singoli individui, gruppi e organizzazioni non governative contro uno
+Stato.
+Un principio molto importante è che le norme della CEDU, quando entrano in contrasto con una
+norma italiana, non possono essere semplicemente disapplicate dal giudice italiano. Il problema
+di costituzionalità deve essere sottoposto alla Corte costituzionale.
+
+5. I diritti inviolabili dell’articolo 2
+L’articolo 2 della Costituzione stabilisce che la Repubblica riconosce e garantisce i diritti
+inviolabili dell’uomo, sia come singolo sia all’interno delle formazioni sociali.
+Allo stesso tempo, richiede l’adempimento dei doveri inderogabili di solidarietà politica,
+economica e sociale.
+I diritti inviolabili hanno quattro caratteristiche fondamentali:
+Assolutezza → devono essere rispettati da tutti.
+Inalienabilità e indisponibilità → non possono essere trasferiti ad altri.
+Imprescrittibilità → non si perdono semplicemente perché non vengono esercitati.
+Irrinunciabilità → il titolare non può rinunciare definitivamente ad essi.
+Questi diritti appartengono alla persona in quanto essere umano, quindi non soltanto ai cittadini
+italiani.
+L’articolo 2 protegge l’individuo anche all’interno delle formazioni sociali, come la famiglia, le
+associazioni, le comunità religiose e i sindacati. Da qui derivano due principi fondamentali: il
+
+Pagina 23 di 90
+
+principio personalista, che mette al centro la persona, e il principio pluralista, che tutela la
+persona anche nelle relazioni sociali.
+L’articolo 2 viene considerato una disposizione a fattispecie aperta. Questo significa che può
+essere utilizzato per riconoscere e proteggere anche nuovi diritti che emergono con l’evoluzione
+della società, come il diritto alla privacy, all’identità personale e alla libertà sessuale.
+
+6. I diritti della personalità
+Tra i principali diritti della personalità troviamo il diritto alla vita e all’integrità fisica, il diritto
+all’onore, il diritto all’identità personale, il diritto alla libertà sessuale e il diritto alla riservatezza.
+Il diritto alla vita protegge l’esistenza della persona e la sua integrità fisica.
+Il diritto all’onore e alla reputazione tutela l’immagine e la dignità morale della persona.
+Il diritto all’identità personale significa che ogni individuo ha diritto a essere riconosciuto per ciò
+che realmente è, con le proprie convinzioni, caratteristiche e storia personale.
+È collegato anche al diritto di conoscere le proprie origini familiari, che deve però essere
+bilanciato con altri diritti, come quello della madre all’anonimato.
+La libertà sessuale consiste nel diritto di decidere liberamente della propria sessualità ed è
+considerata un diritto fondamentale della persona.
+È collegata anche alla libertà di orientamento sessuale e all’identità di genere.
+La riservatezza, o privacy, protegge la vita privata della persona e il controllo sui propri dati
+personali.
+Con lo sviluppo delle tecnologie questo diritto è diventato particolarmente importante. Per questo
+esistono specifiche forme di tutela dei dati personali e un’autorità garante.
+
+7. La libertà personale
+La libertà personale è tutelata dall’articolo 13 della Costituzione ed è dichiarata inviolabile.
+Nessuno può essere sottoposto a detenzione, ispezione o perquisizione personale o ad altre
+restrizioni della libertà personale se non nei casi e nei modi previsti dalla legge e attraverso un
+atto motivato dell’autorità giudiziaria.
+Ci sono quindi due garanzie fondamentali:
+Riserva di legge → le limitazioni devono essere previste dalla legge.
+Riserva di giurisdizione → normalmente è necessario un provvedimento motivato del giudice.
+Esistono alcune situazioni eccezionali, come l’arresto in flagranza di reato e il fermo, nelle quali
+può intervenire inizialmente la pubblica sicurezza. Il provvedimento deve però essere comunicato
+al giudice e successivamente convalidato.
+
+Pagina 24 di 90
+
+8. I principi in materia penale
+La tutela della libertà personale è collegata ad alcuni importanti principi del diritto penale.
+Il principio di tassatività o determinatezza richiede che il comportamento vietato dalla legge
+penale sia indicato in modo suﬃcientemente chiaro.
+Il principio della personalità e della responsabilità penale significa che una persona può
+essere punita solo per un fatto che può essere attribuito a lei.
+Il principio di colpevolezza richiede che il comportamento sia collegato almeno a dolo o colpa.
+Il principio di irretroattività della legge penale stabilisce che nessuno può essere punito per un
+fatto che non era previsto come reato quando è stato commesso.
+Infine, il principio di oﬀensività richiede che il fatto costituisca una lesione o un pericolo per un
+bene o interesse tutelato dall’ordinamento.
+
+9. Misure di sicurezza, prevenzione e custodia cautelare
+Le misure di sicurezza hanno lo scopo di neutralizzare la pericolosità di una persona che ha
+commesso un reato.
+Le misure di prevenzione, invece, cercano di impedire la commissione di reati da parte di
+soggetti considerati pericolosi, anche senza che sia stato precedentemente commesso un reato.
+Diversa è la custodia cautelare, che può essere applicata prima della condanna definitiva
+quando esistono gravi indizi e particolari esigenze, come il pericolo di fuga, il rischio di
+inquinamento delle prove o il rischio che il reato venga nuovamente commesso.
+La pena deve inoltre rispettare la dignità della persona e non può consistere in trattamenti contrari
+al senso di umanità.
+La pena ha una funzione di prevenzione generale, perché dovrebbe dissuadere le altre persone
+dal commettere reati, una funzione di prevenzione speciale, perché mira a evitare che il
+condannato commetta nuovi reati, e soprattutto una funzione rieducativa del condannato.
+10. La libertà di circolazione e di espatrio
+L’articolo 16 tutela la libertà dei cittadini di circolare e soggiornare liberamente nel territorio dello
+Stato.
+Le limitazioni possono essere stabilite soltanto dalla legge e devono essere giustificate da motivi
+di sanità o sicurezza.
+La libertà di circolazione è diversa dalla libertà personale.
+In generale, si parla di libertà personale quando la misura incide anche sulla dignità e sulle
+condizioni personali dell’individuo; si parla invece di libertà di circolazione quando la limitazione
+riguarda principalmente la possibilità di spostarsi.
+L’articolo 16 tutela anche la libertà di espatrio, cioè il diritto di uscire dal territorio italiano e di
+rientrarvi, salvo gli obblighi previsti dalla legge.
+
+Pagina 25 di 90
+
+11. La libertà di domicilio
+L’articolo 14 tutela la libertà di domicilio.
+Il domicilio viene considerato come una sorta di prolungamento della libertà personale, perché
+rappresenta lo spazio nel quale la persona può vivere e svolgere le proprie attività private.
+Ispezioni, perquisizioni e sequestri possono essere eﬀettuati soltanto nei casi e nei modi stabiliti
+dalla legge e, normalmente, sulla base di un atto motivato dell’autorità giudiziaria.
+Anche qui troviamo quindi:
+riserva di legge;
+riserva di giurisdizione.
+Sono previste alcune eccezioni per esigenze particolari, come motivi di salute pubblica o esigenze
+fiscali.
+
+12. La libertà e la segretezza delle comunicazioni
+L’articolo 15 tutela la libertà e la segretezza della corrispondenza e di ogni altra forma di
+comunicazione.
+La protezione riguarda le comunicazioni rivolte a destinatari determinati. Quando invece si
+comunica a una collettività indeterminata, entra in gioco soprattutto la libertà di manifestazione
+del pensiero prevista dall’articolo 21.
+Anche per le comunicazioni esistono la riserva di legge e la riserva di giurisdizione.
+Per esempio, le intercettazioni possono essere eﬀettuate soltanto rispettando specifiche
+condizioni e con l’intervento dell’autorità giudiziaria.
+
+13. La libertà di manifestazione del pensiero
+L’articolo 21 tutela la libertà di manifestare liberamente il proprio pensiero attraverso la parola, lo
+scritto e ogni altro mezzo di diﬀusione.
+È una libertà fondamentale perché permette il confronto tra idee diverse ed è indispensabile per il
+funzionamento di uno Stato democratico.
+La libertà di manifestazione del pensiero comprende anche il diritto al silenzio, cioè la possibilità
+di scegliere di non esprimere le proprie opinioni.
+Questa libertà non è però assoluta.
+Esiste un limite esplicito, rappresentato dal buon costume.
+Esistono poi diversi limiti impliciti, che derivano dalla necessità di tutelare altri diritti e beni
+costituzionali. Per esempio, la libertà di espressione deve essere bilanciata con la tutela
+dell’onore, della reputazione, della privacy e di altri diritti della persona.
+
+Pagina 26 di 90
+
+14. La libertà di informazione e la stampa
+La libertà di manifestazione del pensiero comprende anche la libertà di informazione.
+Essa comprende tre aspetti:
+diritto di informare;
+diritto di informarsi;
+diritto di essere informati.
+Perché questa libertà sia eﬀettiva è necessario che la vita politica e istituzionale sia caratterizzata
+dalla pubblicità e dalla trasparenza.
+Esistono però alcuni segreti previsti dall’ordinamento, come il segreto professionale, il segreto
+investigativo e il segreto di Stato, quando la diﬀusione di determinate informazioni potrebbe
+danneggiare l’integrità della Repubblica.
+Per quanto riguarda la stampa, la Costituzione vieta i controlli preventivi, cioè la censura.
+Il sequestro di una pubblicazione può invece avvenire successivamente alla pubblicazione e deve
+rispettare le garanzie previste dalla Costituzione.
+Il sistema radiotelevisivo è stato progressivamente liberalizzato e la sua disciplina è stata
+collegata soprattutto al principio del pluralismo, cioè alla necessità che esistano più voci e punti di
+vista nel sistema dell’informazione.
+
+15. La libertà di religione e di coscienza
+La libertà religiosa è tutelata dalla Costituzione e dalle principali fonti internazionali sui diritti
+umani.
+L’articolo 19 garantisce a tutti la libertà di professare la propria fede religiosa e di esercitarne il
+culto, sia individualmente sia collettivamente, nel rispetto del buon costume.
+È tutelata anche la libertà di coscienza di chi non crede.
+Questa libertà è particolarmente importante in una società pluralista e caratterizzata dalla
+presenza di diverse religioni e convinzioni.
+
+16. La libertà della ricerca scientifica
+La Costituzione tutela la libertà della scienza e aﬃda alla Repubblica il compito di promuovere la
+ricerca scientifica e tecnica.
+Questa libertà deve però essere bilanciata con altri valori costituzionali, soprattutto la dignità e
+l’integrità della persona.
+Il problema diventa particolarmente importante quando si parla di biotecnologie, procreazione
+assistita, clonazione, ricerca sugli embrioni e organismi geneticamente modificati.
+
+Pagina 27 di 90
+
+Il principio fondamentale è quello del bilanciamento: la libertà della ricerca deve essere tutelata,
+ma non può trasformarsi in una violazione della dignità e degli altri diritti fondamentali della
+persona.
+Per gli OGM assume particolare importanza il principio di precauzione, cioè l’idea che, quando
+esistono possibili rischi per la salute o per l’ambiente, bisogna adottare misure di cautela.
+
+17. La libertà di insegnamento e il diritto allo studio
+L’articolo 33 garantisce la libertà di insegnamento.
+La libertà di insegnamento riguarda sia i contenuti sia i metodi dell’insegnamento, sempre nel
+rispetto degli altri valori costituzionali.
+La Costituzione prevede la presenza di scuole pubbliche e permette anche ai privati di istituire
+scuole.
+La scuola deve essere aperta a tutti e l’istruzione deve essere obbligatoria e gratuita nei limiti
+stabiliti dalla Costituzione e dalla legge.
+L’articolo 34 tutela inoltre il diritto allo studio: le persone capaci e meritevoli, anche se prive di
+mezzi economici, devono poter raggiungere i livelli più alti degli studi.
+Anche università e accademie godono di autonomia e hanno il diritto di darsi propri statuti.
+
+18. La libertà di riunione
+L’articolo 17 tutela la libertà di riunione.
+Una riunione consiste nel radunarsi volontariamente in un determinato luogo e momento per
+perseguire uno scopo comune.
+Sono comprese anche manifestazioni, cortei e processioni.
+Le riunioni devono essere pacifiche e senza armi.
+Se la riunione avviene in un luogo pubblico, deve essere dato un preavviso al questore. Il
+preavviso serve a permettere alla pubblica autorità di organizzare la sicurezza, ma non significa
+che la riunione debba essere autorizzata.
+La pubblica autorità può vietare la riunione soltanto quando esistono comprovati motivi di
+sicurezza o di incolumità pubblica.
+
+19. La libertà di associazione
+La libertà di associazione è tutelata dall’articolo 18.
+Un’associazione è un’organizzazione stabile di persone che si uniscono per raggiungere un fine
+comune.
+La Costituzione garantisce:
+la libertà di creare associazioni;
+
+Pagina 28 di 90
+
+la possibilità di creare un numero indefinito di associazioni;
+la libertà negativa di associazione, cioè il diritto di non essere obbligati a partecipare a
+un’associazione.
+Sono vietate le associazioni che perseguono fini vietati dalla legge penale.
+Sono inoltre vietate:
+le associazioni segrete, quando mirano a creare poteri occulti alternativi a quelli democratici;
+le associazioni politiche che utilizzano una organizzazione di tipo militare, perché potrebbero
+compromettere la libera competizione politica.
+È inoltre vietata la ricostituzione del partito fascista.
+
+20. La famiglia
+La Costituzione dedica particolare attenzione alla famiglia.
+L’articolo 29 considera la famiglia una società naturale fondata sul matrimonio.
+La Costituzione tutela quindi la famiglia fondata sul matrimonio, ma riconosce anche diritti e tutela
+ai figli indipendentemente dal fatto che siano nati dentro o fuori dal matrimonio.
+La famiglia è quindi una delle principali formazioni sociali all’interno delle quali la persona sviluppa
+la propria personalità.
+
+21. Il diritto all’abitazione
+Il diritto all’abitazione è riconosciuto come un interesse di rilevanza costituzionale, perché avere
+un’abitazione è collegato alla possibilità di vivere una vita dignitosa.
+Il capitolo precisa però che non si tratta, in generale, di un diritto assoluto a pretendere dallo Stato
+una casa.
+La Corte costituzionale lo ha comunque considerato una situazione giuridica importante
+soprattutto quando è necessario per garantire condizioni di vita dignitose alla persona e alla
+famiglia.
+
+22. Il conflitto tra diritti
+I diritti fondamentali possono entrare in conflitto tra loro.
+Per esempio, la libertà di manifestazione del pensiero può entrare in contrasto con il diritto
+all’onore o alla privacy.
+Possono inoltre esserci conflitti tra un diritto fondamentale e un bene di interesse collettivo, come
+la salute pubblica o la sicurezza.
+Per risolvere questi conflitti si utilizza il bilanciamento dei diritti.
+Il bilanciamento deve rispettare tre regole fondamentali:
+il sacrificio di un diritto deve essere proporzionato e ragionevole;
+
+Pagina 29 di 90
+
+non deve essere eccessivo;
+deve essere sempre conservato il contenuto essenziale del diritto sacrificato.
+Quindi non esiste, in generale, un diritto che prevale sempre sugli altri. I diversi diritti devono poter
+convivere.
+23. I doveri costituzionali
+La Costituzione non parla soltanto di diritti, ma anche di doveri.
+Il motivo è che una comunità democratica non può basarsi soltanto sulle libertà individuali: ogni
+persona deve anche contribuire alla vita della collettività.
+L’articolo 2, infatti, collega ai diritti inviolabili i doveri inderogabili di solidarietà politica,
+economica e sociale.
+Non esiste quindi una superiorità assoluta dei diritti sui doveri o dei doveri sui diritti: entrambi
+sono fondamentali per il funzionamento della comunità.
+Tra i principali doveri costituzionali troviamo il dovere di lavorare, il dovere dei genitori di
+mantenere, istruire ed educare i figli, il dovere di difendere la Patria, il dovere di contribuire alle
+spese pubbliche e il dovere di fedeltà alla Repubblica e di rispettare la Costituzione e le leggi.
+24. Il principio di uguaglianza
+Uno dei principi fondamentali della Costituzione è quello dell’uguaglianza, previsto dall’articolo 3.
+L’articolo 3 contiene due concetti diversi ma collegati:
+uguaglianza formale;
+uguaglianza sostanziale.
+L’uguaglianza formale significa che tutti sono uguali davanti alla legge e non possono essere
+discriminati per motivi come sesso, razza, lingua, religione, opinioni politiche o condizioni
+personali e sociali.
+L’uguaglianza sostanziale, invece, significa che non basta dire che tutti sono uguali davanti alla
+legge: lo Stato deve anche cercare di eliminare gli ostacoli economici e sociali che, nella realtà,
+impediscono alle persone di essere eﬀettivamente libere e uguali.
+Quindi:
+Uguaglianza formale = trattare tutti allo stesso modo davanti alla legge.
+Uguaglianza sostanziale = eliminare le disuguaglianze che impediscono una vera uguaglianza.
+
+25. Il divieto di discriminazione
+Il principio di uguaglianza vieta le discriminazioni basate, in particolare, su:
+sesso;
+razza;
+
+Pagina 30 di 90
+
+lingua;
+religione;
+opinioni politiche;
+condizioni personali e sociali.
+Questo non significa però che la legge debba trattare sempre tutti nello stesso identico modo.
+Infatti, situazioni diverse possono essere trattate diversamente quando esiste una ragionevole
+giustificazione.
+Il principio fondamentale è quindi:
+situazioni uguali → devono essere trattate allo stesso modo;
+situazioni diverse → possono essere trattate diversamente, se la diﬀerenza è ragionevole e
+giustificata.
+
+26. Il principio di ragionevolezza
+Il principio di uguaglianza è strettamente collegato al principio di ragionevolezza.
+Una legge non può creare diﬀerenze arbitrarie tra persone che si trovano in situazioni
+sostanzialmente uguali.
+Allo stesso tempo, può prevedere trattamenti diversi quando le situazioni sono realmente diverse
+e la diﬀerenza è giustificata.
+La Corte costituzionale verifica quindi se una distinzione prevista dalla legge abbia una ragione
+concreta e razionale.
+Sono quindi vietate sia le leggi che discriminano senza motivo, sia quelle che trattano allo stesso
+modo situazioni che invece sono significativamente diverse.
+
+27. L’uguaglianza sostanziale
+Il secondo comma dell’articolo 3 va oltre la semplice uguaglianza davanti alla legge.
+La Repubblica ha il compito di rimuovere gli ostacoli economici e sociali che limitano
+concretamente la libertà e l’uguaglianza delle persone.
+L’obiettivo finale è permettere il pieno sviluppo della persona umana e la partecipazione eﬀettiva
+alla vita politica, economica e sociale del Paese.
+Per raggiungere questo risultato possono essere utilizzate anche le cosiddette azioni positive,
+cioè interventi che mirano a correggere situazioni di disuguaglianza concreta.
+Un esempio è la promozione della parità tra uomini e donne nella partecipazione politica e nelle
+elezioni.
+
+Pagina 31 di 90
+
+Schema finale da ricordare
+DIRITTI FONDAMENTALI
+→ civili
+→ politici
+→ sociali
+→ nuovi diritti
+SITUAZIONI GIURIDICHE
+→ diritti soggettivi
+→ interessi legittimi
+→ poteri
+→ obblighi
+→ doveri
+→ soggezioni
+DIRITTI DELLA PERSONA
+→ vita
+→ integrità fisica
+→ onore e reputazione
+→ identità personale
+→ libertà sessuale
+→ privacy
+LIBERTÀ COSTITUZIONALI
+→ art. 13: libertà personale
+→ art. 14: domicilio
+→ art. 15: comunicazioni
+→ art. 16: circolazione ed espatrio
+→ art. 17: riunione
+→ art. 18: associazione
+→ art. 19: religione
+→ art. 21: manifestazione del pensiero
+→ art. 33-34: insegnamento e studio
+PRINCIPI FONDAMENTALI
+→ art. 2: diritti inviolabili + doveri di solidarietà
+→ art. 3: uguaglianza formale + uguaglianza sostanziale
+CONFLITTO TRA DIRITTI
+→ si risolve attraverso il bilanciamento
+→ il sacrificio deve essere ragionevole e proporzionato
+→ deve essere salvaguardato il contenuto essenziale del diritto.
+Frase da ricordare per l’esame: i diritti fondamentali sono garantiti dalla Costituzione, ma non
+sono generalmente illimitati; quando entrano in conflitto tra loro o con altri beni costituzionali,
+devono essere bilanciati secondo criteri di ragionevolezza e proporzionalità.
+
+Pagina 32 di 90
+
+CAPITOLO 7 - LE FORME DI GOVERNO
+Si definisce forma di governo tutto ciò che riguarda il modo in cui si distribuisce, tra gli organi di
+una comunità politica organizzata, il potere e il modo in cui si instaura una convivenza verso
+determinati fini, secondo le diverse forme di governo:
+• Governo presidenziale: il presidente è a capo dello Stato e il governo è eletto direttamente dal
+popolo; il modello di riferimento è quello degli Stati Uniti.
+• Governo parlamentare: il governo dipende dalla fiducia del Parlamento. Il capo dello Stato ha
+funzioni di garanzia. È la forma più adottata in Italia e nella maggior parte degli Stati europei.
+• Governo semi-presidenziale: il presidente, eletto dal popolo, detiene un potere significativo e
+convive con un governo guidato da un primo ministro che necessita della fiducia del Parlamento.
+Il modello di riferimento è la Quinta Repubblica Francese.
+• Governo direttoriale: il governo (direttorio) è eletto dal Parlamento ma non dipende dalla sua
+fiducia per la durata del mandato, come accade in Svizzera, in cui l’Assemblea federale elegge il
+governo.
+Il Consiglio federale, formato da sette componenti, svolge una funzione gerarchica e la carica di
+presidente dura un anno ed è rotatoria.
+• Altre tipologie: si parla di governo del primo ministro e governo a premier direttamente elettivo,
+dove incontriamo il caso in cui la figura del primo ministro è molto forte. Nel secondo caso il
+governo viene eletto dal corpo elettorale. La diﬀerenza sta nel fatto che una sfiducia al primo
+ministro comporta lo scioglimento automatico del Parlamento.
+
+CAPITOLO 8 - LA SOVRANITÀ POPOLARE
+La sovranità appartiene al popolo.
+L’Articolo 1 della Costituzione aﬀerma che:
+«La sovranità appartiene al popolo che la esercita nelle forme e nei limiti della Costituzione.»
+Questo significa che il potere dello Stato deriva dai cittadini, ma può essere esercitato solo
+secondo le regole previste dalla Costituzione.
+Il popolo esercita la sovranità principalmente attraverso:
+
+- il voto;
+- il referendum;
+- i partiti politici;
+- altre forme di partecipazione democratica.
+La Costituzione riconosce ai cittadini numerosi diritti politici, come votare, candidarsi alle elezioni,
+associarsi in partiti e manifestare il proprio pensiero.
+
+Pagina 33 di 90
+
+2. IL VOTO (Articolo 48)
+Il diritto di voto:
+
+- Personale: ogni cittadino vota personalmente e non può delegare altri.
+- Uguale: ogni voto ha lo stesso valore.
+- Libero: il cittadino deve poter scegliere senza pressioni o costrizioni.
+- Segreto: nessuno può conoscere la scelta dell’elettore.
+La Costituzione definisce inoltre il voto come «dovere civico», non un obbligo giuridico, ma un
+dovere morale verso la collettività.
+3. IL CORPO ELETTORALE
+È l’insieme dei cittadini titolari del diritto di voto.
+La Costituzione distingue due diritti fondamentali:
+Elettorato attivo: è il diritto di votare.
+Elettorato passivo: è il diritto di candidarsi ed essere eletti.
+4. LIMITAZIONI AL DIRITTO DI VOTO
+Il diritto di voto può essere limitato soltanto nei casi previsti dalla legge.
+Le principali cause riguardano:
+
+- incapacità civile;
+- sentenza penale definitiva;
+- casi di indegnità morale previsti dalla legge.
+Si tratta di limitazioni eccezionali, perché il diritto di voto è uno dei principali diritti politici.
+5. LE ELEZIONI
+Servono a formare gli organi rappresentativi dello Stato e degli enti territoriali.
+I cittadini eleggono:
+
+- Parlamento;
+- Parlamento europeo;
+- Presidente di Regione;
+- Consigli regionali;
+- Sindaci;
+- Consigli comunali.
+6. IL SISTEMA ELETTORALE
+È l’insieme delle regole che trasformano i voti in seggi.
+Esistono tre modelli fondamentali:
+SISTEMA MAGGIORITARIO
+Il candidato o il partito che ottiene più voti conquista il seggio.
+Può essere:
+
+- a turno unico;
+Pagina 34 di 90
+
+- a doppio turno (ballottaggio).
+Vantaggi:
+
+- favorisce governi stabili;
+- può garantire maggiore stabilità.
+Svantaggi:
+
+- penalizza le minoranze;
+- può ridurre la rappresentatività.
+SISTEMA PROPORZIONALE
+I seggi vengono distribuiti in proporzione ai voti ottenuti.
+Vantaggi:
+
+- rappresenta fedelmente il pluralismo politico;
+- valorizza anche i partiti piccoli.
+Svantaggi:
+
+- rende più diﬃcile la formazione del governo;
+- spesso è necessario formare coalizioni.
+SISTEMA MISTO
+Combina elementi del sistema maggioritario e proporzionale.
+Ha subito nel tempo diverse variazioni elettorali, rappresentando una combinazione dei due
+modelli.
+7. IL REFERENDUM
+È il principale strumento di democrazia diretta, consente ai cittadini di esprimersi direttamente su
+una determinata questione.
+Referendum costituzionale (Art. 138 Cost.)
+Serve a confermare o respingere una legge di revisione costituzionale; può essere richiesto
+quando la legge costituzionale non è stata approvata con la maggioranza dei 2/3.
+Non è richiesto il quorum.
+Referendum abrogativo (Art. 75 Cost.)
+Permette ai cittadini di eliminare totalmente o parzialmente una legge.
+Può essere richiesto da:
+
+- 500.000 elettori;
+- cinque Consigli regionali.
+Per essere valido è necessario il quorum, cioè la quota minima di partecipazione necessaria
+aﬃnché una votazione sia considerata valida.
+Sono escluse dal referendum alcune leggi:
+- tributarie;
+
+Pagina 35 di 90
+
+- di bilancio;
+- amnistia e indulto;
+- autorizzazione alla ratifica di trattati internazionali.
+REFERENDUM TERRITORIALI
+Servono a modificare i confini tra Regioni, Province e Comuni.
+REFERENDUM REGIONALI
+Sono disciplinati dagli Statuti regionali e riguardano questioni di interesse locale.
+8. IL REFERENDUM NELLA PRASSI
+I referendum hanno avuto un ruolo importante nella storia della Repubblica.
+La Corte costituzionale verifica l’ammissibilità dei quesiti prima dello svolgimento delle
+consultazioni.
+Negli ultimi anni si è discusso sulle regole relative:
+
+- al quorum;
+- al numero delle firme;
+- all’introduzione del referendum propositivo.
+9. I PARTITI POLITICI
+(Art. 49 della Cost.)
+I partiti politici sono associazioni liberamente costituite per concorrere con metodo democratico
+alla determinazione della politica nazionale.
+I partiti svolgono una funzione fondamentale:
+
+- selezionano la classe politica;
+- elaborano programmi;
+- appresentano gli interessi dei cittadini;
+- collegano società e istituzioni.
+Nel tempo il sistema di finanziamento è cambiato. Oggi il finanziamento pubblico diretto è stato
+abolito.
+Restano:
+
+- contribuzione volontaria dei cittadini;
+- il 2 per mille delle imposte ai partiti.
+Sono previsti controlli sulla trasparenza dei finanziamenti.
+10. ALTRI STRUMENTI DI PARTECIPAZIONE
+Oltre al voto e al referendum, i cittadini possono partecipare alla vita democratica attraverso:
+Petizione: richiesta rivolta alle Camere per sollecitare interventi legislativi o discutere questioni di
+interesse generale.
+Iniziativa legislativa popolare: consente ai cittadini di presentare un progetto di legge raccogliendo
+almeno 50.000 firme; il Parlamento è tenuto a esaminare la proposta, ma non è obbligato ad
+approvarla.
+
+Pagina 36 di 90
+
+CAPITOLO 9 – IL PARLAMENTO
+1. Come è composto il Parlamento italiano
+Il Parlamento italiano è un organo costituzionale complesso, formato da due Camere:
+- Camera dei deputati
+- Senato della Repubblica
+Il sistema è quindi bicamerale.
+Le due Camere hanno una posizione sostanzialmente paritaria: entrambe partecipano alla
+funzione legislativa e al rapporto fiduciario con il Governo.
+L’elezione avviene attraverso il suﬀragio universale e diretto, quindi i cittadini eleggono
+direttamente i propri rappresentanti.
+Per essere eletti sono richiesti determinati requisiti di età e il possesso dei diritti politici. La
+Costituzione e la legge prevedono inoltre casi di ineleggibilità e incompatibilità.
+L’incompatibilità si verifica quando una persona non può ricoprire contemporaneamente due
+cariche.
+L’ineleggibilità, invece, impedisce a una persona di essere eletta a causa della carica o dell’uﬃcio
+che ricopre o ha ricoperto.
+Diversa è l’incandidabilità, che impedisce di esercitare l’elettorato passivo in presenza di
+determinate condanne penali previste dalla legge.
+Nel Parlamento sono presenti anche i senatori a vita e i parlamentari eletti nella circoscrizione
+estero.
+
+2. La durata in carica delle Camere
+Le Camere durano in carica 5 anni.
+La loro durata non può essere prorogata, salvo il caso eccezionale dello stato di guerra, nel quale
+la proroga deve essere stabilita dalla legge.
+È importante distinguere:
+Proroga → prolungamento della durata normale della legislatura.
+Prorogatio → le Camere continuano ad esercitare le proprie funzioni fino alla riunione delle nuove
+Camere, per evitare un vuoto istituzionale.
+Le Camere possono inoltre essere sciolte anticipatamente dal Presidente della Repubblica.
+
+3. Il Parlamento in seduta comune
+Il Parlamento in seduta comune è formato dai deputati e dai senatori riuniti insieme.
+Si riunisce nell’aula della Camera dei deputati ed esercita soltanto le funzioni che la Costituzione
+gli attribuisce espressamente.
+
+Pagina 37 di 90
+
+Le sue funzioni sono prevalentemente elettive.
+Il Parlamento in seduta comune:
+
+- elegge il Presidente della Repubblica, con il concorso previsto dei rappresentanti regionali;
+- assiste al giuramento del Presidente della Repubblica;
+- può mettere in stato d’accusa il Presidente della Repubblica;
+- elegge una parte dei componenti del Consiglio superiore della magistratura;
+- elegge una parte dei giudici della Corte costituzionale;
+- elegge i cittadini che possono essere chiamati a integrare la Corte costituzionale nei giudizi
+d’accusa contro il Presidente della Repubblica.
+
+Il Parlamento in seduta comune è presieduto dal Presidente della Camera e utilizza il regolamento
+della Camera.
+
+4. Organizzazione e funzionamento delle Camere
+L’organizzazione delle Camere è disciplinata dalla Costituzione, dai regolamenti parlamentari,
+dalle consuetudini e dalle prassi. L’insieme di queste regole costituisce il diritto parlamentare.
+Ogni Camera:
+
+- elegge il proprio Presidente e il proprio Uﬃcio di presidenza;
+- approva il proprio regolamento;
+- organizza autonomamente i propri lavori.
+Il regolamento parlamentare deve essere approvato con la maggioranza assoluta dei componenti
+della Camera.
+Esiste quindi una vera e propria riserva di regolamento parlamentare: alcune materie relative
+all’organizzazione e al funzionamento delle Camere non possono essere disciplinate da altre fonti
+sub-costituzionali.
+
+5. Le sedute e le votazioni
+Le sedute delle Camere sono normalmente pubbliche.
+La seduta segreta è possibile, ma rappresenta un’ipotesi eccezionale.
+Di ogni seduta vengono redatti:
+
+- il processo verbale;
+- i resoconti sommari;
+- i resoconti stenografici.
+Perché una Camera possa deliberare deve essere presente il numero legale, cioè la maggioranza
+dei suoi componenti.
+Questo è il quorum strutturale.
+Una volta raggiunto il numero legale, normalmente una proposta viene approvata con la
+maggioranza semplice dei votanti.
+Questo è il quorum funzionale.
+Bisogna quindi ricordare:
+
+Pagina 38 di 90
+
+Quorum strutturale = quanti devono essere presenti.
+Quorum funzionale = quanti devono votare a favore.
+In alcuni casi la Costituzione richiede una maggioranza più elevata, cioè una maggioranza
+qualificata. La più semplice delle maggioranze qualificate è la maggioranza assoluta, pari alla
+metà più uno dei componenti dell’organo.
+
+6. Il ruolo del Governo nei lavori parlamentari
+I componenti del Governo hanno diritto di assistere alle sedute delle Camere e di essere ascoltati
+quando lo richiedono.
+Hanno invece l’obbligo di intervenire quando le Camere lo richiedono.
+Questo deriva dal rapporto fiduciario che collega Governo e Parlamento nei sistemi parlamentari.
+
+7. Lo status giuridico dei parlamentari
+La Costituzione stabilisce una serie di garanzie e regole specifiche per i parlamentari.
+Innanzitutto, nessuno può appartenere contemporaneamente alle due Camere.
+Ogni Camera verifica i titoli di ammissione dei propri membri e accerta le eventuali cause di
+ineleggibilità e incompatibilità.
+Il principio fondamentale è quello del divieto di mandato imperativo.
+L’articolo 67 stabilisce infatti che ogni parlamentare rappresenta la Nazione e non è vincolato alle
+istruzioni degli elettori o del partito.
+Questo significa che il parlamentare può esercitare liberamente le proprie funzioni e non può
+essere obbligato giuridicamente a votare in un determinato modo.
+I parlamentari ricevono inoltre un’indennità, stabilita dalla legge.
+
+8. Le immunità parlamentari
+I parlamentari godono di alcune particolari garanzie previste dall’articolo 68 della Costituzione.
+Sono soprattutto due.
+Insindacabilità
+Il parlamentare non può essere chiamato a rispondere delle opinioni espresse e dei voti dati
+nell’esercizio delle sue funzioni.
+La garanzia riguarda quindi l’attività parlamentare e serve a garantire la libertà del parlamentare
+nell’esercizio del proprio mandato.
+Non si tratta però di un privilegio personale.
+
+Pagina 39 di 90
+
+La Corte costituzionale richiede infatti un nesso funzionale tra ciò che il parlamentare ha detto o
+scritto fuori dal Parlamento e la precedente attività parlamentare.
+Se questo collegamento non esiste, l’insindacabilità non può essere applicata.
+Inviolabilità
+Il parlamentare non può subire determinate limitazioni della libertà personale senza
+l’autorizzazione della Camera di appartenenza, nei casi previsti dalla Costituzione.
+Esistono però alcune eccezioni, ad esempio quando il parlamentare viene colto nell’atto di
+commettere un delitto per il quale è obbligatorio l’arresto in flagranza o quando esiste una
+condanna definitiva.
+Oggi il parlamentare, per il resto, è sottoposto al procedimento penale come qualsiasi altro
+cittadino: non è necessaria un’autorizzazione parlamentare semplicemente per iniziare un
+procedimento contro di lui.
+Quindi, da ricordare:
+Insindacabilità → protegge opinioni e voti nell’esercizio delle funzioni.
+Inviolabilità → protegge la libertà personale del parlamentare nei casi stabiliti dalla Costituzione.
+
+9. Gli organi delle Camere
+Le due Camere hanno un’organizzazione sostanzialmente simile.
+Il primo organo fondamentale è il Presidente dell’Assemblea.
+Il Presidente:
+
+- rappresenta la Camera all’esterno;
+- dirige le sedute;
+- garantisce il corretto svolgimento dei lavori;
+- fa rispettare il regolamento;
+- dirige l’amministrazione interna.
+È aﬃancato dai vicepresidenti, dai questori e dai segretari.
+Il Presidente della Camera è considerato una figura di garanzia e imparzialità.
+L’Uﬃcio di presidenza svolge funzioni amministrative, disciplinari e politico-organizzative.
+La Conferenza dei presidenti dei gruppi parlamentari, cioè la Conferenza dei capigruppo,
+collabora con il Presidente nella programmazione dei lavori dell’aula e delle commissioni.
+Tra gli altri organi troviamo:
+
+- la Giunta per il regolamento, che si occupa dell’interpretazione e delle modifiche del
+regolamento;
+
+- la Giunta delle elezioni, che verifica la regolarità delle elezioni e le cause di ineleggibilità e
+incompatibilità;
+
+- la Giunta delle autorizzazioni, che interviene nei casi previsti dall’articolo 68;
+- il Comitato per la legislazione, che esprime pareri sulla qualità, chiarezza e semplicità dei testi
+legislativi.
+
+Pagina 40 di 90
+
+10. Le commissioni parlamentari
+Le commissioni permanenti sono suddivise in base alle materie di competenza.
+Hanno un ruolo fondamentale:
+
+- nella formazione delle leggi;
+- nell’attività di indirizzo;
+- nell’attività di controllo;
+- nell’attività di informazione.
+La composizione delle commissioni rispecchia proporzionalmente la composizione dei gruppi
+parlamentari presenti nell’Assemblea.
+Esistono anche commissioni speciali o ad hoc, create per occuparsi di questioni specifiche, e le
+commissioni d’inchiesta.
+Esistono inoltre commissioni bicamerali, composte da deputati e senatori, che svolgono funzioni
+relative a entrambe le Camere.
+Tra queste assume particolare importanza il Comitato parlamentare per la sicurezza della
+Repubblica, che controlla i servizi segreti e l’utilizzo del segreto di Stato.
+11. I gruppi parlamentari
+I gruppi parlamentari sono lo strumento attraverso il quale i partiti politici sono organizzati
+all’interno del Parlamento.
+Ogni parlamentare deve dichiarare a quale gruppo appartiene. Chi non aderisce a un gruppo o
+non può essere inserito in uno specifico gruppo confluisce nel gruppo misto.
+I gruppi svolgono un ruolo importante nell’organizzazione dei lavori parlamentari.
+I presidenti dei gruppi possono incidere sulla programmazione dei lavori e dei dibattiti, mentre le
+risorse e il tempo di aula vengono organizzati anche in funzione dei gruppi.
+12. Le funzioni delle Camere
+La Costituzione non presenta un unico elenco completo delle funzioni del Parlamento.
+La funzione principale è comunque la funzione legislativa, cioè la produzione delle leggi.
+Accanto ad essa troviamo altre importanti funzioni:
+Funzione di indirizzo politico → le Camere contribuiscono a determinare gli obiettivi politici del
+Governo e dello Stato.
+Funzione di controllo → il Parlamento controlla l’attività del Governo.
+Funzione di informazione → le Camere acquisiscono informazioni necessarie per esercitare le
+proprie funzioni.
+Queste funzioni sono strettamente collegate al rapporto fiduciario tra Parlamento e Governo.
+
+Pagina 41 di 90
+
+13. Il procedimento legislativo
+Il procedimento legislativo è il procedimento attraverso il quale una proposta diventa legge.
+Le fasi principali sono:
+1. Iniziativa
+2. Istruttoria
+3. Discussione e approvazione
+4. Promulgazione
+5. Pubblicazione
+Fase dell’iniziativa
+Possono presentare un progetto di legge:
+* il Governo;
+* ciascun membro del Parlamento;
+* ciascun Consiglio regionale;
+* il Consiglio nazionale dell’economia e del lavoro;
+* il popolo, attraverso una proposta firmata da almeno 50.000 elettori.
+I parlamentari possono presentare proposte alla Camera di appartenenza; gli altri titolari
+dell’iniziativa possono avere maggiore libertà nella scelta della Camera.
+
+14. La fase istruttoria e i tre procedimenti
+Il progetto di legge viene assegnato a una commissione permanente, in base alla materia.
+Esistono tre principali procedimenti.
+Procedimento ordinario o in sede referente
+La commissione svolge una funzione istruttoria.
+Esamina il progetto, discute il testo, lo esamina articolo per articolo e prepara una relazione da
+presentare all’Assemblea.
+La decisione finale spetta quindi all’aula.
+Procedimento in sede redigente
+La commissione prepara un testo sostanzialmente definitivo.
+L’Assemblea vota il testo predisposto dalla commissione senza poterlo modificare liberamente.
+Procedimento in sede legislativa o deliberante
+La commissione può esaminare e approvare direttamente il progetto di legge senza passaggio in
+Assemblea.
+Questo procedimento è possibile soltanto quando ricorrono le condizioni previste dalla
+Costituzione e non può essere utilizzato per alcune materie particolarmente importanti, per le
+
+Pagina 42 di 90
+
+quali esiste una riserva d’Assemblea, come le leggi costituzionali, di bilancio e di autorizzazione
+alla ratifica dei trattati.
+
+15. Discussione e approvazione della legge
+Quando viene seguito il procedimento ordinario, il progetto arriva in aula.
+Si svolgono:
+1. discussione generale;
+2. esame e votazione dei singoli articoli;
+3. votazione degli eventuali emendamenti;
+4. dichiarazioni di voto;
+5. votazione finale.
+Dopo l’approvazione da parte di una Camera, il progetto passa all’altra.
+Le due Camere devono approvare lo stesso identico testo.
+Se la seconda Camera modifica il testo, questo torna alla prima Camera.
+Questo continuo passaggio tra Camera e Senato prende il nome di navette parlamentare.
+
+16. Promulgazione e pubblicazione
+Quando entrambe le Camere approvano lo stesso testo, il progetto passa al Presidente della
+Repubblica.
+Il Presidente procede alla promulgazione.
+Dopo la promulgazione, la legge viene pubblicata nella Gazzetta Uﬃciale.
+La pubblicazione permette ai cittadini di conoscere uﬃcialmente il contenuto della legge e
+consente il successivo ingresso della legge nell’ordinamento secondo le regole previste.
+
+17. Il ciclo annuale di bilancio
+La Costituzione disciplina il bilancio pubblico e stabilisce il principio dell’equilibrio tra entrate e
+spese.
+Quando una legge comporta nuovi o maggiori oneri, deve essere indicata la relativa copertura
+finanziaria.
+Se il bilancio non viene approvato entro il termine previsto, può essere autorizzato l’esercizio
+provvisorio, per un periodo limitato.
+Il ciclo di bilancio è collegato anche alle regole dell’Unione europea in materia di finanza pubblica.
+Nel corso dell’anno il Governo presenta diversi documenti di programmazione economica e
+finanziaria.
+Il Documento di economia e finanza (DEF) indica gli obiettivi di finanza pubblica e le principali
+linee della politica economica.
+
+Pagina 43 di 90
+
+Successivamente viene presentata la Nota di aggiornamento del DEF, che tiene conto
+dell’evoluzione della situazione economica e delle indicazioni europee.
+In autunno viene presentato il progetto di bilancio e le Camere dedicano una specifica sessione di
+bilancio al suo esame e alla sua approvazione.
+
+18. La legge di delegazione europea e la legge europea
+Il sistema italiano deve adeguarsi periodicamente agli obblighi derivanti dall’Unione europea.
+Per questo sono stati introdotti due strumenti principali:
+Legge di delegazione europea → contiene soprattutto le deleghe al Governo necessarie per
+attuare le direttive europee e altre disposizioni necessarie al loro recepimento.
+Legge europea → modifica o abroga norme interne che risultano incompatibili con gli obblighi
+derivanti dall’ordinamento dell’Unione europea.
+La diﬀerenza fondamentale da ricordare è quindi:
+Legge di delegazione europea → autorizza soprattutto il Governo a recepire le direttive.
+Legge europea → adegua direttamente l’ordinamento italiano agli obblighi UE.
+
+19. Le procedure di indirizzo politico
+Le Camere partecipano alla determinazione dell’indirizzo politico attraverso diversi strumenti.
+Tra questi troviamo soprattutto:
+Mozioni → servono a provocare una deliberazione dell’Assemblea su un determinato argomento.
+Risoluzioni → servono a manifestare un indirizzo o una posizione delle Camere.
+Ordini del giorno → possono accompagnare l’esame di un provvedimento e indirizzare l’attività
+successiva del Governo.
+Questi strumenti permettono al Parlamento di influire sull’attività politica del Governo anche al di
+là della semplice approvazione delle leggi.
+
+20. Le procedure di controllo
+Il Parlamento dispone di strumenti per controllare l’operato del Governo.
+Tra i principali troviamo:
+Interrogazioni → domande rivolte al Governo per ottenere informazioni su un determinato fatto o
+comportamento.
+Interpellanze → domande rivolte al Governo per conoscere i motivi o gli intendimenti della sua
+condotta politica.
+Attraverso questi strumenti il Parlamento può verificare e rendere pubblica l’attività dell’esecutivo.
+
+Pagina 44 di 90
+
+Un altro importante strumento è la commissione d’inchiesta, che può essere istituita per indagare
+su materie di pubblico interesse.
+Le commissioni d’inchiesta dispongono, nei limiti previsti dalla Costituzione, di poteri simili a
+quelli dell’autorità giudiziaria.
+⸻
+Schema finale da ricordare
+Per ripassare velocemente il capitolo 9, tieni a mente questa struttura:
+PARLAMENTO
+→ Camera + Senato
+→ bicameralismo
+→ funzione legislativa
+→ indirizzo politico
+→ controllo
+→ informazione
+CAMERE
+→ durata 5 anni
+→ prorogatio
+→ possibile scioglimento anticipato
+PARLAMENTO IN SEDUTA COMUNE
+→ Presidente della Repubblica
+→ CSM
+→ Corte costituzionale
+→ messa in stato d’accusa del Presidente della Repubblica
+PARLAMENTARE
+→ rappresenta la Nazione
+→ divieto di mandato imperativo
+→ indennità
+→ insindacabilità
+→ inviolabilità
+ORGANI DELLE CAMERE
+→ Presidente
+→ Uﬃcio di presidenza
+→ Conferenza dei capigruppo
+→ Giunte
+→ Commissioni
+→ Gruppi parlamentari
+PROCEDIMENTO LEGISLATIVO
+→ iniziativa
+→ istruttoria
+→ discussione
+→ approvazione
+→ navette
+→ promulgazione
+→ pubblicazione
+TRE PROCEDIMENTI
+
+Pagina 45 di 90
+
+→ sede referente = commissione istruisce, aula decide
+→ sede redigente = commissione prepara il testo, aula lo approva
+→ sede deliberante = commissione approva direttamente
+FUNZIONI DEL PARLAMENTO
+→ legislativa
+→ indirizzo
+→ controllo
+→ informazione
+BILANCIO
+→ equilibrio entrate/spese
+→ copertura finanziaria
+→ ciclo annuale di bilancio
+→ DEF
+→ Nota di aggiornamento
+→ legge di bilancio
+EUROPA
+→ legge di delegazione europea = attuazione soprattutto delle direttive tramite delega al Governo
+→ legge europea = adeguamento diretto dell’ordinamento italiano agli obblighi UE.
+La cosa più importante da non confondere all’esame è questa: il Parlamento non fa soltanto le
+leggi. Svolge anche funzioni di indirizzo politico, controllo e informazione, mentre le commissioni
+hanno un ruolo centrale sia nel procedimento legislativo sia nelle altre attività parlamentari.
+
+CAPITOLO 10 - PRESIDENTE DELLA
+REPUBBLICA
+1. Alle origini della figura presidenziale
+Il Capo dello Stato è l’organo che rappresenta lo Stato nella sua unità, sia nei rapporti
+internazionali sia all’interno dell’ordinamento.
+Può essere:
+
+- un Presidente della Repubblica, eletto direttamente dal popolo oppure indirettamente da un
+collegio elettivo;
+
+- un monarca, che normalmente accede alla carica per successione ereditaria.
+Nelle monarchie contemporanee il ruolo politico del monarca si è generalmente ridotto e
+prevalgono funzioni rappresentative e di garanzia.
+In Italia il Capo dello Stato è il Presidente della Repubblica. La sua funzione fondamentale è
+rappresentare l’unità nazionale e garantire il corretto funzionamento delle istituzioni.
+
+2. Elezione e durata in carica del Presidente della Repubblica
+Il Presidente della Repubblica viene eletto dal Parlamento in seduta comune, secondo quanto
+previsto dall’art. 83 Cost
+
+Pagina 46 di 90
+
+Per l’elezione sono previste maggioranze particolarmente elevate:
+
+- nei primi tre scrutini è richiesta una maggioranza qualificata dei 2/3;
+- dal quarto scrutinio è suﬃciente la maggioranza assoluta.
+Per essere eletto Presidente occorre:
+* essere cittadino italiano;
+* avere almeno 50 anni;
+* godere dei diritti civili e politici.
+La carica dura 7 anni. La lunga durata del mandato serve a garantire al Presidente una certa
+autonomia rispetto al Parlamento che lo ha eletto.
+La carica presidenziale è incompatibile con qualsiasi altra carica.
+Il Presidente dispone inoltre di un assegno personale e di una dotazione finanziaria stabiliti dalla
+legge e può contare su un apparato amministrativo autonomo, il Segretariato generale della
+Presidenza della Repubblica.
+Supplenza
+Quando il Presidente non può temporaneamente esercitare le sue funzioni, queste vengono
+esercitate dal Presidente del Senato. Questo istituto si chiama supplenza.
+Se invece l’impedimento diventa permanente, occorre procedere a una nuova elezione del
+Presidente.
+Al termine del mandato, il Presidente diventa normalmente senatore di diritto e a vita, salvo
+rinuncia.
+Il capitolo tratta anche la riforma costituzionale del 2016, secondo la quale sarebbe cambiato il
+sistema di elezione del Presidente, eliminando i delegati regionali e modificando i quorum.
+
+3. Le attribuzioni del Presidente della Repubblica
+L’art. 87 Cost. definisce il Presidente della Repubblica come «Capo dello Stato» e rappresentante
+dell’unità nazionale.
+Il Presidente, non è titolare dell’indirizzo politico del Governo: svolge soprattutto una funzione di
+garanzia.
+Tuttavia dispone di numerosi poteri che incidono sulle diverse funzioni dello Stato.
+Un elemento fondamentale è la controfirma ministeriale prevista dall’art. 89 Cost.: gli atti del
+Presidente devono essere controfirmati da un componente del Governo. La controfirma serve
+anche a collegare l’atto alla responsabilità politica e giuridica del Governo.
+Le attribuzioni presidenziali possono essere divise in diversi gruppi.
+a. Rappresentanza esterna
+Il Presidente:
+* accredita e riceve i rappresentanti diplomatici;
+* ratifica i trattati internazionali, quando richiesta l’autorizzazione delle Camere;
+* dichiara lo stato di guerra deliberato dalle Camere;
+
+Pagina 47 di 90
+
+* compie visite uﬃciali all’estero.
+b. Rapporti con il Parlamento
+Il Presidente:
+* può nominare senatori a vita;
+* può convocare le Camere in via straordinaria;
+* indice le elezioni delle nuove Camere;
+* fissa la prima riunione delle nuove Camere;
+* invia messaggi alle Camere;
+* può sciogliere le Camere, o anche una sola di esse, rispettando i limiti costituzionali.
+Un limite importante è il cosiddetto «semestre bianco»: negli ultimi sei mesi del mandato il
+Presidente non può sciogliere le Camere, salvo il caso previsto dalla Costituzione in cui tale
+periodo coincida in tutto o in parte con gli ultimi sei mesi della legislatura.
+c. Funzione legislativa
+Il Presidente:
+* promulga le leggi;
+* può rinviare una legge alle Camere chiedendo una nuova deliberazione;
+* autorizza la presentazione alle Camere dei disegni di legge governativi;
+* emana gli atti del Governo aventi forza di legge.
+Il rinvio è quindi uno strumento attraverso cui il Presidente può chiedere al Parlamento di
+riesaminare una legge.
+Se però le Camere approvano nuovamente la legge, il Presidente deve procedere alla
+promulgazione, salvo situazioni eccezionali legate a un possibile attentato alla Costituzione.
+d. Funzione esecutiva e rapporti con il Governo
+Il Presidente:
+* nomina il Presidente del Consiglio;
+* nomina i ministri su proposta del Presidente del Consiglio;
+* riceve il giuramento del Governo;
+* accetta le dimissioni del Governo;
+* emana decreti-legge e decreti legislativi;
+* emana i regolamenti governativi;
+* nomina alcuni funzionari dello Stato;
+* conferisce le onorificenze della Repubblica;
+* ha il comando delle Forze armate;
+* presiede il Consiglio supremo di difesa;
+* può adottare determinati provvedimenti riguardanti le Regioni.
+La nomina del Presidente del Consiglio è particolarmente importante perché il Capo dello Stato
+deve individuare una persona che possa ottenere la fiducia del Parlamento.
+e. Sovranità popolare
+Il Presidente:
+* indice le elezioni delle nuove Camere;
+* indice i referendum previsti dalla Costituzione;
+* dichiara l’avvenuta abrogazione della legge sottoposta a referendum;
+* può, in determinati casi, diﬀerire l’entrata in vigore dell’abrogazione.
+
+Pagina 48 di 90
+
+f. Giurisdizione costituzionale e magistratura
+Il Presidente:
+* nomina un terzo dei giudici della Corte costituzionale;
+* presiede il Consiglio superiore della magistratura;
+* esercita altre attribuzioni previste dalla Costituzione nell’ambito della giustizia.
+Tra le attribuzioni presidenziali particolare importanza ha anche il potere di grazia.
+Il capitolo ricorda il conflitto relativo alla grazia e la posizione della Corte costituzionale, secondo
+cui la grazia costituisce una potestà decisionale del Capo dello Stato, quale organo super partes,
+pur richiedendo la controfirma ministeriale.
+Il Presidente presiede inoltre il Consiglio supremo di difesa.
+In generale, le attribuzioni del Presidente non hanno tutte la stessa natura: alcune sono
+sostanzialmente obbligatorie, altre lasciano spazio alla valutazione del Presidente e altre ancora
+possono avere una significativa rilevanza politica.
+
+4. La responsabilità del Presidente della Repubblica
+L’art. 90 Cost. stabilisce una particolare forma di irresponsabilità del Presidente.
+Il Presidente non è responsabile degli atti compiuti nell’esercizio delle sue funzioni, tranne che per
+due gravissimi reati:
+* alto tradimento;
+* attentato alla Costituzione.
+L’alto tradimento riguarda, secondo il testo, comportamenti di collusione con potenze straniere.
+L’attentato alla Costituzione non consiste in una qualsiasi violazione della Costituzione, ma in una
+condotta particolarmente grave, capace di mettere in pericolo gli elementi essenziali
+dell’ordinamento costituzionale.
+Per gli atti compiuti al di fuori dell’esercizio delle sue funzioni, invece, il Presidente risponde come
+qualsiasi altro cittadino.
+Procedimento di messa in stato d’accusa
+Il procedimento si articola in due momenti fondamentali:
+1. il Parlamento in seduta comune mette in stato d’accusa il Presidente con voto a maggioranza
+assoluta;
+2. la Corte costituzionale giudica il Presidente in composizione integrata.
+La Corte viene integrata da 16 cittadini estratti da un elenco di 45 persone formato dal
+Parlamento in seduta comune.
+Prima del giudizio vero e proprio viene svolta un’attività istruttoria, durante la quale vengono
+raccolte prove e ascoltati eventuali testimoni.
+L’istruttoria può terminare:
+* con l’archiviazione, se l’accusa è manifestamente infondata;
+* con una relazione da presentare al Parlamento in seduta comune.
+
+Pagina 49 di 90
+
+Dopo la messa in stato d’accusa, il Presidente può essere sospeso cautelativamente dalla carica.
+Il giudizio davanti alla Corte costituzionale comprende:
+* istruttoria;
+* dibattimento;
+* decisione.
+La decisione finale può essere di assoluzione o condanna ed è definitiva, salvo la possibilità di
+revisione nei casi previsti.
+
+5. Il Presidente della Repubblica nella prassi
+La Costituzione presenta il Presidente soprattutto come organo di garanzia e rappresentante
+dell’unità nazionale. Nella pratica, però, alcuni suoi poteri possono consentirgli di avere
+un’influenza significativa sulla vita politica.
+Molto dipende dai rapporti tra:
+* Presidente della Repubblica;
+* Governo;
+* Parlamento;
+* partiti politici;
+* maggioranza parlamentare.
+Il capitolo passa in rassegna le diverse Presidenze, evidenziando come il ruolo presidenziale sia
+stato interpretato in maniera diversa a seconda delle condizioni politiche.
+Einaudi operò in un sistema caratterizzato da una maggioranza politica relativamente compatta.
+Con Gronchi il Presidente assunse un ruolo più interventista nella politica interna ed estera.
+Segni e Saragat ridimensionarono invece questa tendenza.
+Con Pertini il Presidente sviluppò un rapporto molto diretto con l’opinione pubblica e assunse un
+ruolo più visibile.
+Cossiga cercò di intervenire nel periodo di crisi del sistema politico e istituzionale, arrivando a
+promuovere iniziative volte alla trasformazione dell’assetto istituzionale.
+Con Scalfaro emersero in modo particolarmente evidente le potenzialità della carica presidenziale
+durante una fase di forte instabilità politica.
+La Presidenza Ciampi fu caratterizzata anche da un’attività significativa nei confronti del
+procedimento legislativo e dall’uso del potere di rinvio.
+Napolitano esercitò un ruolo particolarmente importante durante una fase di forte instabilità
+politica, intervenendo nella formazione dei Governi e nelle situazioni di crisi.
+Il capitolo conclude questa parte facendo riferimento a Mattarella, indicato nel testo come
+Presidente in carica al momento della redazione del materiale.
+
+Pagina 50 di 90
+
+6. Il potere di scioglimento delle Camere
+Lo scioglimento anticipato delle Camere è uno dei poteri più delicati del Presidente della
+Repubblica.
+Il Presidente deve consultare i Presidenti delle Camere prima di procedere allo scioglimento,
+anche se i loro pareri non sono vincolanti.
+Anche questo atto è soggetto alla controfirma.
+Lo scioglimento non può normalmente essere esercitato durante il semestre bianco.
+Il potere di scioglimento serve soprattutto a risolvere situazioni nelle quali il Parlamento non riesce
+più a esprimere una maggioranza capace di sostenere un Governo.
+Per questo lo scioglimento può avere una funzione di stabilizzazione del sistema: quando non è
+possibile formare un Governo sostenuto da una maggioranza parlamentare, si può ricorrere a
+nuove elezioni.
+Il problema principale riguarda la natura di questo potere: ci si chiede cioè quanto il Presidente
+debba limitarsi a svolgere una funzione di garanzia e quanto possa invece compiere valutazioni di
+natura politica.
+Il capitolo evidenzia come, nella prassi, il potere di scioglimento sia stato utilizzato in situazioni
+diverse e come il suo esercizio abbia contribuito a rendere il Presidente una figura particolarmente
+importante nei momenti di crisi politica.
+Il punto centrale da ricordare è quindi che lo scioglimento delle Camere non è un semplice atto
+automatico: il Presidente deve valutare la situazione istituzionale e verificare se esistano
+alternative alla convocazione di nuove elezioni.
+Schema da ricordare
+PRESIDENTE DELLA REPUBBLICA
+→ Capo dello Stato
+→ rappresenta l’unità nazionale
+→ funzione principalmente di garanzia
+ELEZIONE
+→ Parlamento in seduta comune
+→ durata: 7 anni
+→ requisito: almeno 50 anni
+→ primi 3 scrutini: maggioranza qualificata
+→ dal 4° scrutinio: maggioranza assoluta secondo il testo
+PRINCIPALI POTERI
+→ rappresentanza internazionale
+→ rapporti con il Parlamento
+→ promulgazione e rinvio delle leggi
+→ nomina del Presidente del Consiglio e dei ministri
+→ emanazione di decreti-legge e decreti legislativi
+→ nomina di 1/3 della Corte costituzionale
+→ presidenza del CSM
+→ comando delle Forze armate
+→ referendum ed elezioni
+→ scioglimento delle Camere
+→ grazia
+
+Pagina 51 di 90
+
+CONTROFIRMA
+→ gli atti presidenziali richiedono, in generale, la controfirma ministeriale
+→ collega l’atto alla responsabilità del Governo
+RESPONSABILITÀ
+→ irresponsabilità per gli atti compiuti nell’esercizio delle funzioni
+→ eccezioni: alto tradimento e attentato alla Costituzione
+MESSA IN STATO D’ACCUSA
+→ Parlamento in seduta comune
+→ maggioranza assoluta
+→ giudizio della Corte costituzionale integrata
+SCIOGLIMENTO DELLE CAMERE
+→ potere del Presidente
+→ consultazione dei Presidenti delle Camere
+→ controfirma
+→ limite del semestre bianco
+→ strumento utilizzabile soprattutto nelle crisi parlamentari
+La cosa più importante da capire è questa: il Presidente della Repubblica non è il capo del
+Governo. È il Capo dello Stato e svolge soprattutto una funzione di garanzia, ma dispone di poteri
+che possono diventare particolarmente rilevanti nei momenti di crisi politica o istituzionale.
+
+CAPITOLO 11 - IL GOVERNO DELLA REPUBBLICA
+1. Alle origini dei moderni esecutivi
+Secondo la tradizionale divisione dei poteri, il potere esecutivo spetta al Governo.
+La funzione esecutiva consiste nel trasformare le scelte generali stabilite dal legislatore in attività
+concrete e immediate. Per questo il Governo è anche al vertice dell’amministrazione statale.
+Amministrare significa infatti trasformare le decisioni generali in provvedimenti concreti rivolti a
+destinatari determinati e finalizzati alla tutela di interessi generali.
+Il Governo, però, non svolge soltanto una funzione esecutiva: partecipa anche alla definizione
+dell’indirizzo politico e alla funzione legislativa. In particolare:
+* presenta la maggior parte dei disegni di legge approvati dal Parlamento;
+* può adottare decreti-legge e decreti legislativi;
+* contribuisce alla definizione delle politiche pubbliche;
+* dirige l’apparato amministrativo statale.
+Storicamente, la figura del Governo si è sviluppata soprattutto in Inghilterra. A partire dalla fine del
+Seicento si aﬀermò un gruppo stabile di collaboratori del sovrano e, successivamente, la figura
+del Primo ministro.
+In Italia, invece, il Governo ebbe inizialmente una posizione più debole. Il Presidente del Consiglio
+veniva considerato soprattutto un primus inter pares, cioè un soggetto sostanzialmente sullo
+stesso piano degli altri ministri.
+La situazione cambiò progressivamente con la nascita dei partiti politici e con l’allargamento del
+suﬀragio.
+
+Pagina 52 di 90
+
+Nel corso del Novecento si aﬀermò una tendenza generale al raﬀorzamento dell’esecutivo. In
+Italia, tuttavia, il problema della stabilità e della funzionalità del Governo è rimasto particolarmente
+importante.
+Il Governo italiano non si limita quindi ad “eseguire” le leggi: partecipa alla funzione legislativa,
+determina l’indirizzo politico e rappresenta il vertice dell’amministrazione statale.
+2. Il Governo italiano: organizzazione e funzioni
+Il Governo è un organo complesso, cioè formato da più organi.
+L’art. 92 Cost. individua tre componenti fondamentali:
+* Presidente del Consiglio dei ministri;
+* ministri;
+* Consiglio dei ministri.
+La disciplina costituzionale del Governo è contenuta soprattutto negli art. 92-96 Cost.
+Un articolo particolarmente importante è l’art. 95, che disciplina i rapporti tra Presidente del
+Consiglio, ministri e Consiglio dei ministri.
+Presidente del Consiglio
+Il Presidente del Consiglio dirige la politica generale del Governo e ne assume la responsabilità
+politica.
+I suoi compiti principali sono:
+* mantenere l’unità dell’indirizzo politico e amministrativo;
+* promuovere e coordinare l’attività dei ministri;
+* proporre al Presidente della Repubblica la nomina dei ministri;
+* proporre la questione di fiducia alle Camere;
+* controfirmare gli atti deliberati dal Consiglio dei ministri;
+* presentare alle Camere i disegni di legge di iniziativa governativa;
+* coordinare la politica del Governo nei rapporti con Regioni ed enti locali;
+* coordinare l’azione del Governo nell’Unione europea;
+* occuparsi della politica dell’informazione per la sicurezza;
+* avere il potere di apporre il segreto di Stato;
+* nominare i direttori dei servizi di intelligence.
+Il Presidente del Consiglio opera attraverso la Presidenza del Consiglio, che dispone di una
+propria struttura organizzativa e di autonomia contabile, finanziaria e organizzativa.
+Consiglio dei ministri
+Il Consiglio dei ministri è l’organo collegiale che determina la politica generale del Governo.
+In particolare decide:
+* sulla politica generale del Governo;
+* sugli indirizzi di politica internazionale ed europea;
+* sulla presentazione dei disegni di legge;
+* sugli atti normativi del Governo;
+* sulle principali nomine ai vertici di enti e istituzioni statali;
+* sui ricorsi alla Corte costituzionale contro le leggi regionali;
+* sui conflitti di attribuzione;
+* sull’annullamento straordinario di atti amministrativi illegittimi.
+
+Pagina 53 di 90
+
+Il Consiglio dei ministri serve anche a risolvere eventuali conflitti di competenza tra i ministri.
+Ministri
+I ministri sono al vertice dei rispettivi ministeri.
+Essi hanno una doppia responsabilità:
+* collegialmente per gli atti del Consiglio dei ministri;
+* individualmente per gli atti del proprio ministero.
+Esistono anche i cosiddetti ministri senza portafoglio. Sono ministri che non dirigono uno
+specifico ministero, ma svolgono funzioni loro attribuite dal Presidente del Consiglio e partecipano
+pienamente al Consiglio dei ministri.
+Altri organi del Governo
+La legge n. 400/1988 prevede altri organi che possono integrare la struttura governativa:
+* vicepresidenti del Consiglio;
+* sottosegretari di Stato;
+* viceministri;
+* segretario del Consiglio dei ministri;
+* comitati interministeriali;
+* commissari straordinari del Governo.
+I sottosegretari aiutano il Presidente del Consiglio o i ministri e possono esercitare determinate
+funzioni su loro delega.
+I viceministri sono sottosegretari ai quali vengono attribuite particolari competenze.
+Esistono poi comitati interministeriali, istituiti per legge in determinati settori, e comitati di ministri
+creati per esigenze specifiche.
+Il Governo può inoltre nominare commissari straordinari per realizzare determinati progetti o
+coordinare diverse amministrazioni.
+
+3. Come si forma il Governo
+Il Governo non ha una durata prestabilita: entra in carica attraverso la nomina del Presidente della
+Repubblica.
+L’art. 92 stabilisce che:
+* il Presidente della Repubblica nomina il Presidente del Consiglio;
+* il Presidente della Repubblica nomina i ministri su proposta del Presidente del Consiglio.
+Il Governo deve però ottenere la fiducia del Parlamento.
+Le consultazioni
+Prima di nominare il Presidente del Consiglio, il Presidente della Repubblica svolge normalmente
+delle consultazioni con:
+* le forze politiche;
+* i presidenti dei gruppi parlamentari;
+* i leader dei partiti.
+
+Pagina 54 di 90
+
+Le consultazioni servono a capire quale personalità possa avere il sostegno necessario in
+Parlamento.
+Il Presidente della Repubblica può poi conferire l’incarico di formare il Governo a una persona,
+che normalmente accetta con riserva.
+Dopo aver verificato la possibilità di formare una maggioranza e aver individuato i ministri,
+l’incaricato scioglie la riserva.
+A questo punto:
+1. il Presidente della Repubblica nomina il Presidente del Consiglio;
+2. nomina i ministri su proposta del Presidente del Consiglio;
+3. vengono conferiti gli eventuali incarichi ai ministri senza portafoglio;
+4. il Presidente del Consiglio e i ministri prestano giuramento.
+Con il giuramento il Governo entra in carica.
+La fiducia
+Il Governo deve presentarsi alle Camere entro 10 giorni dal giuramento per ottenere la fiducia.
+Il Presidente del Consiglio presenta il programma di Governo e si svolge il dibattito parlamentare.
+La fiducia viene approvata attraverso una mozione di fiducia.
+Il Governo deve ottenere la maggioranza semplice dei voti, rispettando il quorum strutturale
+previsto per la validità della seduta.
+Il voto avviene in modo palese mediante appello nominale.
+Il Governo che non ha ancora ottenuto la fiducia deve limitarsi all’ordinaria amministrazione e non
+dovrebbe assumere iniziative politiche di particolare rilievo.
+Il capitolo presenta anche la disciplina derivante dalla riforma costituzionale del 2016, secondo la
+quale la fiducia sarebbe stata attribuita alla sola Camera dei deputati.
+
+4. La responsabilità del Governo
+Il Governo può essere responsabile sotto diversi profili.
+Responsabilità politica
+Il Governo è legato al Parlamento dal rapporto fiduciario.
+Le Camere possono:
+* negare la fiducia;
+* approvare una mozione di sfiducia.
+La mozione di sfiducia deve essere motivata e deve essere presentata da almeno un decimo dei
+componenti della Camera interessata.
+È inoltre possibile una sfiducia individuale nei confronti di un singolo ministro.
+Esiste anche una responsabilità politica diﬀusa: l’attività del Governo può essere giudicata
+dall’opinione pubblica, anche se questo giudizio non produce automaticamente conseguenze
+giuridiche.
+
+Pagina 55 di 90
+
+Responsabilità civile e amministrativa
+I membri del Governo rispondono anche sul piano civile e amministrativo, secondo le regole
+previste per chi esercita funzioni pubbliche.
+Responsabilità penale
+Bisogna distinguere tra:
+* reati commessi al di fuori dell’esercizio delle funzioni;
+* reati commessi nell’esercizio delle funzioni.
+Per i reati estranei alle funzioni, il Presidente del Consiglio e i ministri sono giudicati come
+qualsiasi altro cittadino.
+Per i reati commessi nell’esercizio delle funzioni esiste invece una disciplina speciale prevista
+dall’art. 96 Cost.
+Le indagini preliminari sono aﬃdate a un collegio di magistrati.
+Se non viene disposta l’archiviazione, gli atti vengono trasmessi alla Camera competente per
+l’autorizzazione a procedere.
+L’autorizzazione può essere negata quando la Camera ritiene, con la maggioranza richiesta, che
+l’indagato abbia agito per la tutela di un interesse dello Stato costituzionalmente rilevante o per il
+perseguimento di un interesse pubblico preminente.
+Il capitolo ricorda inoltre che alcune leggi che prevedevano la sospensione dei processi penali nei
+confronti delle alte cariche dello Stato sono state dichiarate incostituzionali.
+
+5. Come il Governo cessa dalle funzioni
+Il Governo cessa definitivamente dalle sue funzioni quando il nuovo Governo presta giuramento
+davanti al Presidente della Repubblica.
+Quando il Governo entra in crisi, continua comunque a svolgere l’ordinaria amministrazione, cioè
+gli atti necessari per assicurare il normale funzionamento dello Stato.
+La crisi di Governo
+La crisi può derivare dalle dimissioni del Presidente del Consiglio.
+Il Presidente del Consiglio comunica la propria decisione al Presidente della Repubblica.
+Si distinguono:
+Crisi parlamentare
+→ nasce da un rapporto diretto con il Parlamento, per esempio dalla perdita della fiducia o
+dall’approvazione di una mozione di sfiducia.
+Crisi extraparlamentare
+→ si verifica quando il Governo si dimette senza che vi sia stata una formale votazione
+parlamentare di sfiducia, per esempio in seguito a gravi sconfitte politiche della maggioranza.
+Un caso diverso è il rimpasto, che consiste nella sostituzione di uno o più ministri senza che il
+Governo nel suo complesso si dimetta.
+
+Pagina 56 di 90
+
+Quando un ministro lascia l’incarico e il ministero viene temporaneamente aﬃdato a un altro
+ministro, si parla di interim.
+Il Governo deve dimettersi obbligatoriamente quando una delle Camere approva una mozione di
+sfiducia.
+Anche il voto contrario su una questione di fiducia posta dal Governo può determinare l’obbligo di
+dimissioni.
+Il capitolo ricorda che, nella prassi descritta nel testo, i Governi Prodi I e Prodi II sono stati gli unici
+ad aver ricevuto una formale sfiducia parlamentare.
+Con l’inizio di una nuova legislatura, il Governo normalmente presenta le proprie dimissioni, anche
+per consentire al Presidente della Repubblica di verificare nuovamente l’esistenza di una
+maggioranza parlamentare.
+
+6. Il Governo e i suoi rapporti con gli altri organi e soggetti
+Parlamento
+Il rapporto tra Governo e Parlamento è fondato sulla fiducia.
+Questo rapporto caratterizza l’Italia come una forma di governo parlamentare.
+Il Governo:
+* partecipa alla produzione legislativa;
+* presenta disegni di legge;
+* può adottare decreti-legge e decreti legislativi;
+* è sottoposto al controllo parlamentare;
+* riceve dal Parlamento gli indirizzi politici.
+Il Parlamento, quindi, controlla il Governo, mentre il Governo ha un ruolo fondamentale nell’attività
+parlamentare.
+Presidente della Repubblica
+Il Governo viene nominato dal Presidente della Repubblica.
+Tra i due organi esistono numerosi rapporti:
+* il Presidente nomina il Presidente del Consiglio e i ministri;
+* alcuni atti governativi assumono la forma di decreti del Presidente della Repubblica;
+* le iniziative legislative del Governo devono essere autorizzate formalmente dal Presidente;
+* gli atti presidenziali devono essere controfirmati dal Presidente del Consiglio o dal ministro
+competente.
+Corte costituzionale
+Il Governo può rivolgersi alla Corte costituzionale.
+Il Presidente del Consiglio, sulla base di una deliberazione del Consiglio dei ministri:
+* può sollevare conflitti di attribuzione;
+* può impugnare direttamente una legge regionale;
+* può difendere lo Stato nei giudizi costituzionali promossi dalle Regioni;
+* può intervenire nei giudizi relativi alla legittimità costituzionale delle leggi.
+
+Pagina 57 di 90
+
+Magistratura
+Il Governo non può intervenire sulla carriera dei magistrati né sull’esercizio della giurisdizione.
+Esiste però un’importante attribuzione del ministro della Giustizia: può promuovere l’azione
+disciplinare nei confronti dei magistrati davanti al Consiglio superiore della magistratura.
+Regioni ed enti locali
+Il raccordo tra Governo e autonomie territoriali avviene soprattutto attraverso:
+* Conferenza Stato-Regioni;
+* Conferenza Stato-città e autonomie locali;
+* Conferenza unificata.
+Questi organismi permettono il coordinamento tra Stato, Regioni ed enti locali nei processi
+decisionali che li riguardano.
+Unione europea
+Il Governo ha un ruolo fondamentale nel processo decisionale dell’Unione europea.
+Il Presidente del Consiglio partecipa al Consiglio europeo, mentre i ministri partecipano alle
+riunioni del Consiglio dell’Unione europea.
+Per questo il Governo è l’organo costituzionale italiano che partecipa più direttamente alla
+formazione delle decisioni europee.
+Schema da ricordare
+GOVERNO
+→ potere esecutivo
+→ vertice dell’amministrazione statale
+→ indirizzo politico
+→ partecipa alla funzione legislativa
+COMPOSIZIONE
+→ Presidente del Consiglio
+→ Ministri
+→ Consiglio dei ministri
+PRESIDENTE DEL CONSIGLIO
+→ dirige la politica generale
+→ coordina i ministri
+→ propone i ministri al Presidente della Repubblica
+→ coordina l’attività del Governo
+→ rappresenta il Governo nei rapporti con UE e autonomie
+CONSIGLIO DEI MINISTRI
+→ determina la politica generale
+→ approva i principali atti normativi
+→ risolve i conflitti tra ministri
+→ decide sulle principali questioni politiche
+FORMAZIONE DEL GOVERNO
+→ consultazioni del Presidente della Repubblica
+→ incarico
+→ nomina Presidente del Consiglio e ministri
+
+Pagina 58 di 90
+
+→ giuramento
+→ presentazione alle Camere
+→ voto di fiducia
+FIDUCIA
+→ collega Governo e Parlamento
+→ senza fiducia il Governo non può esercitare pienamente la propria funzione politica
+RESPONSABILITÀ
+→ politica
+→ civile
+→ amministrativa
+→ penale
+CESSAZIONE
+→ dimissioni
+→ mozione di sfiducia
+→ perdita della fiducia
+→ nuova legislatura
+→ il Governo resta in carica per l’ordinaria amministrazione fino al giuramento del nuovo Governo
+RAPPORTI
+→ Parlamento: fiducia e controllo
+→ Presidente della Repubblica: nomina e controfirma
+→ Corte costituzionale: conflitti e giudizi costituzionali
+→ Magistratura: nessuna direzione della giurisdizione
+→ Regioni/enti locali: Conferenze
+→ UE: partecipazione al processo decisionale europeo
+La cosa fondamentale da capire è questa: il Governo è il centro dell’indirizzo politico e dell’attività
+esecutiva, ma in Italia deve mantenere il rapporto fiduciario con il Parlamento. Quindi Governo e
+Parlamento sono strettamente collegati: il Governo dirige e propone, mentre il Parlamento
+sostiene o nega la fiducia e ne controlla l’attività.
+
+CAPITOLO 12 - GLI ORDINAMENTI REGIONALI E
+LOCALI
+5. L’ordinamento delle Regioni a statuto ordinario
+La potestà statutaria delle Regioni è stata raﬀorzata dalla riforma del 1999.
+Lo Statuto regionale disciplina principalmente:
+* la forma di governo della Regione;
+* i principi fondamentali di organizzazione e funzionamento;
+* l’esercizio dell’iniziativa popolare;
+* i referendum regionali;
+* le modalità di pubblicazione delle leggi e dei regolamenti.
+Lo Statuto deve rispettare la Costituzione e, in particolare, il principio dell’armonia con la
+Costituzione.
+
+Pagina 59 di 90
+
+La Corte costituzionale ha chiarito che alcune dichiarazioni contenute negli Statuti, relative ai
+valori e ai principi della comunità regionale, hanno soprattutto un valore politico-culturale e non
+possono attribuire alla Regione competenze che non le spettano.
+Approvazione dello Statuto
+Lo Statuto viene approvato dal Consiglio regionale con:
+* maggioranza assoluta dei componenti;
+* due deliberazioni successive;
+* almeno due mesi di distanza tra le due deliberazioni.
+Il Governo può impugnarlo davanti alla Corte costituzionale entro 30 giorni dalla pubblicazione.
+Può inoltre essere richiesto un referendum sullo Statuto da una parte dei consiglieri regionali o
+degli elettori regionali.
+Organi della Regione
+Gli organi fondamentali sono:
+* Consiglio regionale → esercita la funzione legislativa;
+* Giunta regionale → esercita la funzione esecutiva;
+* Presidente della Giunta → vertice dell’esecutivo regionale;
+* Consiglio delle autonomie locali → favorisce i rapporti tra Regione ed enti locali.
+Il Presidente della Regione dirige la politica della Giunta ed è responsabile dell’attività
+dell’esecutivo.
+Il modello ordinario prevede l’elezione diretta del Presidente da parte dei cittadini.
+Il Presidente nomina e revoca i componenti della Giunta.
+Un principio fondamentale è aut simul stabunt, aut simul cadent: se il Presidente viene meno alla
+carica, normalmente si scioglie anche il Consiglio regionale e si procede a nuove elezioni.
+Lo Statuto può prevedere un modello diverso, con elezione del Presidente da parte del Consiglio
+regionale.
+La Regione possiede inoltre competenze in materia elettorale, nel rispetto dei principi
+fondamentali stabiliti dalla legge dello Stato.
+
+6. La ripartizione delle competenze legislative
+Questa è una delle parti più importanti del capitolo.
+La riforma del Titolo V ha modificato il sistema di distribuzione delle competenze legislative tra
+Stato e Regioni.
+L’art. 117 Cost. distingue principalmente tre tipi di competenza.
+1. Competenza esclusiva dello Stato
+In queste materie può legiferare soltanto lo Stato.
+Tra gli esempi troviamo:
+
+Pagina 60 di 90
+
+* immigrazione;
+* difesa e Forze armate;
+* tutela dell’ambiente;
+* altre materie attribuite direttamente allo Stato dalla Costituzione.
+Alcune competenze statali sono definite trasversali, perché permettono allo Stato di intervenire
+anche in ambiti che normalmente coinvolgerebbero competenze regionali.
+2. Competenza concorrente
+In queste materie intervengono sia Stato sia Regioni.
+Il meccanismo è:
+Stato → stabilisce i principi fondamentali
+Regioni → disciplinano concretamente la materia
+Il problema principale consiste nello stabilire dove finiscono i principi fondamentali dello Stato e
+dove comincia la competenza regionale.
+Per questo la Corte costituzionale svolge un ruolo fondamentale nel risolvere i conflitti tra Stato e
+Regioni.
+Il materiale ricorda inoltre che lo Stato può emanare norme di dettaglio in via suppletiva: queste
+operano finché la Regione non disciplina autonomamente la materia.
+3. Competenza residuale delle Regioni
+Tutto ciò che non rientra nelle materie di competenza statale può spettare alle Regioni.
+Tuttavia la Corte costituzionale ha precisato che non basta dire che una materia non è
+espressamente indicata tra quelle statali.
+Prima bisogna verificare se essa possa comunque essere ricondotta a una materia di competenza
+statale o concorrente.
+Esempi di materie regionali residuali sono:
+* turismo;
+* commercio;
+* trasporto pubblico.
+Concorrenza di competenze
+Una stessa materia può coinvolgere competenze diverse.
+In questi casi la Corte costituzionale utilizza soprattutto:
+* criterio di prevalenza;
+* principio di leale collaborazione.
+La leale collaborazione serve a evitare che Stato e Regioni esercitino le proprie competenze in
+modo conflittuale.
+Può realizzarsi attraverso le intese.
+Il testo distingue:
+* intese forti → l’accordo è necessario;
+
+Pagina 61 di 90
+
+* intese deboli → è suﬃciente che sia stato eﬀettivamente ricercato un accordo.
+Principio di sussidiarietà
+La Corte costituzionale ha riconosciuto che lo Stato può intervenire anche in materie regionali
+quando esistono esigenze unitarie.
+Questo intervento deve rispettare:
+* ragionevolezza;
+* proporzionalità;
+* leale collaborazione.
+Quindi lo Stato può assumere determinate funzioni regionali quando esse devono essere
+esercitate unitariamente, ma non può farlo arbitrariamente.
+Potestà regolamentare
+L’art. 117 disciplina anche la potestà regolamentare.
+In linea generale:
+* nelle materie di competenza legislativa esclusiva statale → potestà regolamentare dello Stato;
+* nelle altre materie → potestà regolamentare delle Regioni.
+Il problema nasce quando una materia ha rilevanza nazionale ma, formalmente, rientra nelle
+competenze regionali. Il testo sottolinea quindi la diﬃcoltà di tracciare sempre un confine netto tra
+Stato e Regioni.
+7. I rapporti con gli altri soggetti
+Le Regioni non sono isolate, ma devono coordinarsi con altri soggetti dell’ordinamento.
+Rapporti internazionali
+Le Regioni possono concludere accordi internazionali nelle materie di propria competenza, nei
+casi e nei limiti previsti dalla legge statale.
+Possono inoltre attuare ed eseguire gli accordi internazionali conclusi dallo Stato quando
+riguardano materie regionali.
+Rapporti con l’Unione europea
+Le Regioni partecipano sia alla:
+fase ascendente
+→ partecipazione alla formazione delle decisioni dell’Unione europea;
+sia alla:
+fase discendente
+→ attuazione ed esecuzione degli atti dell’Unione europea.
+Le Regioni possono quindi dare attuazione alle direttive europee nelle materie di propria
+competenza.
+
+Pagina 62 di 90
+
+Rapporti con lo Stato
+Il coordinamento tra Stato e Regioni avviene soprattutto attraverso il sistema delle Conferenze.
+La più importante è la Conferenza Stato-Regioni, che svolge funzioni consultive sulle questioni
+che incidono sulle competenze regionali.
+Rapporti tra Regioni
+Le Regioni possono stipulare intese tra loro e creare organismi comuni.
+Le intese devono essere ratificate attraverso una legge regionale.
+Rapporti con gli enti locali
+Le Regioni hanno importanti competenze nei confronti degli enti locali.
+Ogni Regione deve prevedere nello Statuto il Consiglio delle autonomie locali, che serve come
+organo di consultazione tra Regione ed enti locali.
+Il suo parere non può però impedire al Consiglio regionale di approvare una legge.
+8. L’ordinamento degli enti locali
+Gli enti locali principali sono:
+* Comuni;
+* Province;
+* Città metropolitane.
+Sono enti autonomi, ma non possiedono potestà legislativa.
+Possono invece:
+* adottare propri Statuti;
+* adottare regolamenti;
+* organizzare autonomamente le proprie funzioni;
+* avere autonomia finanziaria e impositiva.
+Il testo fondamentale in materia di enti locali è il TUEL.
+Il Comune
+Il Comune è l’ente più vicino ai cittadini ed è considerato un ente a fini generali.
+Questo significa che, oltre a svolgere le funzioni che gli sono attribuite dalla legge, può occuparsi
+di tutte le attività utili alla cura degli interessi della propria comunità.
+Gli organi fondamentali sono:
+Sindaco
+→ vertice dell’amministrazione comunale.
+Giunta
+→ organo esecutivo.
+Consiglio comunale
+→ organo di indirizzo politico-amministrativo e di controllo.
+
+Pagina 63 di 90
+
+Il Sindaco
+Il Sindaco viene eletto direttamente dai cittadini.
+Dura in carica 5 anni.
+Ha numerosi compiti:
+* rappresenta il Comune;
+* convoca e presiede la Giunta;
+* nomina e revoca gli assessori;
+* sovrintende al funzionamento dell’amministrazione;
+* esercita alcune funzioni attribuitegli dallo Stato e dalle Regioni;
+* può adottare ordinanze contingibili e urgenti in materia sanitaria e di igiene pubblica;
+* nomina i responsabili degli uﬃci e dei servizi;
+* nomina e revoca i rappresentanti del Comune presso altri enti.
+La Giunta
+La Giunta:
+* collabora con il Sindaco;
+* svolge le funzioni che la legge o lo Statuto non attribuiscono al Consiglio o al Sindaco.
+Il Consiglio comunale
+Il Consiglio:
+* approva gli atti fondamentali dell’ente;
+* indirizza l’attività del Sindaco e della Giunta;
+* controlla l’attività dell’esecutivo.
+Il modello comunale è quindi caratterizzato da un vertice monocratico, rappresentato dal Sindaco.
+Se il Sindaco viene sfiduciato o si verificano determinate cause di cessazione, si scioglie anche il
+Consiglio e si procede a nuove elezioni.
+
+Gli enti di area vasta
+
+* Province;
+* Città metropolitane;
+* Roma Capitale;
+* Province montane di confine.
+Le Province hanno perso progressivamente alcune delle loro funzioni tradizionali.
+Le Città metropolitane svolgono funzioni proprie degli enti territoriali di area vasta.
+Gli organi principali sono:
+* Sindaco metropolitano;
+* Consiglio metropolitano;
+* Conferenza metropolitana.
+Per le Province:
+
+Pagina 64 di 90
+
+* Presidente della Provincia;
+* Consiglio provinciale;
+* Assemblea dei sindaci.
+Il sistema è caratterizzato dal fatto che gli organi di questi enti non sono normalmente eletti
+direttamente dai cittadini, ma derivano dagli amministratori comunali, secondo il modello previsto
+dal testo.
+Gestione associata delle funzioni
+I Comuni possono collaborare per svolgere insieme determinate funzioni.
+Gli strumenti principali sono:
+Unioni di Comuni
+→ più Comuni collaborano stabilmente per esercitare insieme funzioni e servizi.
+Fusioni
+→ due o più Comuni vengono unificati e danno vita a un nuovo Comune.
+Convenzioni
+→ accordi attraverso i quali i Comuni stabiliscono come svolgere insieme determinate attività e
+come ripartire gli obblighi.
+Accordi di programma
+→ utilizzati soprattutto per realizzare opere pubbliche che richiedono il coordinamento di più enti.
+
+9. Le funzioni amministrative e il principio di sussidiarietà
+L’art. 118 Cost. stabilisce come devono essere distribuite le funzioni amministrative.
+Il principio fondamentale è la sussidiarietà verticale.
+Significa che le funzioni devono essere attribuite, in linea generale, all’ente più vicino ai cittadini.
+Quindi:
+Comune → Provincia/Città metropolitana → Regione → Stato
+L’intervento dell’ente superiore è giustificato quando è necessario per garantire esigenze di
+carattere unitario.
+Il sistema si basa su tre criteri fondamentali.
+Adeguatezza
+La funzione deve essere aﬃdata all’ente che possiede le capacità necessarie per svolgerla.
+Se un ente non è in grado di esercitarla adeguatamente, la funzione può essere attribuita a un
+livello superiore.
+Diﬀerenziazione
+Le funzioni devono essere distribuite tenendo conto delle caratteristiche dei diversi territori.
+Situazioni diverse possono quindi richiedere soluzioni diverse.
+
+Pagina 65 di 90
+
+Sussidiarietà
+L’ente più vicino al cittadino deve essere preferito, salvo che esigenze di carattere unitario
+rendano necessario l’intervento di un livello superiore.
+Sussidiarietà orizzontale
+L’art. 118 prevede anche la sussidiarietà orizzontale.
+In questo caso il rapporto non è tra diversi livelli di governo, ma tra pubbliche amministrazioni e
+cittadini.
+Gli enti territoriali devono favorire l’iniziativa autonoma dei cittadini, singoli o associati, nello
+svolgimento di attività di interesse generale.
+Quindi la sussidiarietà ha due dimensioni:
+Verticale
+→ distribuzione delle funzioni tra Stato, Regioni ed enti locali.
+Orizzontale
+→ collaborazione tra pubbliche amministrazioni e cittadini.
+
+10. L’autonomia finanziaria e fiscale delle Regioni e degli enti locali
+L’art. 119 Cost. riconosce a Regioni ed enti locali autonomia finanziaria sia dal lato delle entrate
+sia dal lato delle spese.
+Devono però rispettare:
+* equilibrio di bilancio;
+* principi di coordinamento della finanza pubblica;
+* principi del sistema tributario.
+Gli enti possono anche ricorrere all’indebitamento, ma principalmente per finanziare spese di
+investimento, come la costruzione di infrastrutture.
+Non possono invece utilizzare l’indebitamento per finanziare normalmente le spese correnti.
+Le principali fonti di finanziamento
+Le risorse degli enti territoriali derivano principalmente da:
+1. Tributi ed entrate proprie
+→ entrate derivanti dalla potestà impositiva o dai servizi oﬀerti.
+2. Compartecipazione ai tributi erariali
+→ gli enti ricevono una quota del gettito di alcune imposte nazionali riferibile al loro territorio.
+3. Fondo perequativo
+→ serve a ridurre le diﬀerenze tra territori con diversa capacità fiscale.
+Le risorse del fondo perequativo sono normalmente trasferite senza vincolo di destinazione,
+permettendo agli enti di decidere come utilizzarle.
+
+Pagina 66 di 90
+
+Principio di congruità
+Le risorse devono essere suﬃcienti a finanziare le funzioni attribuite all’ente.
+Quindi:
+più funzioni → necessità di adeguate risorse finanziarie.
+Il testo parla anche di federalismo fiscale, fondato sull’idea che ogni ente debba disporre di
+risorse proprie suﬃcienti e che lo Stato intervenga per garantire le risorse necessarie, soprattutto
+in relazione ai livelli essenziali delle prestazioni.
+Il sistema deve inoltre rispettare il coordinamento della finanza pubblica, anche per evitare
+squilibri eccessivi e rispettare gli obblighi derivanti dall’Unione europea.
+11. I poteri di controllo dello Stato
+La riforma del Titolo V ha ridotto i tradizionali controlli preventivi dello Stato sulle Regioni.
+Oggi, quando una Regione approva una legge, questa non deve più essere sottoposta
+preventivamente al controllo del Governo.
+Il Governo può però impugnare la legge regionale davanti alla Corte costituzionale entro il termine
+previsto.
+Lo Stato conserva comunque alcuni importanti poteri di controllo.
+Potere sostitutivo
+L’art. 120 Cost. permette al Governo di intervenire nei confronti di Regioni ed enti locali in
+determinate situazioni, ad esempio:
+* mancato rispetto di norme e trattati internazionali;
+* violazione della normativa europea;
+* grave pericolo per la sicurezza pubblica;
+* necessità di tutelare l’unità giuridica o economica della Repubblica.
+Il potere sostitutivo deve rispettare:
+* sussidiarietà;
+* leale collaborazione;
+* garanzie procedurali;
+* proporzionalità dell’intervento.
+Controllo sugli organi regionali
+Lo Stato può arrivare allo scioglimento del Consiglio regionale o alla rimozione del Presidente
+della Regione in situazioni particolarmente gravi.
+È una soluzione estrema, prevista quando:
+* vengono compiuti atti contrari alla Costituzione;
+* vengono commesse gravi violazioni di legge;
+* esistono gravi ragioni di sicurezza nazionale.
+Lo scioglimento e la rimozione vengono disposti con decreto del Presidente della Repubblica.
+Controllo sugli enti locali
+
+Pagina 67 di 90
+
+Anche i consigli degli enti locali possono essere sciolti in determinati casi, ad esempio:
+* atti contrari alla Costituzione;
+* mancata approvazione del bilancio;
+* gravi violazioni;
+* infiltrazioni o condizionamenti mafiosi.
+Esistono inoltre forme di controllo interno, soprattutto il controllo di gestione, che verifica:
+* quantità dei servizi;
+* qualità;
+* costi;
+* risultati raggiunti.
+Il controllo esterno sulla gestione finanziaria è aﬃdato alla Corte dei conti.
+12. Le Regioni a statuto speciale
+L’art. 116 Cost. riconosce forme particolari di autonomia a cinque Regioni:
+* Sicilia;
+* Sardegna;
+* Valle d’Aosta;
+* Trentino-Alto Adige/Südtirol;
+* Friuli-Venezia Giulia.
+Nel caso del Trentino-Alto Adige, un ruolo particolare è svolto dalle Province autonome di Trento e
+Bolzano.
+La specialità deriva dal fatto che queste Regioni possiedono Statuti speciali, adottati con legge
+costituzionale.
+Per questo gli Statuti possono prevedere un livello di autonomia maggiore rispetto a quello delle
+Regioni ordinarie.
+Le Regioni speciali hanno generalmente:
+* competenze legislative più ampie;
+* competenze legislative esclusive in determinate materie;
+* competenze concorrenti;
+* competenze attuative e integrative della legislazione statale;
+* maggiore autonomia finanziaria.
+La loro potestà legislativa è comunque sottoposta a determinati limiti, tra cui quelli derivanti dalla
+Costituzione e dagli obblighi internazionali.
+Per quanto riguarda la forma di governo, il materiale richiama la tendenza verso l’elezione diretta
+del Presidente della Regione e il collegamento tra la sorte del Presidente e quella del Consiglio
+regionale.
+Schema da ricordare
+REPUBBLICA
+→ Stato + Regioni + Province + Città metropolitane + Comuni
+REGIONI ORDINARIE
+→ Statuto
+→ Consiglio regionale = legislativo
+
+Pagina 68 di 90
+
+→ Giunta = esecutivo
+→ Presidente della Regione = vertice dell’esecutivo
+ART. 117 → COMPETENZE LEGISLATIVE
+→ Stato = competenza esclusiva
+→ Stato + Regioni = competenza concorrente
+→ Regioni = competenza residuale
+RAPPORTI STATO-REGIONI
+→ Conferenza Stato-Regioni
+→ leale collaborazione
+→ intese
+→ principio di sussidiarietà
+ENTI LOCALI
+→ Comune
+→ Provincia
+→ Città metropolitana
+COMUNE
+→ Sindaco = vertice
+→ Giunta = esecutivo
+→ Consiglio = indirizzo e controllo
+ART. 118 → FUNZIONI AMMINISTRATIVE
+→ sussidiarietà verticale
+→ adeguatezza
+→ diﬀerenziazione
+→ sussidiarietà orizzontale
+ART. 119 → FINANZA
+→ autonomia di entrata e spesa
+→ tributi propri
+→ compartecipazioni
+→ fondo perequativo
+→ equilibrio di bilancio
+→ federalismo fiscale
+CONTROLLO DELLO STATO
+→ potere sostitutivo
+→ scioglimento degli organi regionali in casi estremi
+→ controllo sugli enti locali
+→ Corte dei conti
+REGIONI SPECIALI
+→ Sicilia
+→ Sardegna
+→ Valle d’Aosta
+→ Trentino-Alto Adige/Südtirol
+→ Friuli-Venezia Giulia
+→ maggiore autonomia grazie agli Statuti speciali
+La cosa più importante da capire è questa: il Titolo V distribuisce il potere tra Stato, Regioni ed
+enti locali. Lo Stato mantiene alcune competenze esclusive, le Regioni esercitano competenze
+concorrenti e residuali, mentre i Comuni e gli altri enti locali svolgono soprattutto funzioni
+amministrative secondo il principio di sussidiarietà.
+
+Pagina 69 di 90
+
+CAPITOLO 13: LE PUBBLICHE AMMINISTRAZIONI
+2. L’organizzazione per i ministeri e per gli enti
+L’unità organizzativa principale dell’amministrazione centrale dello Stato è il ministero, al cui
+vertice si trova un ministro.
+Il ministro è un organo individuale che dirige un determinato dicastero ed è anche componente
+del Governo. Tra i suoi compiti rientra anche la vigilanza sugli enti che operano nel settore di sua
+competenza.
+Nel testo vengono indicati i principali ministeri e le relative funzioni: aﬀari esteri, interno, giustizia,
+difesa, economia e finanze, sviluppo economico, politiche agricole, ambiente, infrastrutture e
+trasporti, lavoro, istruzione e ricerca, beni culturali e salute.
+L’organo può essere considerato in due modi:
+* come persona fisica che esercita una funzione;
+* come centro di competenze, cioè come insieme delle competenze attribuite a un determinato
+soggetto.
+In ogni caso, l’organo ha bisogno di un apparato amministrativo che gli permetta di svolgere le
+proprie funzioni.
+Nel tempo il modello tradizionale dei ministeri si è modificato attraverso diverse riforme:
+* decentramento regionale e locale → trasferimento di funzioni e risorse alle Regioni e agli enti
+locali;
+* creazione e riorganizzazione di enti pubblici → enti dotati di propria personalità giuridica e
+autonomia;
+* privatizzazioni → alcune attività precedentemente svolte direttamente dallo Stato sono state
+trasferite a società per azioni, come nel caso di ENI, ENEL, Ferrovie dello Stato e Poste Italiane;
+* agenzie → svolgono attività precedentemente aﬃdate ai ministeri, possedendo una certa
+autonomia funzionale e organizzativa, ma rimanendo sottoposte ai poteri ministeriali di indirizzo e
+vigilanza;
+* autorità amministrative indipendenti → regolano determinati settori cercando di garantire
+imparzialità e autonomia rispetto al Governo.
+Gli organi ausiliari del Governo sono previsti dalla Costituzione e sono caratterizzati da una
+posizione di indipendenza rispetto al Governo.
+I principali sono:
+Consiglio di Stato
+È un organo di consulenza giuridico-amministrativa del Governo e svolge anche funzioni
+giurisdizionali. In sede consultiva può esprimere pareri facoltativi o obbligatori. Il Governo, in
+generale, può decidere se uniformarsi o meno al parere.
+Corte dei conti
+Svolge diverse funzioni:
+* controllo preventivo di legittimità sugli atti del Governo;
+* controllo successivo sulla gestione del bilancio;
+* controllo sulla gestione finanziaria degli enti ai quali lo Stato contribuisce;
+
+Pagina 70 di 90
+
+* funzioni giurisdizionali nelle materie previste dalla legge.
+CNEL
+Il Consiglio nazionale dell’economia e del lavoro è anch’esso indicato dalla Costituzione tra gli
+organi di consulenza.
+
+3. L’organizzazione per le autorità indipendenti
+Le autorità amministrative indipendenti sono organismi collocati in una posizione di autonomia
+rispetto al Governo.
+La loro caratteristica fondamentale è che operano direttamente sulla base della Costituzione e
+della legge, senza essere sottoposte alla normale direzione politica del Governo e dei ministeri.
+La loro funzione è garantire l’imparzialità nella regolazione di settori nei quali sono presenti
+numerosi interessi diversi.
+Tra le principali autorità ricordate dal testo troviamo:
+* CONSOB → vigilanza sui mercati finanziari e di borsa;
+* Commissione di garanzia sullo sciopero → tutela il diritto di sciopero conciliandolo con i diritti
+fondamentali degli utenti;
+* Autorità garante della concorrenza e del mercato → tutela la concorrenza e svolge funzioni
+antitrust;
+* Autorità per l’energia → regola il settore dell’energia e tutela utenti e consumatori;
+* Garante per la protezione dei dati personali → tutela il trattamento dei dati personali;
+* AGCOM → regola il settore delle comunicazioni e tutela il pluralismo dell’informazione;
+* Autorità garante per l’infanzia e l’adolescenza → tutela i diritti dei minori;
+* Autorità di regolazione dei trasporti → interviene nel settore dei trasporti;
+* IVASS → vigila sul sistema assicurativo;
+* ANAC → previene la corruzione e promuove la trasparenza nella pubblica amministrazione.
+Le autorità hanno strutture, modalità di nomina e durata diﬀerenti. Contro le loro decisioni è
+possibile ricorrere al giudice amministrativo.
+Un problema importante riguarda il fatto che queste autorità esercitano poteri molto rilevanti
+senza essere sottoposte allo stesso tipo di rapporto politico con il Parlamento e il Governo che
+caratterizza le amministrazioni tradizionali.
+Il testo aﬀronta anche il problema dei loro poteri normativi. Le autorità possono adottare atti di
+carattere generale e astratto, ma devono sempre rispettare:
+* il principio di legalità;
+* il principio della preferenza della legge.
+Tra gli organismi dotati di una posizione particolare viene ricordata anche la Banca d’Italia,
+caratterizzata da una notevole autonomia e dotata di funzioni di vigilanza sul sistema bancario e
+finanziario.
+
+4. I principi costituzionali relativi alle pubbliche amministrazioni
+Le pubbliche amministrazioni devono rispettare una serie di principi costituzionali.
+Principio dell’autonomia
+
+Pagina 71 di 90
+
+La riforma del Titolo V ha valorizzato l’autonomia degli enti territoriali. Le funzioni amministrative
+devono essere aﬃdate, tendenzialmente, agli enti più vicini ai cittadini, secondo il principio di
+sussidiarietà.
+Principio del decentramento
+L’art. 5 della Costituzione stabilisce che le funzioni amministrative statali devono essere
+decentrate sul territorio.
+Il decentramento può essere:
+* burocratico, quando le funzioni vengono svolte da funzionari statali collocati sul territorio;
+* istituzionale, quando vengono aﬃdate a enti autonomi.
+Il decentramento deve essere coordinato con il principio di autonomia.
+Riserva di legge sull’organizzazione
+L’art. 97 stabilisce che i pubblici uﬃci siano organizzati secondo disposizioni di legge.
+Si tratta di una riserva di legge relativa: la legge stabilisce i criteri generali, mentre
+l’amministrazione può disciplinare autonomamente gli aspetti organizzativi nel rispetto di tali
+criteri.
+Principio di legalità
+L’attività amministrativa deve svolgersi entro i limiti stabiliti dalla legge e dalle altre fonti abilitate.
+Questo significa che la pubblica amministrazione non può agire liberamente come un privato, ma
+deve avere una base giuridica per esercitare i propri poteri.
+Il principio può essere visto come:
+* legalità formale → l’amministrazione deve agire nei limiti stabiliti dalla legge;
+* legalità sostanziale → l’amministrazione deve agire conformemente alla legge e non
+semplicemente entro i suoi limiti.
+Gli atti amministrativi contrari alla legge possono essere disapplicati o annullati dal giudice
+amministrativo.
+Principio di buon andamento
+L’art. 97 richiede che l’amministrazione funzioni in modo eﬃcace, eﬃciente ed economico.
+* eﬃcacia = capacità di raggiungere gli obiettivi;
+* eﬃcienza = rapporto tra risultati ottenuti e risorse utilizzate;
+* economicità = raggiungimento degli obiettivi utilizzando la minore quantità possibile di risorse.
+In questo contesto il testo richiama la conferenza di servizi, che consente a più amministrazioni
+interessate di coordinarsi per arrivare a una decisione.
+Principio di imparzialità
+La pubblica amministrazione deve evitare discriminazioni ingiustificate e deve bilanciare
+correttamente gli interessi pubblici e privati coinvolti.
+L’imparzialità non significa essere indiﬀerenti agli interessi in gioco: l’amministrazione deve
+perseguire uno specifico interesse pubblico, senza favoritismi o discriminazioni.
+
+Pagina 72 di 90
+
+A questo principio si collega la trasparenza amministrativa, che favorisce la conoscibilità
+dell’attività della pubblica amministrazione e l’accesso ai documenti.
+Equilibrio di bilancio e sostenibilità del debito pubblico
+Le pubbliche amministrazioni devono rispettare l’equilibrio dei bilanci e contribuire alla
+sostenibilità del debito pubblico.
+Distinzione tra governo e gestione amministrativa
+Gli organi politici hanno il compito di stabilire gli indirizzi politici e gli obiettivi.
+I dirigenti e gli apparati amministrativi hanno invece il compito di realizzare concretamente tali
+obiettivi.
+Quindi:
+Governo politico → decide gli obiettivi.
+Amministrazione → realizza gli obiettivi.
+Accesso mediante concorso
+L’art. 97 prevede come regola generale l’accesso agli impieghi pubblici tramite concorso, salvo le
+eccezioni previste dalla legge.
+Il concorso serve a garantire imparzialità e selezione dei soggetti più idonei.
+Regime speciale dei beni pubblici
+I beni appartenenti alla pubblica amministrazione sono sottoposti a un regime particolare.
+Si distinguono:
+* demanio pubblico → beni inalienabili e non suscettibili di essere sottratti alla loro destinazione
+secondo le regole ordinarie; esempi: fiumi, spiagge, porti;
+* patrimonio indisponibile → beni che non possono essere sottratti alla loro destinazione se non
+nei modi stabiliti dalla legge; esempi: foreste, beni di interesse artistico, uﬃci pubblici;
+* patrimonio disponibile → beni che non rientrano nelle due categorie precedenti e che sono
+sottoposti, in linea generale, alle regole del diritto comune.
+
+6. Gli atti amministrativi
+Quando la pubblica amministrazione agisce come autorità, produce atti amministrativi.
+Gli atti amministrativi sono caratterizzati da alcune caratteristiche fondamentali.
+Innanzitutto sono emanati attraverso determinate procedure. L’atto è perfetto quando presenta
+tutti gli elementi necessari per la sua formazione e diventa eﬃcace quando è in grado di produrre i
+propri eﬀetti.
+Un atto può però essere invalido.
+Le principali forme di invalidità indicate nel testo sono:
+* nullità → si verifica quando manca un elemento essenziale dell’atto;
+
+Pagina 73 di 90
+
+* annullabilità → si verifica, tra l’altro, per incompetenza dell’autorità, violazione di legge o
+eccesso di potere.
+L’eccesso di potere consiste in un cattivo uso del potere discrezionale dell’amministrazione.
+Gli atti amministrativi possono inoltre essere sottoposti a controlli sulla loro legittimità e, in alcuni
+casi, anche sul merito.
+Un’altra caratteristica è l’imperatività: l’atto può modificare la situazione giuridica del destinatario
+anche senza il suo consenso.
+Collegato all’imperatività è il principio di autotutela, che consente alla pubblica amministrazione,
+nei casi previsti dalla legge, di intervenire sui propri atti.
+Tra i principali strumenti di autotutela troviamo:
+* annullamento d’uﬃcio → elimina l’atto con eﬀetti retroattivi, quindi ex tunc;
+* revoca → elimina l’atto con eﬀetti ex nunc, cioè per il futuro;
+* ratifica;
+* convalida.
+Gli atti amministrativi sono inoltre giustiziabili, cioè possono essere sottoposti al controllo del
+giudice nei casi previsti dall’ordinamento.
+Le ordinanze di necessità
+Sono particolari atti amministrativi utilizzati per aﬀrontare situazioni di emergenza.
+La legge attribuisce all’autorità amministrativa il potere di intervenire rapidamente e, in determinati
+casi, anche di derogare temporaneamente alla normativa vigente.
+Questa possibilità è però sottoposta a limiti: le ordinanze non possono contrastare con i principi
+costituzionali che non possono essere derogati dalla legge ordinaria.
+Il testo richiama in particolare:
+Ordinanze di protezione civile
+Dopo la dichiarazione dello stato di emergenza da parte del Consiglio dei ministri, possono essere
+adottate ordinanze anche in deroga alle disposizioni vigenti, purché rispettino i principi generali
+dell’ordinamento.
+Ordinanze di sicurezza urbana
+Sono adottate dal sindaco, come uﬃciale del Governo, per prevenire ed eliminare gravi pericoli
+per l’incolumità pubblica.
+Esistono inoltre le ordinanze contingibili e urgenti in materia igienico-sanitaria, adottate dal
+sindaco come rappresentante della comunità locale.
+Schema da ricordare
+PUBBLICHE AMMINISTRAZIONI
+→ Ministeri ed enti
+→ Agenzie
+→ Enti pubblici
+→ Autorità amministrative indipendenti
+ORGANI AUSILIARI
+
+Pagina 74 di 90
+
+→ Consiglio di Stato = consulenza + giurisdizione
+→ Corte dei conti = controlli + giurisdizione
+→ CNEL = consulenza economico-sociale
+AUTORITÀ INDIPENDENTI
+→ autonomia dal Governo
+→ imparzialità
+→ regolazione di settori specifici
+→ decisioni impugnabili davanti al giudice amministrativo
+PRINCIPI COSTITUZIONALI
+→ autonomia
+→ decentramento
+→ riserva di legge
+→ legalità
+→ buon andamento
+→ imparzialità
+→ trasparenza
+→ equilibrio di bilancio
+→ distinzione politica/gestione
+→ concorso pubblico
+BENI PUBBLICI
+→ demanio
+→ patrimonio indisponibile
+→ patrimonio disponibile
+ATTI AMMINISTRATIVI
+→ perfetti/eﬃcaci
+→ nulli
+→ annullabili
+→ imperativi
+→ autotutela
+→ giustiziabili
+AUTOTUTELA
+→ annullamento d’uﬃcio = ex tunc
+→ revoca = ex nunc
+→ ratifica
+→ convalida
+ORDINANZE
+→ emergenza
+→ protezione civile
+→ sicurezza urbana
+→ contingibili e urgenti
+
+Pagina 75 di 90
+
+La cosa più importante da ricordare per l’esame è questa: la pubblica amministrazione deve
+perseguire l’interesse pubblico, ma deve farlo nel rispetto della legge, dell’imparzialità e del
+buon andamento.
+
+CAPITOLO 14: IL SISTEMA GIUDIZIARIO
+1. La giurisdizione e il costituzionalismo liberal-democratico
+La giurisdizione è il potere dello Stato attraverso cui vengono applicate le norme giuridiche per
+risolvere controversie e garantire il rispetto delle regole.
+In origine il potere giudiziario era concentrato nelle mani del re, che riuniva in sé le principali
+funzioni dello Stato: legislativa, esecutiva e giudiziaria.
+Con l’aﬀermazione dello Stato liberale si sviluppa invece il principio della separazione dei poteri,
+legato soprattutto al pensiero di Montesquieu. L’obiettivo è impedire che tutti i poteri siano
+concentrati nello stesso soggetto.
+Diventa quindi fondamentale garantire l’indipendenza e la terzietà del giudice.
+Il problema dell’indipendenza riguarda due aspetti:
+* indipendenza esterna → il giudice deve essere indipendente dagli altri poteri dello Stato,
+soprattutto dal Governo;
+* indipendenza interna → ogni magistrato deve essere libero da condizionamenti provenienti dagli
+altri magistrati.
+Le moderne Costituzioni hanno cercato di garantire questa indipendenza attraverso strumenti di
+autogoverno della magistratura.
+Il Governo, quindi, non deve dirigere la giustizia, ma deve assicurare i mezzi necessari aﬃnché
+l’attività giudiziaria possa essere esercitata.
+
+2. La funzione giurisdizionale
+La funzione giurisdizionale può essere analizzata sotto due profili.
+Profilo soggettivo: si guarda al soggetto che esercita la funzione. È giurisdizionale l’attività
+attribuita agli appartenenti al corpo giudiziario.
+Profilo oggettivo: si guarda invece alla natura dell’attività svolta, indipendentemente dal soggetto
+che la esercita.
+In generale, la funzione giurisdizionale è la funzione statale diretta ad applicare la legge per
+risolvere una controversia, attraverso un soggetto:
+* terzo rispetto alle parti;
+* indipendente;
+* vincolato soltanto alla legge.
+Il giudice è inoltre passivo, perché normalmente non è lui a promuovere l’azione: sono le parti a
+portare la controversia davanti al giudice.
+
+Pagina 76 di 90
+
+Il processo deve rispettare il contraddittorio, cioè deve permettere alle parti di presentare le
+proprie ragioni in condizioni di parità.
+Un altro elemento importante è la pubblicità del procedimento, che contribuisce a garantire la
+correttezza dell’attività giudiziaria.
+Infine, le decisioni devono essere motivate, così da permettere di comprendere le ragioni della
+decisione e consentire eventuali controlli attraverso i successivi gradi di giudizio.
+I soggetti del processo cambiano a seconda del tipo di giurisdizione:
+* processo civile → attore e convenuto;
+* processo penale → pubblico ministero e imputato;
+* processo amministrativo → ricorrente e resistente.
+La tipica espressione della funzione giurisdizionale è la sentenza.
+L’ordinanza e il decreto, invece, sono atti del giudice che normalmente non definiscono il
+procedimento, ma ne regolano lo svolgimento.
+
+5. L’autonomia e l’indipendenza della magistratura
+È una delle parti più importanti del capitolo.
+L’art. 104 della Costituzione stabilisce che la magistratura costituisce un ordine autonomo e
+indipendente da ogni altro potere.
+A questa garanzia si collegano altri principi costituzionali:
+* i giudici sono soggetti soltanto alla legge;
+* i magistrati si distinguono tra loro principalmente per la diversità delle funzioni;
+* la magistratura deve essere indipendente dagli altri poteri dello Stato, soprattutto dall’esecutivo.
+Per evitare condizionamenti politici, la regola generale prevede che i magistrati siano nominati
+attraverso un pubblico concorso. Non sono quindi normalmente né eletti dai cittadini né nominati
+dagli organi politici.
+Esistono però i magistrati onorari, come i giudici di pace, la cui nomina è disciplinata dalla legge.
+La Costituzione prevede inoltre la possibilità di nominare consiglieri di Cassazione per meriti
+insigni, scegliendoli tra professori universitari in materie giuridiche e avvocati con una lunga
+esperienza professionale.
+La Costituzione consente anche una partecipazione dei cittadini all’amministrazione della
+giustizia. Nel sistema attuale ciò avviene soprattutto nelle corti d’assise e nelle corti d’assise
+d’appello, attraverso i giudici popolari.
+L’inamovibilità
+L’indipendenza dei magistrati è raﬀorzata dalla garanzia dell’inamovibilità.
+Un magistrato non può essere arbitrariamente:
+* sospeso;
+* dispensato dal servizio;
+* trasferito ad altra sede;
+* destinato ad altre funzioni.
+
+Pagina 77 di 90
+
+Tali decisioni devono avvenire secondo le garanzie previste dall’ordinamento e, in particolare,
+attraverso il Consiglio superiore della magistratura (CSM).
+Questo serve a impedire che il potere esecutivo possa utilizzare trasferimenti o altre decisioni
+sulla carriera per condizionare i magistrati.
+Il Ministro della giustizia ha poteri limitati: può promuovere l’azione disciplinare e ha competenze
+generali sull’organizzazione e sul funzionamento dei servizi relativi alla giustizia.
+Indipendenza interna
+L’indipendenza deve essere garantita anche nei rapporti tra magistrati.
+Il testo sottolinea il ruolo del criterio dell’anzianità nella progressione economica e di grado, per
+evitare che i magistrati che svolgono funzioni superiori possano condizionare quelli che svolgono
+funzioni inferiori.
+Una posizione particolare è quella del pubblico ministero.
+Il pubblico ministero esercita l’azione penale e il principio fondamentale è quello
+dell’obbligatorietà dell’azione penale: quando ricorrono i presupposti previsti dalla legge, devono
+essere perseguiti i reati, senza discriminazioni legate alla persona che li ha commessi.
+Il titolare dell’uﬃcio del pubblico ministero è il procuratore della Repubblica.
+Il testo segnala inoltre il problema del rapporto tra magistrati giudicanti e magistrati requirenti,
+appartenenti alla stessa carriera, e i limiti posti all’iscrizione dei magistrati ai partiti politici per
+proteggere l’indipendenza della funzione giudiziaria.
+
+6. Il Consiglio superiore della magistratura
+Il Consiglio superiore della magistratura (CSM) è l’organo fondamentale per garantire l’autonomia
+e l’indipendenza della magistratura ordinaria.
+Si occupa principalmente della carriera dei magistrati, quindi di:
+* assunzioni;
+* assegnazioni;
+* trasferimenti;
+* promozioni;
+* conferimento degli incarichi direttivi;
+* provvedimenti disciplinari.
+Il CSM ha una composizione mista.
+Sono membri di diritto:
+* il Presidente della Repubblica, che presiede il CSM;
+* il Primo presidente della Corte di cassazione;
+* il Procuratore generale presso la Corte di cassazione.
+Gli altri membri sono eletti:
+* 2/3 dai magistrati → membri togati;
+* 1/3 dal Parlamento in seduta comune → membri laici.
+
+Pagina 78 di 90
+
+I membri laici vengono scelti tra professori ordinari di materie giuridiche e avvocati con una
+determinata esperienza professionale.
+Il CSM dura in carica secondo quanto previsto dalla Costituzione e dalla legge e opera attraverso
+diverse commissioni, tra cui la Commissione per il conferimento degli incarichi direttivi e la
+sezione disciplinare.
+È importante ricordare che il CSM non è un Parlamento e non ha potere legislativo. La sua
+funzione è occuparsi dell’autogoverno della magistratura e delle questioni relative allo status dei
+magistrati.
+Il Ministro della giustizia può formulare richieste in materia di carriera e stato giuridico dei
+magistrati, ma le decisioni spettano al CSM.
+Per il conferimento degli incarichi direttivi è previsto un rapporto di collaborazione tra CSM e
+Ministro.
+La sezione disciplinare
+La sezione disciplinare del CSM giudica i magistrati accusati di violazioni dei propri doveri
+professionali.
+L’azione disciplinare può essere promossa dal:
+* Ministro della giustizia;
+* Procuratore generale presso la Corte di cassazione.
+Il procedimento disciplinare presenta caratteristiche simili a un processo ed è possibile ricorrere in
+Cassazione contro le decisioni disciplinari del CSM.
+
+7. I principi costituzionali del processo
+La Costituzione stabilisce numerose garanzie aﬃnché il processo sia corretto e garantisca
+eﬀettivamente i diritti delle persone.
+Diritto di agire in giudizio
+L’art. 24 stabilisce che tutti possono agire in giudizio per la tutela dei propri diritti e interessi
+legittimi.
+Lo Stato deve inoltre garantire ai soggetti non abbienti i mezzi necessari per agire e difendersi in
+giudizio.
+Questo è il gratuito patrocinio.
+Diritto di difesa
+Il diritto di difesa è inviolabile e rappresenta una garanzia fondamentale del processo.
+Nessuno deve essere privato della possibilità di far valere le proprie ragioni davanti a un giudice.
+Giudice naturale precostituito per legge
+Nessuno può essere sottratto al giudice naturale precostituito per legge.
+Questo principio impedisce di scegliere il giudice appositamente dopo che è sorta una
+controversia, garantendo l’imparzialità del sistema.
+
+Pagina 79 di 90
+
+Il giusto processo
+L’art. 111 stabilisce i principi del giusto processo.
+Il processo deve svolgersi:
+* nel contraddittorio tra le parti;
+* in condizioni di parità;
+* davanti a un giudice terzo e imparziale.
+Nel processo penale il contraddittorio riguarda anche la formazione della prova.
+Il concetto fondamentale è quello della parità delle armi: tutte le parti devono avere la possibilità
+di far valere le proprie ragioni e contestare quelle dell’altra parte.
+Garanzie dell’imputato
+La persona accusata deve:
+* essere informata dell’accusa;
+* avere tempo e strumenti adeguati per preparare la difesa;
+* poter acquisire prove a proprio favore;
+* poter essere assistita da un interprete quando necessario.
+Il processo deve inoltre avere una ragionevole durata.
+Se il processo dura irragionevolmente a lungo, l’ordinamento prevede una forma di equa
+riparazione.
+Obbligo di motivazione
+I provvedimenti giudiziari devono essere motivati.
+La motivazione permette di conoscere il ragionamento seguito dal giudice e rende possibile il
+controllo attraverso l’impugnazione.
+Il sistema prevede inoltre il doppio grado di giudizio, cioè la possibilità di sottoporre la decisione a
+un giudice di secondo grado.
+È previsto anche il ricorso alla Corte di cassazione, ma per motivi di legittimità.
+Principi del processo penale
+Nel processo penale assumono particolare importanza:
+* irretroattività della legge penale;
+* responsabilità penale personale;
+* presunzione di non colpevolezza.
+
+8. La responsabilità dei magistrati
+L’indipendenza della magistratura non significa che i magistrati siano irresponsabili.
+I magistrati possono infatti essere sottoposti a diverse forme di responsabilità.
+Responsabilità disciplinare
+Riguarda la violazione dei doveri professionali.
+
+Pagina 80 di 90
+
+L’azione disciplinare può essere promossa dal Ministro della giustizia o dal Procuratore generale
+presso la Corte di cassazione.
+A giudicare è la sezione disciplinare del CSM.
+Il CSM può inoltre trasferire un magistrato per incompatibilità ambientale quando, per determinate
+circostanze, non sia possibile garantire il pieno esercizio indipendente e imparziale delle sue
+funzioni.
+Responsabilità penale
+I magistrati, come ogni altra persona, rispondono penalmente dei reati che commettono.
+L’indipendenza della magistratura non elimina quindi la responsabilità penale.
+Responsabilità civile
+La responsabilità civile dei magistrati riguarda i danni ingiusti provocati nell’esercizio delle
+funzioni.
+La materia è disciplinata dalla legge n. 117/1988.
+Quando ricorrono i presupposti previsti dalla legge, chi ha subito un danno ingiusto può agire
+contro lo Stato per ottenere il risarcimento.
+Successivamente lo Stato può rivalersi sul magistrato responsabile nei limiti previsti dalla
+disciplina.
+Il testo ricorda infine una possibile responsabilità politica diﬀusa, che consiste nel potere
+dell’opinione pubblica di criticare la condotta di chi esercita funzioni pubbliche.
+Schema da ricordare
+GIURISDIZIONE
+→ applica la legge
+→ risolve controversie
+→ giudice terzo e imparziale
+→ contraddittorio
+→ pubblicità
+→ motivazione
+MAGISTRATURA
+→ ordine autonomo e indipendente
+→ soggetta soltanto alla legge
+→ indipendenza esterna
+→ indipendenza interna
+→ inamovibilità
+PUBBLICO MINISTERO
+→ esercita l’azione penale
+→ obbligatorietà dell’azione penale
+→ procuratore della Repubblica
+
+Pagina 81 di 90
+
+CSM
+→ tutela autonomia della magistratura
+→ assunzioni
+→ trasferimenti
+→ promozioni
+→ incarichi direttivi
+→ disciplina
+→ Presidente della Repubblica
+→ membri togati
+→ membri laici
+PRINCIPI DEL PROCESSO
+→ art. 24 = diritto di agire e diritto di difesa
+→ giudice naturale precostituito per legge
+→ art. 111 = giusto processo
+→ contraddittorio
+→ parità delle parti
+→ giudice terzo e imparziale
+→ ragionevole durata
+→ obbligo di motivazione
+→ doppio grado di giudizio
+→ ricorso in Cassazione
+PROCESSO PENALE
+→ irretroattività della legge penale
+→ responsabilità penale personale
+→ presunzione di non colpevolezza
+RESPONSABILITÀ DEI MAGISTRATI
+→ disciplinare
+→ penale
+→ civile
+→ incompatibilità ambientale
+La cosa fondamentale da ricordare è: la magistratura deve essere indipendente dagli altri poteri
+dello Stato, ma questa indipendenza è accompagnata da precise garanzie processuali e da forme
+di responsabilità dei magistrati.
+
+CAPITOLO 15 - LA GIUSTIZIA COSTITUZIONALE
+1. Le origini e i modelli della giustizia costituzionale
+La giustizia costituzionale serve a garantire la supremazia della Costituzione, assicurando che gli
+atti e le norme inferiori siano conformi ad essa.
+
+Pagina 82 di 90
+
+Le due principali forme di garanzia della Costituzione sono:
+* la revisione costituzionale, che garantisce la rigidità della Costituzione;
+* la giustizia costituzionale, che garantisce il rispetto della Costituzione attraverso un controllo
+giurisdizionale.
+Il principio della superiorità della Costituzione si sviluppa inizialmente negli Stati Uniti e viene poi
+aﬀermato dalla Corte Suprema attraverso la figura di John Marshall.
+Nel XX secolo si contrappongono due concezioni:
+* Kelsen ritiene che la tutela della Costituzione debba essere aﬃdata a una Corte costituzionale;
+* Schmitt ritiene invece che il custode della Costituzione debba essere il capo dello Stato, in
+quanto rappresentante dell’unità del popolo.
+La giustizia costituzionale riguarda principalmente:
+* il controllo di costituzionalità degli atti legislativi, sia formale sia sostanziale;
+* la risoluzione dei conflitti tra organi o soggetti costituzionali;
+* la tutela dei diritti fondamentali garantiti dalla Costituzione.
+Esistono due principali modelli:
+Sistema diﬀuso:
+il controllo è aﬃdato a tutti i giudici. Se un giudice ritiene che una legge sia contraria alla
+Costituzione, può disapplicarla nel caso concreto. La decisione produce quindi eﬀetti limitati alla
+controversia.
+Sistema accentrato:
+il controllo è aﬃdato a un unico organo, la Corte costituzionale, che decide definitivamente sulla
+legittimità della norma. La dichiarazione di incostituzionalità produce eﬀetti generali, cioè erga
+omnes.
+Il controllo può inoltre essere:
+* preventivo, se avviene prima dell’entrata in vigore dell’atto;
+* successivo, se avviene dopo l’entrata in vigore;
+* diretto o in via d’azione, quando determinati soggetti possono impugnare direttamente l’atto;
+* indiretto o in via incidentale, quando la questione nasce all’interno di un processo.
+Il sistema italiano è particolare perché presenta caratteristiche sia accentrate sia diﬀuse: è
+accentrato perché esiste la Corte costituzionale, ma è anche diﬀuso perché tutti i giudici possono
+sollevare una questione di costituzionalità davanti alla Corte.
+2. La Corte costituzionale: composizione e funzioni
+La Corte costituzionale è disciplinata principalmente dagli artt. 134-137 della Costituzione.
+È composta da 15 giudici:
+* 5 nominati dal Presidente della Repubblica;
+* 5 eletti dal Parlamento in seduta comune;
+* 5 eletti dalle supreme magistrature ordinaria e amministrative.
+I giudici sono scelti tra:
+* magistrati delle giurisdizioni superiori;
+* professori ordinari di materie giuridiche;
+* avvocati con almeno 20 anni di esercizio professionale.
+
+Pagina 83 di 90
+
+Il mandato dura 9 anni e non è prevista la prorogatio né la rielezione.
+Il Presidente della Corte è eletto dai giudici della stessa Corte e rimane in carica 3 anni, con
+possibilità di rielezione.
+La carica di giudice costituzionale è incompatibile con quella di parlamentare, consigliere
+regionale, avvocato e con le altre cariche previste dalla legge.
+Secondo l’art. 134 Cost., la Corte giudica:
+* sulla legittimità costituzionale delle leggi e degli atti aventi forza di legge dello Stato e delle
+Regioni;
+* sui conflitti di attribuzione tra i poteri dello Stato;
+* sui conflitti tra Stato e Regioni e tra Regioni;
+* sulle accuse contro il Presidente della Repubblica per alto tradimento e attentato alla
+Costituzione;
+* sull’ammissibilità delle richieste di referendum abrogativo.
+La Corte opera secondo il principio di collegialità: le decisioni vengono prese collegialmente e,
+per deliberare, è necessario il quorum previsto.
+Il Presidente nomina un giudice relatore che studia la causa e presenta la questione alla Corte.
+Dopo la votazione viene redatta la decisione, normalmente dal giudice redattore.
+3. Il giudizio di legittimità costituzionale: oggetto e parametro
+La Corte può controllare:
+* le leggi ordinarie dello Stato;
+* gli atti dello Stato aventi forza di legge;
+* le leggi regionali;
+* le leggi delle Province autonome di Trento e Bolzano.
+Non rientrano invece nel controllo diretto della Corte le fonti-fatto, gli atti normativi secondari e gli
+atti appartenenti ad altri ordinamenti.
+Nel giudizio costituzionale bisogna distinguere:
+Oggetto: è la norma o l’atto che viene sottoposto al controllo.
+Parametro: è la norma costituzionale con cui l’oggetto viene confrontato.
+Il parametro può comprendere anche le cosiddette norme interposte, cioè norme non
+costituzionali alle quali la Costituzione fa rinvio e che diventano rilevanti per valutare la
+costituzionalità di un’altra norma.
+Per esempio, nel caso del decreto legislativo, la legge delega costituisce una norma interposta: il
+decreto legislativo deve rispettare i limiti stabiliti dalla legge delega.
+Per le leggi costituzionali, la Corte verifica:
+* il rispetto delle procedure previste dalla Costituzione;
+* il rispetto dei principi supremi dell’ordinamento costituzionale.
+Per le leggi ordinarie e regionali verifica sia il procedimento di formazione sia il contenuto.
+Per i decreti-legge, il controllo può riguardare anche il rapporto tra il decreto originario e le
+modifiche introdotte dal Parlamento in sede di conversione.
+
+Pagina 84 di 90
+
+Per gli statuti delle Regioni ordinarie il controllo della Corte è preventivo e viene eﬀettuato su
+ricorso del Governo.
+4. I vizi sindacabili di legittimità costituzionale
+Un atto normativo deve essere:
+* esistente, cioè riconoscibile esteriormente;
+* valido, cioè conforme alle norme che ne regolano forma, procedimento e contenuto.
+I vizi di costituzionalità possono essere principalmente di due tipi.
+Vizi formali:
+riguardano il procedimento di formazione dell’atto. Si verificano quando non vengono rispettate le
+regole costituzionali relative alla sua approvazione.
+Vizi sostanziali:
+riguardano il contenuto dell’atto. Si verificano quando ciò che la legge stabilisce contrasta con
+una norma costituzionale.
+Tra i vizi sostanziali rientra anche il vizio per incompetenza, che si verifica quando un soggetto
+interviene in una materia che la Costituzione attribuisce a un altro soggetto.
+Un altro importante vizio è quello di irragionevolezza: la legge deve mantenere una relazione
+ragionevole e coerente tra le diverse esigenze che intende disciplinare.
+Quindi la Corte può controllare non solo il rispetto formale della Costituzione, ma anche il
+contenuto e la ragionevolezza delle scelte normative.
+5. Accesso al giudizio di legittimità costituzionale
+Esistono due modalità di accesso alla Corte.
+Accesso diretto, o in via d’azione:
+* lo Stato può impugnare le leggi regionali;
+* le Regioni possono impugnare leggi o atti aventi forza di legge dello Stato che ledano le proprie
+competenze;
+* una Regione può anche impugnare una legge di un’altra Regione che invada la propria sfera di
+competenza.
+Accesso indiretto, o in via incidentale:
+la questione nasce durante un processo davanti a un giudice.
+La diﬀerenza fondamentale è quindi questa:
+Via d’azione → il soggetto legittimato va direttamente davanti alla Corte.
+Via incidentale → la questione nasce all’interno di un processo e viene poi sottoposta alla Corte
+dal giudice.
+Il cittadino non può rivolgersi direttamente alla Corte costituzionale per lamentare la violazione di
+un proprio diritto fondamentale da parte di una legge: deve far sorgere la questione all’interno di
+un processo.
+6. Il giudizio sulle leggi: il giudizio in via incidentale
+Il giudizio in via incidentale nasce durante un processo, chiamato giudizio principale o giudizio a
+quo.
+
+Pagina 85 di 90
+
+Il giudice davanti al quale si svolge il processo può sollevare la questione di costituzionalità:
+* su richiesta di una delle parti;
+* d’uﬃcio.
+Per poter rinviare la questione alla Corte devono essere presenti due condizioni fondamentali:
+Rilevanza:
+la disposizione contestata deve essere necessaria per decidere il processo in corso.
+Non manifesta infondatezza:
+il dubbio di costituzionalità deve essere serio e ragionevole, non puramente pretestuoso.
+Prima di rivolgersi alla Corte, il giudice deve cercare di interpretare la norma in modo conforme
+alla Costituzione. Se è possibile dare alla disposizione un’interpretazione costituzionalmente
+conforme, non è necessario sollevare la questione.
+Se invece la questione è rilevante e non manifestamente infondata, il giudice:
+* sospende il processo;
+* emette un’ordinanza di rimessione;
+* trasmette la questione alla Corte costituzionale.
+L’ordinanza viene notificata ai soggetti interessati e pubblicata.
+A quel punto si apre il giudizio davanti alla Corte costituzionale, che esamina la questione e
+decide.
+7. Il giudizio sulle leggi: il giudizio in via d’azione
+Il giudizio in via d’azione è promosso direttamente davanti alla Corte.
+Può essere promosso:
+* dallo Stato contro una legge regionale;
+* da una Regione contro una legge statale o un atto avente forza di legge dello Stato;
+* da una Regione contro una legge di un’altra Regione che invada la propria competenza.
+A diﬀerenza del giudizio incidentale, il giudizio in via d’azione ha carattere astratto: la legge viene
+valutata indipendentemente dalla sua concreta applicazione in un processo.
+È inoltre un giudizio disponibile: lo Stato o la Regione possono decidere se presentare il ricorso e
+possono anche rinunciarvi.
+Il ricorso deve essere presentato entro 60 giorni dalla pubblicazione della legge.
+La diﬀerenza importante è questa:
+Via incidentale → nasce da un caso concreto e da un processo già in corso.
+Via d’azione → riguarda direttamente una legge e nasce da un conflitto tra Stato e Regione o tra
+Regioni.
+Lo Stato può contestare una legge regionale per qualsiasi vizio di costituzionalità; la Regione,
+invece, può contestare una legge statale o di un’altra Regione principalmente quando viene
+invasa la propria competenza.
+8. I giudizi sulle leggi: tipologia delle sentenze
+La Corte può decidere attraverso sentenze o ordinanze.
+
+Pagina 86 di 90
+
+Le ordinanze sono generalmente utilizzate per decisioni non definitive o per questioni processuali.
+Le sentenze definitive hanno normalmente tre parti:
+1. motivazione in fatto → descrizione dei fatti;
+2. motivazione in diritto → ragioni giuridiche della decisione;
+3. dispositivo → decisione finale della Corte.
+Le decisioni possono essere:
+Decisioni processuali:
+non aﬀrontano nel merito la questione di costituzionalità, per esempio quando la Corte dichiara la
+questione inammissibile.
+Decisioni di merito:
+la Corte entra nel merito e stabilisce se la questione è fondata o non fondata.
+In base all’esito abbiamo:
+Sentenze di accoglimento:
+la Corte ritiene fondata la questione e dichiara l’illegittimità costituzionale della norma.
+Sentenze di rigetto:
+la Corte ritiene non fondata la questione.
+Esistono poi le sentenze interpretative, nelle quali la Corte distingue tra disposizione e norma. La
+stessa disposizione può infatti essere interpretata in modi diversi.
+Sentenza interpretativa di accoglimento:
+la Corte dichiara illegittima una determinata interpretazione della disposizione.
+Sentenza interpretativa di rigetto:
+la Corte considera costituzionalmente compatibile un’interpretazione della disposizione.
+Ci sono inoltre le sentenze manipolative, con cui la Corte non si limita semplicemente a eliminare
+una norma, ma interviene sul suo contenuto.
+Tra queste:
+* sentenze ablative o di accoglimento parziale → eliminano solo una parte della disposizione;
+* sentenze sostitutive → eliminano una norma e la sostituiscono con un’altra;
+* sentenze additive → aggiungono una norma che manca;
+* sentenze additive di principio → individuano un principio costituzionale e lasciano al legislatore il
+compito di stabilire come attuarlo.
+Infine ci sono le sentenze-monito: la Corte segnala al legislatore la necessità o l’opportunità di
+intervenire. I moniti non sono giuridicamente vincolanti, ma hanno comunque una forte
+autorevolezza.
+9. Gli eﬀetti della dichiarazione di illegittimità
+Le sentenze di accoglimento hanno eﬃcacia generale, cioè erga omnes.
+Quando la Corte dichiara una norma incostituzionale, essa cessa di avere eﬃcacia dal giorno
+successivo alla pubblicazione della decisione.
+La dichiarazione può produrre eﬀetti anche sui rapporti giuridici ancora pendenti, ma non
+normalmente sui rapporti ormai esauriti.
+
+Pagina 87 di 90
+
+Sono rapporti esauriti, per esempio:
+* quelli definiti da una sentenza passata in giudicato;
+* i diritti ormai prescritti;
+* le situazioni per le quali è scaduto il termine di decadenza.
+C’è però un’eccezione importante nel settore penale: se una persona è stata condannata sulla
+base di una norma successivamente dichiarata incostituzionale, cessano l’esecuzione e gli eﬀetti
+penali della condanna.
+In questo caso prevale il principio del favor libertatis, cioè la tutela della libertà personale rispetto
+alla certezza del diritto.
+10. I conflitti di attribuzione: tipologia
+I conflitti di attribuzione servono a stabilire a chi spettano determinate competenze costituzionali.
+Dal punto di vista soggettivo si distinguono:
+Conflitti intersoggettivi:
+tra Stato e Regioni oppure tra Regioni.
+Conflitti interorganici:
+tra diversi poteri dello Stato.
+Dal punto di vista oggettivo, il conflitto può riguardare:
+* la titolarità di una competenza, cioè stabilire a chi spetta il potere;
+* l’esercizio illegittimo di una competenza, cioè stabilire come il potere deve essere esercitato.
+Il conflitto deve essere concreto e attuale: deve esserci un atto, comportamento od omissione che
+abbia eﬀettivamente leso le attribuzioni di un altro soggetto o organo.
+La Corte non può quindi essere chiamata a risolvere conflitti puramente ipotetici.
+11. I conflitti di attribuzione tra poteri dello Stato
+Il conflitto tra poteri dello Stato riguarda organi che possono esprimere in modo definitivo la
+volontà del potere cui appartengono.
+La Corte deve innanzitutto stabilire se il conflitto è ammissibile, individuando:
+* quali sono i poteri coinvolti;
+* quali attribuzioni costituzionali sono in discussione.
+Tra gli organi che possono essere considerati poteri dello Stato rientrano:
+* Parlamento;
+* Governo;
+* organi della magistratura;
+* Presidente della Repubblica;
+* Corte costituzionale.
+Anche alcuni organi interni al Parlamento possono assumere la qualità di organo-potere quando
+adottano decisioni autonome capaci di impegnare l’intero potere.
+Il procedimento si divide in due fasi:
+1. Giudizio preliminare di ammissibilità:
+
+Pagina 88 di 90
+
+la Corte verifica se esiste eﬀettivamente un conflitto tra poteri e se sussistono i requisiti
+richiesti.
+2. Giudizio nel merito:
+se il conflitto è ammissibile, la Corte stabilisce a quale potere spettano le attribuzioni
+contestate. Se esiste un atto che ha violato tali attribuzioni, la Corte può annullarlo.
+Quindi la Corte svolge una funzione di arbitro tra i diversi poteri dello Stato, garantendo il rispetto
+delle rispettive competenze costituzionali.
+12. I conflitti di attribuzione tra Stato e Regioni e tra Regioni
+In questo caso le parti sono determinate:
+* Stato;
+* Regioni.
+Il conflitto riguarda la lesione concreta delle competenze costituzionali di uno dei soggetti.
+Lo Stato può ricorrere contro una Regione e una Regione può ricorrere contro lo Stato o contro
+un’altra Regione.
+Il ricorso deve essere presentato entro 60 giorni dalla notificazione, pubblicazione o conoscenza
+dell’atto invasivo.
+Il ricorso deve indicare:
+* l’atto che avrebbe invaso la competenza;
+* la competenza che sarebbe stata lesa;
+* le norme costituzionali o legislative rilevanti.
+Può essere richiesta anche la sospensione dell’atto quando esistono i presupposti per una tutela
+cautelare.
+La Corte decide sulla sospensione con ordinanza e sul merito con sentenza, eventualmente
+annullando l’atto invasivo.
+Tra le altre funzioni della Corte rientrano inoltre il giudizio sulle accuse contro il Presidente della
+Repubblica e il giudizio sull’ammissibilità delle richieste di referendum abrogativo.
+SCHEMA DA RICORDARE
+GIUSTIZIA COSTITUZIONALE
+→ garantisce la supremazia della Costituzione.
+MODELLI
+→ diﬀuso = tutti i giudici controllano la costituzionalità;
+→ accentrato = controllo aﬃdato alla Corte costituzionale;
+→ Italia = sistema accentrato, ma attivabile anche attraverso i giudici.
+CORTE COSTITUZIONALE
+→ 15 giudici;
+→ 5 Presidente della Repubblica;
+→ 5 Parlamento;
+→ 5 supreme magistrature;
+→ mandato di 9 anni;
+→ non rieleggibili.
+FUNZIONI DELLA CORTE
+→ legittimità costituzionale delle leggi;
+
+Pagina 89 di 90
+
+→ conflitti di attribuzione;
+→ accuse contro Presidente della Repubblica;
+→ ammissibilità referendum abrogativo.
+GIUDIZIO DI COSTITUZIONALITÀ
+→ oggetto = legge o atto sottoposto al controllo;
+→ parametro = Costituzione + eventuali norme interposte.
+VIZI
+→ formali = errore nel procedimento;
+→ sostanziali = contenuto contrario alla Costituzione;
+→ incompetenza;
+→ irragionevolezza.
+ACCESSO
+→ via incidentale = questione nasce durante un processo;
+→ via d’azione = ricorso diretto di Stato/Regioni.
+VIA INCIDENTALE
+→ giudice a quo;
+→ rilevanza;
+→ non manifesta infondatezza;
+→ interpretazione conforme;
+→ ordinanza di rimessione;
+→ decisione della Corte.
+SENTENZE
+→ accoglimento = norma incostituzionale;
+→ rigetto = questione infondata;
+→ interpretative;
+→ manipolative: ablative, sostitutive, additive, additive di principio;
+→ monito.
+EFFETTI
+→ sentenza di accoglimento = erga omnes;
+→ norma incostituzionale non può essere applicata dal giorno successivo alla pubblicazione;
+→ eﬀetti anche sui rapporti pendenti;
+→ eccezione importante: condanne penali fondate su norma dichiarata incostituzionale.
+CONFLITTI DI ATTRIBUZIONE
+→ tra poteri dello Stato;
+→ tra Stato e Regioni;
+→ tra Regioni;
+→ servono a stabilire a chi spettano le competenze costituzionali.
+In sintesi, il punto centrale del capitolo è questo: la giustizia costituzionale serve a garantire che la
+Costituzione rimanga la norma superiore dell’ordinamento. La Corte costituzionale controlla le
+leggi, risolve i conflitti tra i poteri e tra Stato e Regioni e, attraverso le sue decisioni, elimina
+dall’ordinamento le norme incompatibili con la Costituzione.
+
+Pagina 90 di 90
+
+
