@@ -1,6 +1,6 @@
 // Service worker: rende l'app utilizzabile anche senza connessione.
 // La versione cambia a ogni build, così l'iPad scarica gli aggiornamenti.
-const CACHE = "dp-ripasso-2cc31928ff";
+const CACHE = "dp-ripasso-831320237c";
 const FILES = ["./", "./index.html", "./manifest.webmanifest", "./icons/apple-touch-icon.png", "./icons/icon-192.png", "./icons/icon-512.png", "./icons/icon-maskable-512.png"];
 
 self.addEventListener("install", (e) => {
