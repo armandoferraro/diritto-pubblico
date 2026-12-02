@@ -233,7 +233,7 @@ function pageHome() {
     <div class="bar" style="margin-bottom:6px"><i style="width:${(k / n) * 100}%"></i></div>
     ${day.tasks.map((t, i) => taskRow(day, t, i)).join("")}
   </div>
-  ${late.length ? `<div class="card"><h3>⏰ Da recuperare</h3>${late.map((d) => `<div class="small muted" style="margin-top:8px">${esc(fmtDay(d.d))} – ${esc(d.title)}</div>${d.tasks.map((t, i) => taskDone(d.d, i) ? "" : taskRow(d, t, i)).join("")}`).join("")}</div>` : ""}
+  ${late.length ? `<div class="card"><h3>⏰ Da recuperare</h3><div class="small muted">Le domande e i quiz di questi giorni che non hai ancora fatto entrano da soli nel 🧠 Ripasso intelligente.</div>${late.map((d) => `<div class="small muted" style="margin-top:8px">${esc(fmtDay(d.d))} – ${esc(d.title)}</div>${d.tasks.map((t, i) => taskDone(d.d, i) ? "" : taskRow(d, t, i)).join("")}`).join("")}</div>` : ""}
 
   <div class="card"><div class="row"><h3 class="grow">Le 40 domande d'esame</h3><a class="btn sm sec" href="#exam">Apri</a></div>${examGrid()}</div>
   <div class="card tight small">💡 ${tip}</div>
@@ -416,15 +416,18 @@ function dailyQueue() {
   const due = dueIds().sort((a, b) => priority(b) - priority(a)).slice(0, 25);
   let q = due.slice();
   if (q.length < 25) {
-    // carte nuove dal piano di oggi (prima le domande d'esame), poi dal resto
-    const day = PLAN[planDayIndex()];
-    const want = [];
-    day.tasks.forEach((t) => {
+    // carte nuove: prima le domande d'esame (oggi, poi giorni passati),
+    // poi i quiz dei capitoli di oggi alternati a quelli dei giorni passati non ancora fatti
+    const di = planDayIndex();
+    const collect = (days) => { const ex = [], mc = []; days.forEach((d) => d.tasks.forEach((t) => {
       const [k, v] = (t[1] || "").split(":");
-      if (k === "exam" && v && v !== "all") v.split(",").forEach((n) => want.push("e" + n));
-      if (k === "quiz" || k === "read") (v || "").split(",").forEach((c) => chapterMcq(+c).forEach((id) => want.push(id)));
-    });
-    PLAN.slice(0, planDayIndex()).forEach((d) => d.tasks.forEach((t) => { const [k, v] = (t[1] || "").split(":"); if (k === "exam" && v && v !== "all") v.split(",").forEach((n) => want.push("e" + n)); }));
+      if (k === "exam" && v && v !== "all") v.split(",").forEach((n) => ex.push("e" + n));
+      if (k === "quiz" || k === "read") (v || "").split(",").forEach((c) => chapterMcq(+c).forEach((id) => mc.push(id)));
+    })); return [ex, mc]; };
+    const [exT, mcT] = collect([PLAN[di]]);
+    const [exP, mcP] = collect(PLAN.slice(0, di).filter((d) => d.d < todayKey()));
+    const alt = []; for (let i = 0; i < Math.max(mcT.length, mcP.length); i++) { if (i < mcT.length) alt.push(mcT[i]); if (i < mcP.length) alt.push(mcP[i]); }
+    const want = exT.concat(exP, alt);
     const fresh = want.filter((id, i, a) => CARDS[id] && a.indexOf(id) === i && !(S.cards[id] && S.cards[id].seen));
     q = q.concat(fresh.slice(0, 25 - q.length));
   }
